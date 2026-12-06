@@ -8,19 +8,41 @@ The intended app uses mapped competitor, demand and accessibility data alongside
 
 ## Current status
 
-The workspace contains the data feasibility work and the design for the application. Follow [project status](PROJECT_STATUS.md) for completed work and outstanding requirements.
+The workspace contains the geographic pilot and a sentiment training and inference pipeline. Follow [project status](PROJECT_STATUS.md) for completed work and outstanding requirements.
 
 - [Architecture and evaluation design](docs/architecture.md)
 - [Yakkasaray geographic inspection and map](reports/geography.md)
 - [Legacy product review inspection](reports/legacy_review_inspection.md)
+- [External restaurant sentiment benchmark data](docs/sentiment_benchmark_data.md)
+- [Model comparison, confusion matrices and error analysis](reports/model_evaluation.md)
+- [Café sentiment aggregation inputs and outputs](docs/cafe_sentiment.md)
 - [Café review source and permission checks](docs/review_collection.md)
 - [Original review survey draft](docs/coffee_shop_review_form.md)
 
-There is no confirmed Tashkent café review training set. No machine-learning or ranking metrics, deployed application or screenshots are available at this stage.
+The external restaurant benchmark has 1,000 manually labeled English sentences. On its 150-row test split, E5 + logistic regression obtained **0.9400 macro F1**, compared with **0.8267** for TF-IDF + logistic regression and **0.3333** for the majority baseline. A confirmed Tashkent café review training set, local sentiment evaluation, the app and deployment are pending.
 
 ## How the AI components will connect
 
-The pretrained multilingual E5 model encodes review text as vectors. A trained logistic regression classifier uses those vectors to predict sentiment. Café-level sentiment and review coverage then contribute to the site-ranking calculation. Evaluation will compare the majority, TF-IDF and E5 approaches on identical duplicate-group-aware splits. Macro F1 is the primary metric. The geographic scoring component combines measured distances and derived proxies with clearly documented weights.
+The pretrained multilingual E5 model encodes review text as vectors. A trained logistic regression classifier uses those vectors to predict sentiment. The evaluation compares majority class, TF-IDF plus logistic regression, and E5 plus logistic regression on identical duplicate-group-aware splits. Macro F1 is the primary metric. When local café predictions are available, café-level sentiment and review coverage can contribute to the planned ranking, alongside distances and derived geographic proxies.
+
+## Train and evaluate the sentiment models
+
+Use Python 3.11. On the first run the encoder downloads the pinned E5 ONNX graph and tokenizer, verifies them against SHA-256 hashes, and caches them locally. The graph and tokenizer total about 487 MB. E5 runs on CPU.
+
+```powershell
+py -3.11 -m venv .venv
+.venv/Scripts/python.exe -X utf8 -m pip install -r requirements-model.txt
+.venv/Scripts/python.exe scripts/prepare_uci_yelp.py
+.venv/Scripts/python.exe -m src.train data/private/uci_yelp_reviews.csv --dataset "UCI Yelp restaurant sentences (English)" --scope external_pilot
+.venv/Scripts/python.exe -m src.sentiment data/private/sentiment_models/e5.joblib data/private/uci_yelp_reviews.csv data/private/sentiment_models/e5_predictions.csv
+```
+
+The prediction example scores every input review. Use the held-out scores from the training report for evaluation. The fitted classifiers are `majority.joblib`, `tfidf.joblib` and `e5.joblib`. The same private directory holds the split manifest and test errors. A prediction CSV lists label probabilities and the training scope without copying review text. With the OSM café allowlist, the aggregator rejects predictions from the external pilot.
+
+```powershell
+.venv/Scripts/python.exe -X utf8 -m pip install pytest==8.4.2
+.venv/Scripts/python.exe -m pytest -q
+```
 
 ## Reproduce the inspections and proposal draft
 
@@ -46,4 +68,4 @@ The [review collection plan](docs/review_collection.md) describes the evidence s
 
 ## AI use
 
-ChatGPT and Codex assisted with planning, source research, Python inspection scripts, data checks, documentation and proposal drafting. The repository records the evidence and methods for review and reproduction. The student will verify the code and results, conduct the training and evaluation, and present the work.
+ChatGPT and Codex supported planning, source research, data inspection and drafting. Codex implemented the initial sentiment pipeline, ran the external benchmark and generated the evaluation artifacts. The student will verify the code and results, conduct the local café training and evaluation, and present the work.

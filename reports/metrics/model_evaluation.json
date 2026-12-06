@@ -1,0 +1,347 @@
+{
+  "dataset": "UCI Yelp restaurant sentences (English)",
+  "scope": "external_pilot",
+  "data_sha256": "6b30a392952eecc6584e628caa2e24047e5ace9bfc251e979c5291f83c15a0b8",
+  "sklearn_version": "1.7.2",
+  "seed": 42,
+  "rows": 1000,
+  "class_counts": {
+    "positive": 500,
+    "negative": 500
+  },
+  "duplicate_groups": 996,
+  "split_strategy": "duplicate_groups",
+  "partitions": {
+    "train": {
+      "rows": 700,
+      "class_counts": {
+        "positive": 350,
+        "negative": 350
+      }
+    },
+    "validation": {
+      "rows": 150,
+      "class_counts": {
+        "negative": 75,
+        "positive": 75
+      }
+    },
+    "test": {
+      "rows": 150,
+      "class_counts": {
+        "positive": 75,
+        "negative": 75
+      }
+    }
+  },
+  "encoder": {
+    "name": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "format": "ONNX FP32 CPU"
+  },
+  "models": {
+    "majority": {
+      "parameters": {
+        "strategy": "most_frequent"
+      },
+      "validation_macro_f1": 0.3333333333333333,
+      "trials": [
+        {
+          "strategy": "most_frequent",
+          "macro_f1": 0.3333333333333333
+        }
+      ],
+      "test": {
+        "accuracy": 0.5,
+        "macro_f1": 0.3333333333333333,
+        "by_class": {
+          "negative": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1-score": 0.6666666666666666,
+            "support": 75.0
+          },
+          "positive": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 75.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            75,
+            0
+          ],
+          [
+            75,
+            0
+          ]
+        ]
+      },
+      "test_by_language": {
+        "en": {
+          "rows": 150,
+          "accuracy": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "by_class": {
+            "negative": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1-score": 0.6666666666666666,
+              "support": 75.0
+            },
+            "positive": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 75.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              75,
+              0
+            ],
+            [
+              75,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "tfidf": {
+      "parameters": {
+        "analyzer": "char_wb",
+        "ngram_range": [
+          3,
+          5
+        ],
+        "C": 10.0
+      },
+      "validation_macro_f1": 0.752794975724912,
+      "trials": [
+        {
+          "analyzer": "word",
+          "ngram_range": [
+            1,
+            2
+          ],
+          "C": 0.3,
+          "macro_f1": 0.6983779436078467
+        },
+        {
+          "analyzer": "word",
+          "ngram_range": [
+            1,
+            2
+          ],
+          "C": 1.0,
+          "macro_f1": 0.6785714285714286
+        },
+        {
+          "analyzer": "word",
+          "ngram_range": [
+            1,
+            2
+          ],
+          "C": 3.0,
+          "macro_f1": 0.6983779436078467
+        },
+        {
+          "analyzer": "word",
+          "ngram_range": [
+            1,
+            2
+          ],
+          "C": 10.0,
+          "macro_f1": 0.71875
+        },
+        {
+          "analyzer": "char_wb",
+          "ngram_range": [
+            3,
+            5
+          ],
+          "C": 0.3,
+          "macro_f1": 0.7325726510964521
+        },
+        {
+          "analyzer": "char_wb",
+          "ngram_range": [
+            3,
+            5
+          ],
+          "C": 1.0,
+          "macro_f1": 0.7316156736446592
+        },
+        {
+          "analyzer": "char_wb",
+          "ngram_range": [
+            3,
+            5
+          ],
+          "C": 3.0,
+          "macro_f1": 0.7455357142857142
+        },
+        {
+          "analyzer": "char_wb",
+          "ngram_range": [
+            3,
+            5
+          ],
+          "C": 10.0,
+          "macro_f1": 0.752794975724912
+        }
+      ],
+      "test": {
+        "accuracy": 0.8266666666666667,
+        "macro_f1": 0.8266666666666667,
+        "by_class": {
+          "negative": {
+            "precision": 0.8266666666666667,
+            "recall": 0.8266666666666667,
+            "f1-score": 0.8266666666666667,
+            "support": 75.0
+          },
+          "positive": {
+            "precision": 0.8266666666666667,
+            "recall": 0.8266666666666667,
+            "f1-score": 0.8266666666666667,
+            "support": 75.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            62,
+            13
+          ],
+          [
+            13,
+            62
+          ]
+        ]
+      },
+      "test_by_language": {
+        "en": {
+          "rows": 150,
+          "accuracy": 0.8266666666666667,
+          "macro_f1": 0.8266666666666667,
+          "by_class": {
+            "negative": {
+              "precision": 0.8266666666666667,
+              "recall": 0.8266666666666667,
+              "f1-score": 0.8266666666666667,
+              "support": 75.0
+            },
+            "positive": {
+              "precision": 0.8266666666666667,
+              "recall": 0.8266666666666667,
+              "f1-score": 0.8266666666666667,
+              "support": 75.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              62,
+              13
+            ],
+            [
+              13,
+              62
+            ]
+          ]
+        }
+      }
+    },
+    "e5": {
+      "parameters": {
+        "C": 3.0
+      },
+      "validation_macro_f1": 0.9399973332148095,
+      "trials": [
+        {
+          "C": 0.3,
+          "macro_f1": 0.9199857752489331
+        },
+        {
+          "C": 1.0,
+          "macro_f1": 0.9199857752489331
+        },
+        {
+          "C": 3.0,
+          "macro_f1": 0.9399973332148095
+        },
+        {
+          "C": 10.0,
+          "macro_f1": 0.926663407262545
+        },
+        {
+          "C": 30.0,
+          "macro_f1": 0.926663407262545
+        }
+      ],
+      "test": {
+        "accuracy": 0.94,
+        "macro_f1": 0.9399973332148095,
+        "by_class": {
+          "negative": {
+            "precision": 0.9342105263157895,
+            "recall": 0.9466666666666667,
+            "f1-score": 0.9403973509933775,
+            "support": 75.0
+          },
+          "positive": {
+            "precision": 0.9459459459459459,
+            "recall": 0.9333333333333333,
+            "f1-score": 0.9395973154362416,
+            "support": 75.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            71,
+            4
+          ],
+          [
+            5,
+            70
+          ]
+        ]
+      },
+      "test_by_language": {
+        "en": {
+          "rows": 150,
+          "accuracy": 0.94,
+          "macro_f1": 0.9399973332148095,
+          "by_class": {
+            "negative": {
+              "precision": 0.9342105263157895,
+              "recall": 0.9466666666666667,
+              "f1-score": 0.9403973509933775,
+              "support": 75.0
+            },
+            "positive": {
+              "precision": 0.9459459459459459,
+              "recall": 0.9333333333333333,
+              "f1-score": 0.9395973154362416,
+              "support": 75.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              71,
+              4
+            ],
+            [
+              5,
+              70
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "selected_model": "e5"
+}

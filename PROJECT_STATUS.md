@@ -23,12 +23,18 @@
 
 The proposal draft contains the eight official sections, five real geographic records, a measured sentiment distribution chart from the legacy corpus, an annotated app wireframe, milestones for Weeks 9–15 and two concrete fallback plans. It was rendered and checked as three A4 pages. The submission PDF still needs the verified GitHub root of CoffeeSpot AI. [Local PDF draft](output/pdf/proposal_raxmankulova.pdf)
 
+## Phase 3 | Sentiment model and external benchmark | 6 December 2026
+
+- Built text-only preprocessing, duplicate group assignment, venue holdout when feasible, and the three shared-split benchmarks. The English restaurant pilot used 1,000 real, manually labeled UCI sentences in a 700/150/150 split. It contains no venue IDs or Tashkent reviews. [Benchmark provenance](docs/sentiment_benchmark_data.md)
+- Validation selected E5 plus logistic regression. On 150 held-out sentences, E5 achieved 0.9400 macro F1 and 94.00% accuracy. TF-IDF plus logistic regression achieved 0.8267 macro F1 and 82.67% accuracy. The majority baseline achieved 0.3333 macro F1 and 50.00% accuracy. [Model evaluation and confusion matrices](reports/model_evaluation.md)
+- Saved all three classifiers locally. Verified the reloaded E5 classifier on the held-out texts and added a café aggregation command that preserves missing sentiment and rejects external-pilot predictions when joined to OSM. The integrated suite passed 26 tests. [Aggregation interface](docs/cafe_sentiment.md)
+
 ## Planned phases
 
 | Phase | Acceptance evidence |
 | --- | --- |
 | 2. Proposal submission | Confirm a CoffeeSpot AI GitHub root and rebuild the PDF with that link. |
-| 3. Sentiment | Shared leakage-safe split, majority/TF-IDF/E5 benchmarks, metrics and error analysis on usable labeled data. |
+| 3. Local sentiment validation | Collect rights-cleared, manually labeled Tashkent café reviews, then repeat the shared-split comparison and assess language and venue generalization where supported. |
 | 4. Geographic features | Reproducible district grid, boundary filters, projected distance calculations and manually verified POI examples. |
 | 5. Ranking | Evidence-backed explanations, missing-data tests, geographic baseline and results across weight and radius settings. |
 | 6. Streamlit app | Interactive map, 5–10 distinct recommendations, location details, evaluation and methodology pages. |
