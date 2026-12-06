@@ -1,0 +1,4 @@
+matplotlib==3.10.8
+pyproj==3.7.2
+reportlab==4.4.9
+shapely==2.1.2

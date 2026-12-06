@@ -1,0 +1,118 @@
+{
+  "revision": "57502be9171c269d234e6772fcafd66ee353cd21",
+  "sha256": "9020bd2269814ffbfbb1af150e897e978dcb1a7e566e76d60fb5524def91fef3",
+  "rows": 1172,
+  "columns": [
+    "text",
+    "label",
+    "rating"
+  ],
+  "missing_values": {
+    "text": 0,
+    "label": 0,
+    "rating": 0
+  },
+  "labels": {
+    "pos": 930,
+    "neg": 242
+  },
+  "matching_label_and_rating": {
+    "pos_and_5_stars": 930,
+    "neg_and_1_star": 242
+  },
+  "scripts": {
+    "Latin": 813,
+    "Cyrillic": 337,
+    "No alphabetic characters": 13,
+    "Cyrillic + Latin": 9
+  },
+  "exact_duplicates": {
+    "distinct_texts": 1004,
+    "duplicates_after_first": 168,
+    "repeated_groups": 104,
+    "rows_in_repeated_groups": 272,
+    "conflicting_label_groups": 0
+  },
+  "normalized_duplicates": {
+    "distinct_texts": 987,
+    "duplicates_after_first": 185,
+    "repeated_groups": 108,
+    "rows_in_repeated_groups": 293,
+    "conflicting_label_groups": 0
+  },
+  "upstream_split_rows": {
+    "train": 937,
+    "val": 117,
+    "test": 118
+  },
+  "exact_split_overlap": {
+    "groups_in_multiple_splits": 47,
+    "train_test": 24,
+    "train_validation": 24,
+    "validation_test": 3
+  },
+  "normalized_split_overlap": {
+    "groups_in_multiple_splits": 49,
+    "train_test": 26,
+    "train_validation": 26,
+    "validation_test": 3
+  },
+  "first_eight_records": [
+    {
+      "row": 1,
+      "text_characters": 6,
+      "alphabet_scripts": "Latin",
+      "label": "pos",
+      "rating": 5
+    },
+    {
+      "row": 2,
+      "text_characters": 5,
+      "alphabet_scripts": "Cyrillic",
+      "label": "pos",
+      "rating": 5
+    },
+    {
+      "row": 3,
+      "text_characters": 35,
+      "alphabet_scripts": "Latin",
+      "label": "neg",
+      "rating": 1
+    },
+    {
+      "row": 4,
+      "text_characters": 11,
+      "alphabet_scripts": "Latin",
+      "label": "pos",
+      "rating": 5
+    },
+    {
+      "row": 5,
+      "text_characters": 5,
+      "alphabet_scripts": "Cyrillic",
+      "label": "pos",
+      "rating": 5
+    },
+    {
+      "row": 6,
+      "text_characters": 3,
+      "alphabet_scripts": "Latin",
+      "label": "pos",
+      "rating": 5
+    },
+    {
+      "row": 7,
+      "text_characters": 44,
+      "alphabet_scripts": "Latin",
+      "label": "pos",
+      "rating": 5
+    },
+    {
+      "row": 8,
+      "text_characters": 41,
+      "alphabet_scripts": "Cyrillic",
+      "label": "pos",
+      "rating": 5
+    }
+  ]
+}

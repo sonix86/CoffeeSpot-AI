@@ -1,0 +1,37 @@
+# CoffeeSpot AI project status
+
+- Sofiya Raxmankulova, Webster University in Tashkent
+- CSAI-3210, Introduction to Artificial Intelligence
+- Professor Mukhammadmuso Abduzhabbarov
+
+## Phase 0 | Local and repository audit | 6 December 2026
+
+- The starting workspace contained only `.git`. The `master` branch had no commits, tracked files, configured remote, or Git author identity. No local datasets, source files, dependencies or deployment existed.
+- Python 3.11.1 and Git were available. The default `python` resolved to 3.11.1, while the Windows `py` launcher defaulted to 3.14. Use `python` after validating its version, or use `py -3.11`, for the initial project.
+- Public [ReviewGuard](https://github.com/sonix86/ReviewGuard) remained at its original root, with two commits and a README. The planning notes, previous experiment description and leakage lesson are relevant. There was no implementation to carry over.
+- The prospective public URL `https://github.com/sonix86/CoffeeSpot-AI` returned 404. This does not establish whether a private repository exists. No CoffeeSpot AI GitHub root is verified.
+
+## Phase 1 | Initial data feasibility | 6 December 2026
+
+- Started in Yakkasaray because the district and its mapped boundary can be cross-checked. The pilot saved a WGS84 polygon, 1,965 POI objects including 745 inside the district, and 10,499 mapped street ways including 3,614 intersecting the district with positive length. The extract keeps 1 km of context around the boundary. Inside the district were 91 café-tagged objects, including 13 unnamed objects and 14 with the `coffee_shop` cuisine tag. [Geographic inspection and coverage map](reports/geography.md)
+- OpenStreetMap is the primary map data source. OSMnx is available as an alternative Python interface to OSM data. No district-level pedestrian counts were verified. The pilot will label any proxy as an estimate. [National open data portal](https://egov.uz/en/projects/open-data), [Tashkent open data portal](https://opendata.tashkent.uz/eng/), [Tashkent transport authority](https://toshkent.mintrans.uz/en/openfiles)
+- Opened the legacy Uzum Market review file. Its 1,172 rows have 930 positive and 242 negative labels. It has 168 exact duplicate occurrences beyond the first. The sentiment labels correspond exactly to ratings in this file. The upstream train and test splits share 26 normalized review texts and need replacement for any permitted experiment. [Legacy data inspection and chart](reports/legacy_review_inspection.md)
+- No Tashkent café review corpus with verified storage and ML usage rights has been acquired. The fallback is original, consented survey responses from one district, with manual sentiment annotation and private raw text. The pilot form and CSV schema are ready for instrument review. [Review research and collection plan](docs/review_collection.md), [Draft survey](docs/coffee_shop_review_form.md)
+- Rebuilt the geographic exports from the saved capture and the legacy metrics from the pinned upstream CSVs. Both matched the saved files byte for byte. The raw geographic capture remains in a local Git-ignored cache. The included extracts can regenerate the geographic report and figures offline.
+
+## Phase 2 | Submission draft | 6 December 2026
+
+The proposal draft contains the eight official sections, five real geographic records, a measured sentiment distribution chart from the legacy corpus, an annotated app wireframe, milestones for Weeks 9–15 and two concrete fallback plans. It was rendered and checked as three A4 pages. The submission PDF still needs the verified GitHub root of CoffeeSpot AI. [Local PDF draft](output/pdf/proposal_raxmankulova.pdf)
+
+## Planned phases
+
+| Phase | Acceptance evidence |
+| --- | --- |
+| 2. Proposal submission | Confirm a CoffeeSpot AI GitHub root and rebuild the PDF with that link. |
+| 3. Sentiment | Shared leakage-safe split, majority/TF-IDF/E5 benchmarks, metrics and error analysis on usable labeled data. |
+| 4. Geographic features | Reproducible district grid, boundary filters, projected distance calculations and manually verified POI examples. |
+| 5. Ranking | Evidence-backed explanations, missing-data tests, geographic baseline and results across weight and radius settings. |
+| 6. Streamlit app | Interactive map, 5–10 distinct recommendations, location details, evaluation and methodology pages. |
+| 7. Verification and deployment | Passed tests, reproducible results, README with real screenshots, authorized and verified deployment, and a live demo. |
+
+The design and intended evaluation are recorded in [the architecture document](docs/architecture.md).

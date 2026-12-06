@@ -1,0 +1,215 @@
+{
+  "context_point_counts": {
+    "bus_stop_mapping": 261,
+    "cafe": 235,
+    "coffee_retail": 4,
+    "college": 19,
+    "commercial_building": 123,
+    "department_store": 5,
+    "higher_education_building": 38,
+    "mall": 6,
+    "metro_entrance": 26,
+    "metro_station": 8,
+    "office_building": 18,
+    "office_site": 481,
+    "residential_building": 615,
+    "school": 64,
+    "supermarket": 50,
+    "university": 21
+  },
+  "district_area_km2": 14.1,
+  "district_cafes_missing_cuisine": 52,
+  "district_cafes_with_coffee_shop_cuisine_tag": 14,
+  "district_missing_cafe_names": 13,
+  "district_missing_names": 295,
+  "district_point_counts": {
+    "bus_stop_mapping": 107,
+    "cafe": 91,
+    "coffee_retail": 2,
+    "college": 10,
+    "commercial_building": 35,
+    "department_store": 2,
+    "higher_education_building": 24,
+    "mall": 2,
+    "metro_entrance": 3,
+    "metro_station": 1,
+    "office_building": 7,
+    "office_site": 179,
+    "residential_building": 223,
+    "school": 31,
+    "supermarket": 25,
+    "university": 7
+  },
+  "district_point_positions": {
+    "bbox_center": 361,
+    "mapped_node": 384
+  },
+  "district_point_rows": 745,
+  "district_street_counts": {
+    "footway": 1217,
+    "living_street": 310,
+    "path": 6,
+    "pedestrian": 10,
+    "primary": 275,
+    "primary_link": 42,
+    "residential": 33,
+    "secondary": 60,
+    "secondary_link": 3,
+    "service": 1380,
+    "steps": 136,
+    "tertiary": 37,
+    "tertiary_link": 2,
+    "trunk": 38,
+    "trunk_link": 52,
+    "unclassified": 13
+  },
+  "district_street_ways": 3614,
+  "duplicate_osm_ids_in_point_export": 0,
+  "same_named_bus_mapping_pairs_up_to_30m": [
+    {
+      "distance_m": 18.5,
+      "ids": [
+        "node/1178940485",
+        "node/1564090156"
+      ],
+      "name": "махалля \"дилбулак\""
+    },
+    {
+      "distance_m": 29.4,
+      "ids": [
+        "node/13311625722",
+        "node/13311625731"
+      ],
+      "name": "to'qimachilik instituti"
+    },
+    {
+      "distance_m": 7.8,
+      "ids": [
+        "node/13311625792",
+        "node/5836999345"
+      ],
+      "name": "144-sonli maktab"
+    },
+    {
+      "distance_m": 11.1,
+      "ids": [
+        "node/13297033799",
+        "node/5440456687"
+      ],
+      "name": "yakkasaroy tiib"
+    },
+    {
+      "distance_m": 15.8,
+      "ids": [
+        "node/3456860722",
+        "node/7824442891"
+      ],
+      "name": "yakkasaroy tiib"
+    },
+    {
+      "distance_m": 16.2,
+      "ids": [
+        "node/7824442843",
+        "node/7824442844"
+      ],
+      "name": "issiqlik elektr markazi"
+    },
+    {
+      "distance_m": 11.5,
+      "ids": [
+        "node/13297153504",
+        "node/4535187891"
+      ],
+      "name": "doʻstlik bogʻi"
+    },
+    {
+      "distance_m": 15.5,
+      "ids": [
+        "node/13297153505",
+        "node/3709141358"
+      ],
+      "name": "bobur maydoni"
+    },
+    {
+      "distance_m": 8.1,
+      "ids": [
+        "node/13311625784",
+        "node/4447436089"
+      ],
+      "name": "ko'z kasalliklari shifoxonasi"
+    },
+    {
+      "distance_m": 19.0,
+      "ids": [
+        "node/13311625784",
+        "node/6648436685"
+      ],
+      "name": "ko'z kasalliklari shifoxonasi"
+    },
+    {
+      "distance_m": 27.1,
+      "ids": [
+        "node/4447436089",
+        "node/6648436685"
+      ],
+      "name": "ko'z kasalliklari shifoxonasi"
+    },
+    {
+      "distance_m": 9.4,
+      "ids": [
+        "node/3933442259",
+        "way/1501132670"
+      ],
+      "name": "xalq sudi"
+    },
+    {
+      "distance_m": 14.2,
+      "ids": [
+        "node/13359545757",
+        "node/1556076714"
+      ],
+      "name": "toʻqimachilik kombinati"
+    },
+    {
+      "distance_m": 6.1,
+      "ids": [
+        "node/13359545757",
+        "node/964653114"
+      ],
+      "name": "toʻqimachilik kombinati"
+    },
+    {
+      "distance_m": 10.2,
+      "ids": [
+        "node/1556076714",
+        "node/964653114"
+      ],
+      "name": "toʻqimachilik kombinati"
+    },
+    {
+      "distance_m": 14.8,
+      "ids": [
+        "node/13717037604",
+        "node/4491713090"
+      ],
+      "name": "sadiiy mahallasi"
+    },
+    {
+      "distance_m": 23.5,
+      "ids": [
+        "node/4774080722",
+        "node/5147748328"
+      ],
+      "name": "spitamen ko'chasi"
+    },
+    {
+      "distance_m": 13.1,
+      "ids": [
+        "node/5736314612",
+        "node/7824442842"
+      ],
+      "name": "next savdo markazi"
+    }
+  ],
+  "same_named_cafe_pairs_up_to_30m": []
+}
