@@ -1,0 +1,10 @@
+{
+  "candidates_inside_district": 278,
+  "candidates_inside_excluded_areas": 0,
+  "shortlist_count": 8,
+  "minimum_shortlist_geodesic_separation_m": 565.91,
+  "cafes_with_geodesic_checks": 8,
+  "largest_cafe_distance_difference_m": 0.198,
+  "street_distances_checked": 8,
+  "largest_street_distance_difference_m": 0.004
+}

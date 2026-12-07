@@ -1,0 +1,51 @@
+{
+  "district": "Yakkasaroy",
+  "osm_data_at": "2026-12-06T17:34:19Z",
+  "osm_retrieved_at": "2026-12-06T22:36:11+05:00",
+  "attribution": "© OpenStreetMap contributors",
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "measurement_crs": "EPSG:32642",
+  "output_crs": "EPSG:4326",
+  "context_buffer_m": 1000,
+  "grid_spacing_m": 200,
+  "competition_radius_m": 500,
+  "feature_radius_m": 500,
+  "max_walk_distance_m": 60,
+  "candidate_counts": {
+    "in_district": 352,
+    "excluded_by_area": 3,
+    "excluded_by_street_proximity": 71,
+    "retained": 278
+  },
+  "layers": {
+    "all_road_ways": 10499,
+    "walkable_ways": 5757,
+    "pedestrian_ways": 5145,
+    "excluded_area_polygons": 30,
+    "exclusions_layer_available": true,
+    "all_poi_objects": 1965,
+    "cafe_tagged_objects": 235,
+    "cafe_groups": 233,
+    "coffee_retail_objects": 4,
+    "bus_mapped_objects": 261,
+    "bus_access_groups": 221,
+    "metro_stations": 8,
+    "nearby_offices": 481,
+    "nearby_office_buildings": 18,
+    "nearby_universities": 21,
+    "nearby_residential_buildings": 615,
+    "nearby_shopping_centers": 6,
+    "nearby_commercial_facilities": 184,
+    "nearby_transport_stops": 221,
+    "nearby_metro_entrances": 26
+  },
+  "exclusion_provenance": {
+    "osm_data_at": "2026-12-06T18:15:49Z",
+    "retrieved_at": "2026-12-06T23:18:03+05:00",
+    "endpoint": "https://maps.vk.com/osm/tools/overpass/api/interpreter",
+    "attribution": "© OpenStreetMap contributors",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "returned_objects": 97,
+    "unusable_polygon_objects": 1
+  }
+}

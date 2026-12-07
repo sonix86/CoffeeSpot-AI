@@ -29,14 +29,20 @@ The proposal draft contains the eight official sections, five real geographic re
 - Validation selected E5 plus logistic regression. On 150 held-out sentences, E5 achieved 0.9400 macro F1 and 94.00% accuracy. TF-IDF plus logistic regression achieved 0.8267 macro F1 and 82.67% accuracy. The majority baseline achieved 0.3333 macro F1 and 50.00% accuracy. [Model evaluation and confusion matrices](reports/model_evaluation.md)
 - Saved all three classifiers locally. Verified the reloaded E5 classifier on the held-out texts and added a café aggregation command that preserves missing sentiment and rejects external-pilot predictions when joined to OSM. The integrated suite passed 26 tests. [Aggregation interface](docs/cafe_sentiment.md)
 
+## Phases 4 and 5 | Geographic features and ranking | 7 December 2026
+
+- Built the offline geographic pipeline with projected distances, candidate screening and an exclusion layer for mapped water and restricted areas. In Yakkasaray it retained 278 out of 352 in-district points. [Candidate feature metadata](data/processed/candidate_features.json)
+- Scored the candidates and shortlisted eight areas by geography. The leading area scored 75.34/100 at a 500 m competition radius. The export contains part-scores, coordinate links, explanatory evidence and counts for sensitivity across radii, weights and grid spacing. [Location shortlist](data/processed/location_recommendations.csv), [Ranking report](reports/location_ranking.md)
+- Checked all scored points against the district and mapped exclusions. Recomputed café and street distances for the eight areas. Completed a desk spot check of 11 mapped places against primary sources. The analysis has no measured local sentiment or business outcomes. [Distance verification](reports/metrics/location_validation.json), [Source spot check](reports/geographic_validation.md)
+- Reproduced the ranking CSVs, map and verification JSON byte for byte. The project suite passed 49 tests.
+
 ## Planned phases
 
 | Phase | Acceptance evidence |
 | --- | --- |
 | 2. Proposal submission | Confirm a CoffeeSpot AI GitHub root and rebuild the PDF with that link. |
 | 3. Local sentiment validation | Collect rights-cleared, manually labeled Tashkent café reviews, then repeat the shared-split comparison and assess language and venue generalization where supported. |
-| 4. Geographic features | Reproducible district grid, boundary filters, projected distance calculations and manually verified POI examples. |
-| 5. Ranking | Evidence-backed explanations, missing-data tests, geographic baseline and results across weight and radius settings. |
+| 5. Ranking validation | Verify site access in the field and gather independent feedback on selected areas when feasible. |
 | 6. Streamlit app | Interactive map, 5–10 distinct recommendations, location details, evaluation and methodology pages. |
 | 7. Verification and deployment | Passed tests, reproducible results, README with real screenshots, authorized and verified deployment, and a live demo. |
 

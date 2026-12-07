@@ -1,0 +1,316 @@
+{
+  "candidate_count": 278,
+  "scoreable_candidate_count": 278,
+  "shortlist_size": 8,
+  "score_mode": "geography_only",
+  "competition_radius_m": 500,
+  "grid_spacing_m": 200,
+  "shortlist_minimum_separation_m": 450,
+  "weights": {
+    "pedestrian": 30.0,
+    "competition": 25.0,
+    "market_gap": 20.0,
+    "accessibility": 15.0,
+    "facilities": 10.0
+  },
+  "sentiment_supplied": false,
+  "reference_shortlist_ids": [
+    "yakkasaroy-522000-4572800",
+    "yakkasaroy-520600-4570800",
+    "yakkasaroy-520200-4570400",
+    "yakkasaroy-521400-4571400",
+    "yakkasaroy-519000-4568000",
+    "yakkasaroy-519800-4569000",
+    "yakkasaroy-521200-4570800",
+    "yakkasaroy-520600-4568600"
+  ],
+  "geography": {
+    "district": "Yakkasaroy",
+    "osm_data_at": "2026-12-06T17:34:19Z",
+    "osm_retrieved_at": "2026-12-06T22:36:11+05:00",
+    "attribution": "© OpenStreetMap contributors",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "measurement_crs": "EPSG:32642",
+    "output_crs": "EPSG:4326",
+    "context_buffer_m": 1000,
+    "grid_spacing_m": 200,
+    "competition_radius_m": 500,
+    "feature_radius_m": 500,
+    "max_walk_distance_m": 60,
+    "candidate_counts": {
+      "in_district": 352,
+      "excluded_by_area": 3,
+      "excluded_by_street_proximity": 71,
+      "retained": 278
+    },
+    "layers": {
+      "all_road_ways": 10499,
+      "walkable_ways": 5757,
+      "pedestrian_ways": 5145,
+      "excluded_area_polygons": 30,
+      "exclusions_layer_available": true,
+      "all_poi_objects": 1965,
+      "cafe_tagged_objects": 235,
+      "cafe_groups": 233,
+      "coffee_retail_objects": 4,
+      "bus_mapped_objects": 261,
+      "bus_access_groups": 221,
+      "metro_stations": 8,
+      "nearby_offices": 481,
+      "nearby_office_buildings": 18,
+      "nearby_universities": 21,
+      "nearby_residential_buildings": 615,
+      "nearby_shopping_centers": 6,
+      "nearby_commercial_facilities": 184,
+      "nearby_transport_stops": 221,
+      "nearby_metro_entrances": 26
+    },
+    "exclusion_provenance": {
+      "osm_data_at": "2026-12-06T18:15:49Z",
+      "retrieved_at": "2026-12-06T23:18:03+05:00",
+      "endpoint": "https://maps.vk.com/osm/tools/overpass/api/interpreter",
+      "attribution": "© OpenStreetMap contributors",
+      "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "returned_objects": 97,
+      "unusable_polygon_objects": 1
+    }
+  },
+  "baseline": {
+    "common_ranked_candidates": 278,
+    "spearman_rank_correlation": 0.607094,
+    "shortlist_size": 8,
+    "shortlist_overlap": 2,
+    "shortlist_jaccard": 0.142857,
+    "mean_distance_to_closest_scenario_shortlist_m": 502.0,
+    "reference_areas_within_250m_of_scenario": 4,
+    "reference_candidates_within_250m_ids": [
+      "yakkasaroy-522000-4572800",
+      "yakkasaroy-520600-4570800",
+      "yakkasaroy-521400-4571400",
+      "yakkasaroy-520600-4568600"
+    ],
+    "reference_first_retained": false,
+    "retained_candidate_ids": [
+      "yakkasaroy-520600-4568600",
+      "yakkasaroy-520600-4570800"
+    ],
+    "scenario_shortlist_ids": [
+      "yakkasaroy-521800-4572800",
+      "yakkasaroy-522200-4570800",
+      "yakkasaroy-522200-4573200",
+      "yakkasaroy-520600-4570800",
+      "yakkasaroy-521400-4571200",
+      "yakkasaroy-520600-4568600",
+      "yakkasaroy-520200-4571400",
+      "yakkasaroy-521800-4571600"
+    ]
+  },
+  "sensitivity": [
+    {
+      "name": "competition_300m",
+      "competition_radius_m": 300,
+      "weights": {
+        "pedestrian": 30.0,
+        "competition": 25.0,
+        "market_gap": 20.0,
+        "accessibility": 15.0,
+        "facilities": 10.0
+      },
+      "score_mode": "geography_only",
+      "common_ranked_candidates": 278,
+      "spearman_rank_correlation": 0.911925,
+      "shortlist_size": 8,
+      "shortlist_overlap": 0,
+      "shortlist_jaccard": 0.0,
+      "mean_distance_to_closest_scenario_shortlist_m": 823.2,
+      "reference_areas_within_250m_of_scenario": 3,
+      "reference_candidates_within_250m_ids": [
+        "yakkasaroy-522000-4572800",
+        "yakkasaroy-520200-4570400",
+        "yakkasaroy-521400-4571400"
+      ],
+      "reference_first_retained": false,
+      "retained_candidate_ids": [],
+      "scenario_shortlist_ids": [
+        "yakkasaroy-522200-4572800",
+        "yakkasaroy-521400-4571200",
+        "yakkasaroy-520800-4570600",
+        "yakkasaroy-521200-4571800",
+        "yakkasaroy-521400-4570600",
+        "yakkasaroy-520200-4570200",
+        "yakkasaroy-522000-4571800",
+        "yakkasaroy-520600-4571600"
+      ]
+    },
+    {
+      "name": "competition_1000m",
+      "competition_radius_m": 1000,
+      "weights": {
+        "pedestrian": 30.0,
+        "competition": 25.0,
+        "market_gap": 20.0,
+        "accessibility": 15.0,
+        "facilities": 10.0
+      },
+      "score_mode": "geography_only",
+      "common_ranked_candidates": 278,
+      "spearman_rank_correlation": 0.870712,
+      "shortlist_size": 8,
+      "shortlist_overlap": 1,
+      "shortlist_jaccard": 0.066667,
+      "mean_distance_to_closest_scenario_shortlist_m": 278.1,
+      "reference_areas_within_250m_of_scenario": 4,
+      "reference_candidates_within_250m_ids": [
+        "yakkasaroy-520200-4570400",
+        "yakkasaroy-519000-4568000",
+        "yakkasaroy-521200-4570800",
+        "yakkasaroy-520600-4568600"
+      ],
+      "reference_first_retained": false,
+      "retained_candidate_ids": [
+        "yakkasaroy-519000-4568000"
+      ],
+      "scenario_shortlist_ids": [
+        "yakkasaroy-520000-4570400",
+        "yakkasaroy-520000-4568600",
+        "yakkasaroy-519000-4568000",
+        "yakkasaroy-522200-4573200",
+        "yakkasaroy-520600-4568400",
+        "yakkasaroy-521200-4571000",
+        "yakkasaroy-520800-4571400",
+        "yakkasaroy-520800-4570600"
+      ]
+    },
+    {
+      "name": "lower_competition_priority",
+      "competition_radius_m": 500,
+      "weights": {
+        "pedestrian": 25,
+        "competition": 40,
+        "market_gap": 20,
+        "accessibility": 10,
+        "facilities": 5
+      },
+      "score_mode": "geography_only",
+      "common_ranked_candidates": 278,
+      "spearman_rank_correlation": 0.906794,
+      "shortlist_size": 8,
+      "shortlist_overlap": 5,
+      "shortlist_jaccard": 0.454545,
+      "mean_distance_to_closest_scenario_shortlist_m": 225.0,
+      "reference_areas_within_250m_of_scenario": 6,
+      "reference_candidates_within_250m_ids": [
+        "yakkasaroy-522000-4572800",
+        "yakkasaroy-520600-4570800",
+        "yakkasaroy-520200-4570400",
+        "yakkasaroy-519000-4568000",
+        "yakkasaroy-519800-4569000",
+        "yakkasaroy-520600-4568600"
+      ],
+      "reference_first_retained": true,
+      "retained_candidate_ids": [
+        "yakkasaroy-519800-4569000",
+        "yakkasaroy-520200-4570400",
+        "yakkasaroy-520600-4568600",
+        "yakkasaroy-520600-4570800",
+        "yakkasaroy-522000-4572800"
+      ],
+      "scenario_shortlist_ids": [
+        "yakkasaroy-522000-4572800",
+        "yakkasaroy-520600-4570800",
+        "yakkasaroy-520600-4568600",
+        "yakkasaroy-519800-4569000",
+        "yakkasaroy-519800-4569800",
+        "yakkasaroy-519000-4567800",
+        "yakkasaroy-520200-4571400",
+        "yakkasaroy-520200-4570400"
+      ]
+    },
+    {
+      "name": "transit_priority",
+      "competition_radius_m": 500,
+      "weights": {
+        "pedestrian": 25,
+        "competition": 15,
+        "market_gap": 20,
+        "accessibility": 30,
+        "facilities": 10
+      },
+      "score_mode": "geography_only",
+      "common_ranked_candidates": 278,
+      "spearman_rank_correlation": 0.926922,
+      "shortlist_size": 8,
+      "shortlist_overlap": 4,
+      "shortlist_jaccard": 0.333333,
+      "mean_distance_to_closest_scenario_shortlist_m": 207.5,
+      "reference_areas_within_250m_of_scenario": 5,
+      "reference_candidates_within_250m_ids": [
+        "yakkasaroy-522000-4572800",
+        "yakkasaroy-520200-4570400",
+        "yakkasaroy-519000-4568000",
+        "yakkasaroy-521200-4570800",
+        "yakkasaroy-520600-4568600"
+      ],
+      "reference_first_retained": false,
+      "retained_candidate_ids": [
+        "yakkasaroy-519000-4568000",
+        "yakkasaroy-520200-4570400",
+        "yakkasaroy-520600-4568600",
+        "yakkasaroy-521200-4570800"
+      ],
+      "scenario_shortlist_ids": [
+        "yakkasaroy-522200-4572800",
+        "yakkasaroy-521200-4570800",
+        "yakkasaroy-520200-4570400",
+        "yakkasaroy-521200-4571600",
+        "yakkasaroy-520400-4571000",
+        "yakkasaroy-519000-4568000",
+        "yakkasaroy-520600-4568600",
+        "yakkasaroy-520800-4570400"
+      ]
+    },
+    {
+      "name": "candidate_grid_250m",
+      "competition_radius_m": 500,
+      "grid_spacing_m": 250,
+      "weights": {
+        "pedestrian": 30.0,
+        "competition": 25.0,
+        "market_gap": 20.0,
+        "accessibility": 15.0,
+        "facilities": 10.0
+      },
+      "score_mode": "geography_only",
+      "common_ranked_candidates": 11,
+      "spearman_rank_correlation": 1.0,
+      "shortlist_size": 8,
+      "shortlist_overlap": 1,
+      "shortlist_jaccard": 0.066667,
+      "mean_distance_to_closest_scenario_shortlist_m": 196.6,
+      "reference_areas_within_250m_of_scenario": 7,
+      "reference_candidates_within_250m_ids": [
+        "yakkasaroy-522000-4572800",
+        "yakkasaroy-520600-4570800",
+        "yakkasaroy-520200-4570400",
+        "yakkasaroy-521400-4571400",
+        "yakkasaroy-519000-4568000",
+        "yakkasaroy-521200-4570800",
+        "yakkasaroy-520600-4568600"
+      ],
+      "reference_first_retained": false,
+      "retained_candidate_ids": [
+        "yakkasaroy-519000-4568000"
+      ],
+      "scenario_shortlist_ids": [
+        "yakkasaroy-522000-4572750",
+        "yakkasaroy-520750-4570750",
+        "yakkasaroy-520250-4570500",
+        "yakkasaroy-520500-4568500",
+        "yakkasaroy-522000-4573250",
+        "yakkasaroy-519000-4568000",
+        "yakkasaroy-521250-4570750",
+        "yakkasaroy-521250-4571500"
+      ]
+    }
+  ]
+}

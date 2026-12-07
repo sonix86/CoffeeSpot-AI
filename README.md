@@ -8,10 +8,11 @@ The intended app uses mapped competitor, demand and accessibility data alongside
 
 ## Current status
 
-The workspace contains the geographic pilot and a sentiment training and inference pipeline. Follow [project status](PROJECT_STATUS.md) for completed work and outstanding requirements.
+The workspace contains a sentiment training and inference pipeline and an offline location ranking for Yakkasaray. Follow [project status](PROJECT_STATUS.md) for completed work and outstanding requirements.
 
 - [Architecture and evaluation design](docs/architecture.md)
 - [Yakkasaray geographic inspection and map](reports/geography.md)
+- [Location shortlist, map, verification and sensitivity results](reports/location_ranking.md)
 - [Legacy product review inspection](reports/legacy_review_inspection.md)
 - [External restaurant sentiment benchmark data](docs/sentiment_benchmark_data.md)
 - [Model comparison, confusion matrices and error analysis](reports/model_evaluation.md)
@@ -43,6 +44,19 @@ The prediction example scores every input review. Use the held-out scores from t
 .venv/Scripts/python.exe -X utf8 -m pip install pytest==8.4.2
 .venv/Scripts/python.exe -m pytest -q
 ```
+
+## Rank areas for a new coffee shop
+
+The offline pilot scored 278 Yakkasaray candidates and shortlisted eight search areas. It uses mapped geography while local review evidence is pending. Add the geographic packages to the model environment, then run the snapshot, ranking and verification commands from the repository root.
+
+```powershell
+.venv/Scripts/python.exe -X utf8 -m pip install pyproj==3.7.2 shapely==2.1.2
+.venv/Scripts/python.exe -m src.geo_features
+.venv/Scripts/python.exe -m src.rank_locations
+.venv/Scripts/python.exe -m scripts.verify_location_ranking
+```
+
+The [recommendation CSV](data/processed/location_recommendations.csv) includes part-scores, nearest café distance, coordinates, explanations and OpenStreetMap links. Pass `--radius 300` or `--radius 1000` to change the competition distance. `--sentiment` accepts approved local café aggregates produced by `src.cafe_sentiment`. The default ranking command writes the CSVs, a map and sensitivity metrics. [Ranking methodology and results](reports/location_ranking.md)
 
 ## Reproduce the inspections and proposal draft
 
