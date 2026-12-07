@@ -1,0 +1,105 @@
+.stApp {
+    background: #faf7f0;
+}
+
+[data-testid="stMainBlockContainer"] {
+    max-width: 91rem;
+    padding-top: 3.75rem;
+    padding-bottom: 3rem;
+}
+
+.dashboard-intro {
+    margin: 0 0 .35rem;
+    padding: .15rem 0 .8rem;
+    border-bottom: 1px solid #e0d6c7;
+}
+
+.dashboard-intro .project-name {
+    color: #395c43;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: .015em;
+}
+
+.dashboard-intro h1 {
+    color: #2d231b;
+    font: 700 clamp(2.2rem, 4vw, 3.8rem)/1.06 Georgia, Cambria, serif;
+    letter-spacing: -.045em;
+    margin: .48rem 0 .45rem;
+    padding: 0;
+}
+
+.dashboard-intro p {
+    color: #655546;
+    font-size: 1rem;
+    margin: 0 0 .2rem;
+}
+
+.st-key-run-overview, .st-key-ranked-results, .st-key-area-metrics {
+    background: #fffdf8;
+    border-color: #e4d9c9;
+}
+
+.st-key-run-overview [data-testid="stMetricLabel"],
+.st-key-area-metrics [data-testid="stMetricLabel"] {
+    color: #685949;
+}
+
+.st-key-run-overview [data-testid="stMetricValue"],
+.st-key-area-metrics [data-testid="stMetricValue"] {
+    color: #325c41;
+    font-size: clamp(1.2rem, 2vw, 1.8rem);
+}
+
+.st-key-ranked-results [role="radiogroup"] {
+    gap: .28rem;
+}
+
+.st-key-ranked-results [data-testid="stRadioOption"] {
+    display: flex;
+    margin: 0;
+    padding: .35rem .4rem;
+    border-radius: .4rem;
+    border-bottom: 1px solid #eee5d7;
+    font-variant-numeric: tabular-nums;
+}
+
+.st-key-ranked-results [data-testid="stRadioOption"][data-selected="true"] {
+    background: #e7efe1;
+    border-color: #d6e3d0;
+}
+
+[data-testid="stSidebar"] [data-testid="stHeading"] h2 {
+    font-family: Georgia, Cambria, serif;
+    font-size: 1.4rem;
+}
+
+@media (max-width: 900px) {
+    [data-testid="stMainBlockContainer"] {
+        padding-top: 3.4rem;
+    }
+    .dashboard-intro h1 {
+        font-size: clamp(1.8rem, 7vw, 3rem);
+    }
+}
+
+@media (max-width: 640px) {
+    [data-testid="stMainBlockContainer"] {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    .st-key-run-overview [data-testid="stHorizontalBlock"],
+    .st-key-area-metrics [data-testid="stHorizontalBlock"] {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: .65rem;
+    }
+    .st-key-run-overview [data-testid="stColumn"],
+    .st-key-area-metrics [data-testid="stColumn"] {
+        width: auto;
+        min-width: 0;
+    }
+    .stPlotlyChart .modebar {
+        display: none !important;
+    }
+}

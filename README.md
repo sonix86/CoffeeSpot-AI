@@ -2,13 +2,31 @@
 
 **AI-Powered Coffee Shop Location Recommendation System for Tashkent**
 
-CoffeeSpot AI is a CSAI-3210 university project by Sofiya Raxmankulova at Webster University in Tashkent. It will help an entrepreneur shortlist areas to visit when looking for a site for a new coffee shop. The first pilot covers Yakkasaray district.
+CoffeeSpot AI is a CSAI-3210 university project by Sofiya Raxmankulova at Webster University in Tashkent. The pilot helps an entrepreneur shortlist areas to visit when looking for a site for a new coffee shop in Yakkasaray district.
 
-The intended app uses mapped competitor, demand and accessibility data alongside sentiment evidence where reviews are available. It will show an interactive map, five to ten ranked areas, the evidence behind each score, and coverage and uncertainty information. Each result is a search area that needs on-site and property checks.
+The app uses mapped competition, demand and accessibility data. It shows an interactive map, five to ten ranked areas, the evidence behind each score and the available-data indicator. Local sentiment can inform the score when eligible café review evidence is available. Each result is a search area that needs on-site and property checks.
+
+## Run the dashboard
+
+Use Python 3.11 from the repository root. The app reads a saved geographic snapshot and starts with the verified 500 m ranking. The first screen includes an interactive map, adjustable ranking settings, and a downloadable shortlist. The other pages show the evaluation and methodology.
+
+```powershell
+py -3.11 -m venv .venv
+.venv/Scripts/python.exe -X utf8 -m pip install -r requirements.txt
+.venv/Scripts/python.exe -m streamlit run app.py --server.address 127.0.0.1
+```
+
+Open [localhost:8501](http://127.0.0.1:8501). Select a competition radius and shortlist size, then choose **Analyze locations**. Select an area from the ranked list or the map to inspect the score and surrounding places.
+
+![CoffeeSpot AI location dashboard](reports/screenshots/explore-locations.png)
+
+The app serves the saved map and geographic features from disk. Rebuild the feature bundle after updating the geographic snapshot with `.venv/Scripts/python.exe -m src.dashboard_data --rebuild`. The current app runs locally. For a future Streamlit Community Cloud deployment, the entry point is `app.py`, with Python 3.11 and the root `requirements.txt`. [Streamlit Community Cloud app dependencies](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/app-dependencies)
+
+With eligible, approved Tashkent café aggregates available, set `COFFEESPOT_CAFE_SENTIMENT` to the local path produced by `src.cafe_sentiment` with the OSM allowlist. The app switches to a review-supported score when the evidence meets the existing coverage rules. [Café sentiment interface](docs/cafe_sentiment.md)
 
 ## Current status
 
-The workspace contains a sentiment training and inference pipeline and an offline location ranking for Yakkasaray. Follow [project status](PROJECT_STATUS.md) for completed work and outstanding requirements.
+The workspace contains a local Streamlit dashboard, a sentiment training and inference pipeline, and an offline location ranking for Yakkasaray. Follow [project status](PROJECT_STATUS.md) for completed work and outstanding requirements.
 
 - [Architecture and evaluation design](docs/architecture.md)
 - [Yakkasaray geographic inspection and map](reports/geography.md)
@@ -20,7 +38,7 @@ The workspace contains a sentiment training and inference pipeline and an offlin
 - [Café review source and permission checks](docs/review_collection.md)
 - [Original review survey draft](docs/coffee_shop_review_form.md)
 
-The external restaurant benchmark has 1,000 manually labeled English sentences. On its 150-row test split, E5 + logistic regression obtained **0.9400 macro F1**, compared with **0.8267** for TF-IDF + logistic regression and **0.3333** for the majority baseline. A confirmed Tashkent café review training set, local sentiment evaluation, the app and deployment are pending.
+The external restaurant benchmark has 1,000 manually labeled English sentences. On its 150-row test split, E5 + logistic regression obtained **0.9400 macro F1**, compared with **0.8267** for TF-IDF + logistic regression and **0.3333** for the majority baseline. The Tashkent café review dataset, local sentiment evaluation and public deployment are pending.
 
 ## How the AI components will connect
 
@@ -42,7 +60,7 @@ The prediction example scores every input review. Use the held-out scores from t
 
 ```powershell
 .venv/Scripts/python.exe -X utf8 -m pip install pytest==8.4.2
-.venv/Scripts/python.exe -m pytest -q
+.venv/Scripts/python.exe -m pytest -q tests/test_review_data.py tests/test_sentiment.py tests/test_cafe_sentiment.py
 ```
 
 ## Rank areas for a new coffee shop

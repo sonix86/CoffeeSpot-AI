@@ -36,6 +36,13 @@ The proposal draft contains the eight official sections, five real geographic re
 - Checked all scored points against the district and mapped exclusions. Recomputed café and street distances for the eight areas. Completed a desk spot check of 11 mapped places against primary sources. The analysis has no measured local sentiment or business outcomes. [Distance verification](reports/metrics/location_validation.json), [Source spot check](reports/geographic_validation.md)
 - Reproduced the ranking CSVs, map and verification JSON byte for byte. The project suite passed 49 tests.
 
+## Phase 6 | Local Streamlit dashboard | 7 December 2026
+
+- Implemented the location explorer with an interactive OpenStreetMap snapshot, candidate selection, alternative map layers, adjustable competition radius and weights, per-area evidence and CSV download. The default view matches the verified 500 m shortlist. [Dashboard screenshot](reports/screenshots/explore-locations.png)
+- Added dedicated model evaluation and methodology pages. The app reads the evaluation from the saved pilot metrics. The live ranking defaults to geography only while local reviews are pending. It can consume approved café aggregates once coverage is sufficient. [Model evaluation screenshot](reports/screenshots/model-evaluation.png)
+- Packaged offline candidate features for 300 m, 500 m and 1 km. Rebuilding the feature bundle produced identical bytes. App dependencies are pinned separately from training dependencies. The project suite passed 61 tests. [Launch instructions](README.md#run-the-dashboard)
+- Verified in Chrome with desktop and 390 px mobile viewports. Browser checks covered a map-marker click, shortlist selection, radius changes, layer controls, CSV download, model selection and methodology navigation. The tested workflow loaded resources from the local app server.
+
 ## Planned phases
 
 | Phase | Acceptance evidence |
@@ -43,7 +50,6 @@ The proposal draft contains the eight official sections, five real geographic re
 | 2. Proposal submission | Confirm a CoffeeSpot AI GitHub root and rebuild the PDF with that link. |
 | 3. Local sentiment validation | Collect rights-cleared, manually labeled Tashkent café reviews, then repeat the shared-split comparison and assess language and venue generalization where supported. |
 | 5. Ranking validation | Verify site access in the field and gather independent feedback on selected areas when feasible. |
-| 6. Streamlit app | Interactive map, 5–10 distinct recommendations, location details, evaluation and methodology pages. |
 | 7. Verification and deployment | Passed tests, reproducible results, README with real screenshots, authorized and verified deployment, and a live demo. |
 
 The design and intended evaluation are recorded in [the architecture document](docs/architecture.md).
