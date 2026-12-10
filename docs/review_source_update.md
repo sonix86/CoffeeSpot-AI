@@ -1,0 +1,31 @@
+# Sharh academic café review source
+
+On 10 December 2026, CoffeeSpot AI collected 16 existing reviews from a noncommercial academic release for a separate Tashkent café text study. This is a private, unlabeled candidate queue for human review. The seven-branch Yakkasaray survey and the location ranking continue to use their own evidence.
+
+## Provenance and permission
+
+Sanatbek Matlatipov published version 4.0 of *An Annotated Corpus of Uzbek Business Reviews for Aspect-Based Sentiment Analysis* on Zenodo on 8 November 2026. The release README attributes its reviews to Sharh, states that platform owner Commeta granted permission for academic research, and specifies CC BY-NC 4.0. It reports that reviewer names, posting dates and links were removed. The original texts and the selected queue are stored locally in the Git-ignored `data/private/sharh` folder. Use of this pilot is limited to the noncommercial academic scope. [Zenodo release](https://doi.org/10.5281/zenodo.24057870), [Publisher README](https://zenodo.org/records/24057870/files/01_README.md?download=1), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+
+The official `uzbek_multi_domain_absa.jsonl` asset contains **3,608** parsed records. Its 1,740,851-byte payload matches the Zenodo API's MD5 `066dc4fb3c50e9535de20b091ab9d474`. Its SHA-256 is `b563cad44b554e5ff8f7f1372e6ca5bf818c58dc7e60440881a51a6f93111090`. The README describes 5,038 records for the larger corpus and calls the JSONL equivalent, so the measured 3,608 denominator is specific to this pinned asset. [Official file metadata](https://zenodo.org/api/records/24057870)
+
+## Accepted names and counts
+
+The importer matches three café names exactly after Unicode normalization, case folding and collapsing whitespace. Independent venue references substantiate the names and their Tashkent presence. The dataset provides a business name and no per-review branch address, so `cafe_id` stays blank. Pie Republic has multiple locations in Tashkent.
+
+| Deposited business name | Reviews retained | Venue evidence |
+| --- | ---: | --- |
+| FreshCa.fe | 1 | The dated local business catalogue identifies the distinctive name, café category and 15 Shastri Street in Mirzo Ulugbek. The Afisha venue entry corroborates the name and address. [Golden Pages](https://www.goldenpages.uz/uz/company/?Id=91523), [Afisha](https://www.afisha.uz/uz/places/freshcafe) |
+| Pie Republic | 13 | Its investor's case study identifies a Tashkent café and a second location. The airport operator independently confirms another café under the same brand in Tashkent. [Investor case study](https://www.investinvisions.com/wp-content/uploads/2025/02/IIV_Broschuere_Follow-the-Impact_DE_2025.pdf#page=14), [Uzbekistan Airports](https://t.me/s/uzbairportsuz?after=3794) |
+| Arrows & Sparrows Uzbekistan | 2 | The operator lists this café by its full local name and places it in Tashkent City Park. [Memories Group](https://www.memoriesgroup.uz/our-projects) |
+
+All 16 records have distinct source identifiers and normalized text. FreshCa.fe and Arrows & Sparrows Uzbekistan contribute few examples, while Pie Republic accounts for 13 of 16. Socials Cafe and other ambiguous matches are outside this queue. For example, the operator lists Socials branches in both Tashkent and Namangan. [Socials operator branch list](https://www.memoriesgroup.uz/our-projects)
+
+The queue carries the text, source, license, source release and a brand/city linkage with unverified branch status. Review-level labels, ratings, exact visit timing and language are blank. The aspect labels in the deposit provide a separate annotation task and were omitted. Read the selected texts privately to check applicability, remove identifying details and assign overall sentiment manually before measuring model performance. The small, brand-skewed queue can support an exploratory error check. A diverse held-out set is still needed for a robust conclusion about Tashkent cafés.
+
+## Reproduce the private queue
+
+```powershell
+.venv/Scripts/python.exe -m scripts.prepare_sharh_cafes
+```
+
+The script downloads the pinned file when the local source is absent, checks the official checksum and keeps output in `data/private/sharh/tashkent_cafe_review_queue.csv` by default. Provide a new `--output` path to reproduce the queue without overwriting a previous file. The code preserves selected review text with surrounding whitespace trimmed and adds documented source and linkage fields.

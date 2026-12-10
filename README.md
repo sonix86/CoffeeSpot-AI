@@ -34,6 +34,8 @@ The separate participant form accepts original feedback for the verified Yakkasa
 
 [Open the local survey](http://127.0.0.1:8502). The [collection guide](docs/review_collection.md) covers the consent, response count and private annotation export. [Verified pilot branches](reports/review_pilot_roster.md)
 
+The project also has a separate private academic queue of 16 existing Tashkent café reviews from Sharh. It retains brand and city evidence, with branch IDs and overall sentiment labels pending. [Sharh provenance and counts](docs/review_source_update.md)
+
 ## Current status
 
 The workspace contains a local Streamlit dashboard, a sentiment training and inference pipeline, and an offline location ranking for Yakkasaray. Follow [project status](PROJECT_STATUS.md) for completed work and outstanding requirements.
@@ -48,7 +50,7 @@ The workspace contains a local Streamlit dashboard, a sentiment training and inf
 - [Café review source and permission checks](docs/review_collection.md)
 - [Original review survey draft](docs/coffee_shop_review_form.md)
 
-The external restaurant benchmark has 1,000 manually labeled English sentences. On its 150-row test split, E5 + logistic regression obtained **0.9400 macro F1**, compared with **0.8267** for TF-IDF + logistic regression and **0.3333** for the majority baseline. The Tashkent café review dataset, local sentiment evaluation and public deployment are pending.
+The external restaurant benchmark has 1,000 manually labeled English sentences. On its 150-row test split, E5 + logistic regression obtained **0.9400 macro F1**, compared with **0.8267** for TF-IDF + logistic regression and **0.3333** for the majority baseline. A labeled Tashkent café test set, local sentiment evaluation and public deployment are pending.
 
 ## How the AI components will connect
 

@@ -48,6 +48,7 @@ The proposal draft contains the eight official sections, five real geographic re
 - Verified seven Yakkasaray branches against the existing OpenStreetMap snapshot and first-party venue material. The private intake form uses those branch IDs and supports Russian, Uzbek and English prompts. [Pilot branch evidence](reports/review_pilot_roster.md)
 - Added a consent check, visit eligibility, private response codes, withdrawal and a 90-day response expiry. The annotation export contains only active responses and leaves sentiment labels blank pending review. [Participant form and operator workflow](docs/review_collection.md)
 - Started the form on the local operator computer. Chrome displayed all seven branches. The full suite passed 81 tests, with test responses confined to temporary databases. The live survey had zero responses at launch. [Local participant form](http://127.0.0.1:8502)
+- Imported 16 unique reviews from three Tashkent café brands from the permission-documented Sharh academic release. Verified the deposited file, omitted ratings and aspect labels, and saved the academic queue privately. These records have brand and city linkage. Exact branch links and manual overall sentiment labels are pending. [Sharh provenance and counts](docs/review_source_update.md)
 
 ## Planned phases
 
