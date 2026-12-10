@@ -22,6 +22,12 @@ All 16 records have distinct source identifiers and normalized text. FreshCa.fe 
 
 The queue carries the text, source, license, source release and a brand/city linkage with unverified branch status. Review-level labels, ratings, exact visit timing and language are blank. The aspect labels in the deposit provide a separate annotation task and were omitted. Read the selected texts privately to check applicability, remove identifying details and assign overall sentiment manually before measuring model performance. The small, brand-skewed queue can support an exploratory error check. A diverse held-out set is still needed for a robust conclusion about Tashkent cafés.
 
+## Initial annotations and class coverage
+
+The student supplied 11 definite positive labels and three tentative positive labels. Two responses had no definite label. No response received a negative ground-truth label. The frozen English-trained E5 classifier agreed with nine of the 11 definite positive labels and with all three tentative labels. This check describes recall on the small annotated positive subset. Negative-class recall and macro F1 need independently labeled examples from both classes.
+
+The full `uzbek_multi_domain_absa_full.json` archive was checked separately. Its 4,024,826 bytes matched the published MD5 `952930ef853e69f2cb385d8ea3b8ce3a`, and it contained 5,038 records. The same three confirmed brands matched the same 16 source IDs and texts. This full-file comparison added no examples for those brands. Star ratings were used as a search aid and kept outside the annotation and classifier input. [Full archive metadata](https://zenodo.org/api/records/24057870)
+
 ## Reproduce the private queue
 
 ```powershell
