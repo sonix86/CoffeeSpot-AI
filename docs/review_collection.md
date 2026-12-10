@@ -1,5 +1,26 @@
 # Coffee shop review data feasibility
 
+## Open the local participant form
+
+The digital survey accepts original feedback in Uzbek, Russian and English for the [verified Yakkasaray pilot branches](../data/templates/pilot_cafes.csv). The interface is available in Russian, Uzbek Latin and English. Review language labels also cover Uzbek Cyrillic and mixed-language feedback. The form requests adult, recent firsthand visits and explicit consent for private storage and academic use. It records the chosen branch, language, text and optional visit month. Each participant gets a private code for withdrawing their response through the same form.
+
+```powershell
+.venv/Scripts/python.exe -m streamlit run review_survey.py --server.address 127.0.0.1 --server.port 8502
+.venv/Scripts/python.exe -m src.review_intake --status
+```
+
+Open [the local survey](http://127.0.0.1:8502) on the operator's computer. The first submission creates `data/private/review_intake.sqlite3`. The collection records the consent version and stores a digest of the withdrawal code. Responses expire after 90 days and the next intake, status, export or withdrawal operation removes expired rows. Recruitment takes place separately with real customers. The pilot target is 20–30 usable responses across the verified branches.
+
+Create an operator-only queue for redaction and annotation after responses arrive.
+
+```powershell
+.venv/Scripts/python.exe -m src.review_intake --export
+```
+
+The default destination is `data/private/review_queue.csv`. Choose a new private filename for each fresh export to preserve any annotation work. Open original text in a text editor or import the text column as plain text. Remove any identifying information before annotating and keep labels blank until manually assessed. Export snapshots and derived files need separate cleanup after withdrawal or expiry. Refresh the authorized review IDs before reusing copies for training. The study reports aggregate results and keeps individual replies in private storage.
+
+## Initial source check
+
 Checked on 6 December 2026. CoffeeSpot AI currently has **zero accepted Tashkent coffee shop reviews**. The source check found research corpora with related text, but found no source with verified permission and enough branch information for the planned local training, evaluation, and deployment. No third-party review text was imported. The approximate 500-review goal is a collection target.
 
 ## Sources checked
@@ -18,8 +39,8 @@ For new third-party sources, keep a dated record of the source, version, reviewe
 ## Plan B for the pilot district
 
 1. Build the branch list from verified café records in the selected district. Check that each branch is operating and serves coffee. Assign or reuse a stable `cafe_id` for each branch. Record the location source separately from the review source.
-2. Start with a pilot target of 20–30 usable responses spread over roughly 5–8 branches where practical. Invite voluntary feedback from adult customers with firsthand visits within the last six months, using a neutral prompt and a mix of venues, weekdays, weekends, and times. Use the [participant form draft](coffee_shop_review_form.md) in the languages participants can understand. Ask for one original response per participant per branch. The student controls recruitment and can obtain the café's permission if soliciting on-site.
-3. Record the branch, language, and optional visit month. Give participants a random response code so they can request withdrawal without providing contact information. Review the returned text privately and redact identifying details before annotation. Store the source and a record of the consent version for each retained response. Use the project contact and retention dates filled in on the participant form.
+2. Start with a pilot target of 20–30 usable responses spread over the verified branches where practical. Invite voluntary feedback from adult customers with firsthand visits within the last six months, using a neutral prompt and a mix of venues, weekdays, weekends, and times. Use the local survey in a language the participant understands. Ask for one original response per participant per branch. The student controls recruitment and can obtain the café's permission if soliciting on-site. For paper collection, complete the placeholders in the [participant form draft](coffee_shop_review_form.md).
+3. Record the branch, language, and optional visit month. Give participants a random response code so they can request withdrawal without providing contact information. Review the returned text privately and redact identifying details before annotation. Store the source and a record of the consent version for each retained response. The digital survey provides a 90-day response window and self-service withdrawal.
 4. Review the pilot for usable yield, venue coverage, language coverage, and counts by sentiment label. Extend recruitment toward 500 usable responses as time and participation allow. Seek a broader range of visits and venues if one class or language is sparse. Record the actual recruitment channels, class and branch counts, rejected responses, and resulting selection bias.
 5. If there are too few usable examples for a meaningful independent test, report the sample and complete the geographic prototype with review coverage shown as unavailable. A separately documented, rights-cleared legacy product-review experiment may exercise the pipeline and assess transfer only when a local review set becomes usable.
 

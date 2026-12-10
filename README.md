@@ -24,6 +24,16 @@ The app serves the saved map and geographic features from disk. Rebuild the feat
 
 With eligible, approved Tashkent café aggregates available, set `COFFEESPOT_CAFE_SENTIMENT` to the local path produced by `src.cafe_sentiment` with the OSM allowlist. The app switches to a review-supported score when the evidence meets the existing coverage rules. [Café sentiment interface](docs/cafe_sentiment.md)
 
+## Collect local café reviews
+
+The separate participant form accepts original feedback for the verified Yakkasaray branches. Respondents can choose Russian, Uzbek or English for the form and get a private withdrawal code after submission. Run the survey on the same computer used for collection.
+
+```powershell
+.venv/Scripts/python.exe -m streamlit run review_survey.py --server.address 127.0.0.1 --server.port 8502
+```
+
+[Open the local survey](http://127.0.0.1:8502). The [collection guide](docs/review_collection.md) covers the consent, response count and private annotation export. [Verified pilot branches](reports/review_pilot_roster.md)
+
 ## Current status
 
 The workspace contains a local Streamlit dashboard, a sentiment training and inference pipeline, and an offline location ranking for Yakkasaray. Follow [project status](PROJECT_STATUS.md) for completed work and outstanding requirements.

@@ -43,6 +43,12 @@ The proposal draft contains the eight official sections, five real geographic re
 - Packaged offline candidate features for 300 m, 500 m and 1 km. Rebuilding the feature bundle produced identical bytes. App dependencies are pinned separately from training dependencies. The project suite passed 61 tests. [Launch instructions](README.md#run-the-dashboard)
 - Verified in Chrome with desktop and 390 px mobile viewports. Browser checks covered a map-marker click, shortlist selection, radius changes, layer controls, CSV download, model selection and methodology navigation. The tested workflow loaded resources from the local app server.
 
+## Local review collection | 10 December 2026
+
+- Verified seven Yakkasaray branches against the existing OpenStreetMap snapshot and first-party venue material. The private intake form uses those branch IDs and supports Russian, Uzbek and English prompts. [Pilot branch evidence](reports/review_pilot_roster.md)
+- Added a consent check, visit eligibility, private response codes, withdrawal and a 90-day response expiry. The annotation export contains only active responses and leaves sentiment labels blank pending review. [Participant form and operator workflow](docs/review_collection.md)
+- Started the form on the local operator computer. Chrome displayed all seven branches. The full suite passed 81 tests, with test responses confined to temporary databases. The live survey had zero responses at launch. [Local participant form](http://127.0.0.1:8502)
+
 ## Planned phases
 
 | Phase | Acceptance evidence |
