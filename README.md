@@ -70,6 +70,8 @@ py -3.11 -m venv .venv
 
 The prediction example scores every input review. Use the held-out scores from the training report for evaluation. The fitted classifiers are `majority.joblib`, `tfidf.joblib` and `e5.joblib`. The same private directory holds the split manifest and test errors. A prediction CSV lists label probabilities and the training scope without copying review text. With the OSM café allowlist, the aggregator rejects predictions from the external pilot.
 
+Add `--keyword-check` to the prediction command for two optional columns. `keyword_signal` reports a negative cue, positive cue, mixed cues, or no cue. `keyword_matches` lists the matched short expressions. The rules check phrases in Russian, English and Uzbek, including positive uses of negation such as `not bad`. The original model label and probabilities are preserved. Use these cues to prioritize manual review. Evaluation still uses independently labeled review text.
+
 ```powershell
 .venv/Scripts/python.exe -X utf8 -m pip install pytest==8.4.2
 .venv/Scripts/python.exe -m pytest -q tests/test_review_data.py tests/test_sentiment.py tests/test_cafe_sentiment.py

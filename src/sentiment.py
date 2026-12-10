@@ -2,6 +2,7 @@
 
 import argparse
 import csv
+import json
 from pathlib import Path
 
 import joblib
@@ -9,6 +10,7 @@ import numpy as np
 
 from .e5 import E5_REVISION, E5Encoder
 from .review_data import clean_review_text, duplicate_group_ids
+from .sentiment_keywords import keyword_signals
 from .train import ARTIFACT_VERSION, MODEL_LABELS, SCOPES
 
 
@@ -16,6 +18,7 @@ PREDICTION_FIELDS = (
     "review_id", "cafe_id", "duplicate_group_id", "predicted_sentiment",
     "negative_probability", "positive_probability", "model_scope",
 )
+KEYWORD_FIELDS = ("keyword_signal", "keyword_matches")
 
 
 def read_prediction_inputs(path):
@@ -79,15 +82,22 @@ def predictions_for(artifact, rows, batch_size=16):
     ]
 
 
-def predict(artifact_path, source, destination, batch_size=16):
+def predict(artifact_path, source, destination, batch_size=16, *, keyword_check=False):
     if source.resolve() == destination.resolve() or artifact_path.resolve() == destination.resolve():
         raise ValueError("Choose a separate destination path for predictions")
     rows = read_prediction_inputs(source)
     artifact = joblib.load(artifact_path)
     predictions = predictions_for(artifact, rows, batch_size)
+    fields = PREDICTION_FIELDS
+    if keyword_check:
+        fields += KEYWORD_FIELDS
+        for row, prediction in zip(rows, predictions, strict=True):
+            cues = keyword_signals(row["review_text"])
+            prediction["keyword_signal"] = cues["keyword_signal"]
+            prediction["keyword_matches"] = json.dumps(cues["keyword_matches"], ensure_ascii=False)
     destination.parent.mkdir(parents=True, exist_ok=True)
     with destination.open("w", encoding="utf-8", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=PREDICTION_FIELDS)
+        writer = csv.DictWriter(stream, fieldnames=fields)
         writer.writeheader()
         writer.writerows(predictions)
     return len(predictions)
@@ -99,11 +109,12 @@ def main():
     parser.add_argument("reviews", type=Path, help="CSV with review_id and review_text")
     parser.add_argument("predictions", type=Path, help="Destination CSV for predictions")
     parser.add_argument("--batch-size", type=int, default=16)
+    parser.add_argument("--keyword-check", action="store_true", help="Include separate phrase cues for manual review")
     args = parser.parse_args()
     if args.batch_size < 1:
         parser.error("--batch-size must be at least 1")
     try:
-        count = predict(args.artifact, args.reviews, args.predictions, args.batch_size)
+        count = predict(args.artifact, args.reviews, args.predictions, args.batch_size, keyword_check=args.keyword_check)
     except (csv.Error, OSError, ValueError) as error:
         parser.error(str(error))
     print(f"Scored {count} reviews.")

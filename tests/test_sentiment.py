@@ -1,4 +1,5 @@
 import csv
+import json
 
 import joblib
 import numpy as np
@@ -7,7 +8,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import make_pipeline
 
-from src.sentiment import PREDICTION_FIELDS, predict
+from src.sentiment import KEYWORD_FIELDS, PREDICTION_FIELDS, predict
 from src.train import ARTIFACT_VERSION, classifiers, measure, train, train_best
 
 
@@ -66,3 +67,27 @@ def test_prediction_csv_is_text_only_and_carries_scope(tmp_path):
     assert first["positive_probability"] == second["positive_probability"]
     assert first["model_scope"] == second["model_scope"] == "external_pilot"
     assert np.isclose(float(first["positive_probability"]) + float(first["negative_probability"]), 1)
+
+
+def test_optional_keyword_columns_preserve_the_model_outputs(tmp_path):
+    texts = ["good tea", "good coffee", "terrible tea", "terrible coffee"]
+    estimator = make_pipeline(TfidfVectorizer(), LogisticRegression())
+    estimator.fit(texts, ["positive"] * 2 + ["negative"] * 2)
+    artifact = tmp_path / "sentiment.joblib"
+    joblib.dump({
+        "artifact_version": ARTIFACT_VERSION, "model_id": "tfidf", "scope": "external_pilot", "model": estimator,
+    }, artifact)
+    source = tmp_path / "reviews.csv"
+    source.write_text("review_id,review_text\na,I don't like this coffee.\nb,Not bad.\n", encoding="utf-8")
+    normal, annotated = tmp_path / "normal.csv", tmp_path / "annotated.csv"
+    predict(artifact, source, normal)
+    predict(artifact, source, annotated, keyword_check=True)
+    with normal.open(newline="", encoding="utf-8") as stream:
+        unchanged = list(csv.DictReader(stream))
+    with annotated.open(newline="", encoding="utf-8") as stream:
+        reader = csv.DictReader(stream)
+        assert tuple(reader.fieldnames) == PREDICTION_FIELDS + KEYWORD_FIELDS
+        rows = list(reader)
+    assert [{field: row[field] for field in PREDICTION_FIELDS} for row in rows] == unchanged
+    assert [row["keyword_signal"] for row in rows] == ["negative_cue", "positive_cue"]
+    assert all(json.loads(row["keyword_matches"]) for row in rows)
