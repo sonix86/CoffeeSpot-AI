@@ -1,0 +1,3 @@
+# Preserve the exact bytes referenced by review and geography audit hashes.
+data/processed/cafe_sentiment.csv -text
+data/raw/qualified_coffee_venues.geojson -text

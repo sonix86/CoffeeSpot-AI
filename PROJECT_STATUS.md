@@ -91,11 +91,15 @@ The public geographic explorer has access for anyone holding its URL. Browser ra
 - Updated the existing public academic demonstration with the current geographic bundles and derived results from 17 review groups across four venues. The static release includes a review priority control, area-level coverage, a map-only score comparison and source attribution.
 - Compared the browser scoring code with Python across 108 district, radius and priority combinations. All 67,041 candidate scores and each shortlist matched. In Mirzo Ulugbek, the deployed page switched between the two scoring modes and displayed the March–June 2025 review window. Map zoom worked and the browser reported no errors. [Public CoffeeSpot AI](https://coffeespot-tashkent.curioushotel64.chatgpt.site)
 
+## GitHub submission | 14 December 2026
+
+The private repository contains the Streamlit app, standalone web frontend, district snapshots, café aggregates, technical reports and tests. Access for reviewers can be managed through GitHub. [CoffeeSpot AI repository](https://github.com/sonix86/CoffeeSpot-AI)
+
 ## Remaining acceptance work
 
 | Phase | Acceptance evidence |
 | --- | --- |
-| 2. Proposal submission | Confirm a CoffeeSpot AI GitHub root and rebuild the PDF with that link. |
+| 2. Proposal submission | Rebuild the proposal PDF with the verified repository link. |
 | 3. Local sentiment validation | Collect rights-cleared, manually labeled Tashkent café reviews, then repeat the shared-split comparison and assess language and venue generalization where supported. |
 | 5. Ranking validation | Verify site access in the field and gather independent feedback on selected areas when feasible. |
 | 7. Verification and deployment | Passed tests, reproducible results, README with real screenshots, authorized and verified deployment, and a live demo. |
