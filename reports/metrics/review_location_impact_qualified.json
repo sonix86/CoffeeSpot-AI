@@ -1,0 +1,1180 @@
+{
+  "schema_version": 1,
+  "purpose": "Measured effect of supplied approved review aggregates; not an accuracy or profitability evaluation.",
+  "sentiment_file": "cafe_sentiment.csv",
+  "sentiment_sha256": "d4c2fbe0c828f71836bbaf05a8385d58483e0b4719714ff471be203713a0963f",
+  "minimum_independent_reviews_per_cafe": 5,
+  "score_decomposition": "score_with_reviews = geography_score + normalization_delta + direct_review_contribution",
+  "districts": [
+    {
+      "district": "yakkasaroy",
+      "competition_radius_m": 500,
+      "weights": {
+        "pedestrian": 30.0,
+        "competition": 25.0,
+        "market_gap": 20.0,
+        "accessibility": 15.0,
+        "facilities": 10.0
+      },
+      "candidate_count": 278,
+      "shortlist_size": 8,
+      "geography_score_mode": "geography_only",
+      "score_mode_with_reviews": "geography_only",
+      "candidate_sentiment_counts": {
+        "available": 0,
+        "limited": 0,
+        "missing": 278
+      },
+      "linked_cafe_summary_count": 0,
+      "linked_cafe_ids": [],
+      "linked_review_count": 0,
+      "linked_independent_review_count": 0,
+      "supported_cafe_summary_count": 0,
+      "supported_cafe_ids": [],
+      "supported_independent_review_count": 0,
+      "counting_unit": "Unique input café summary IDs across candidate catchments; never summed across candidates.",
+      "candidates_with_score_change": 0,
+      "candidates_with_direct_review_contribution": 0,
+      "maximum_direct_review_contribution": 0.0,
+      "candidates_with_changed_rank": 0,
+      "ranking_changed": false,
+      "shortlist_order_changed": false,
+      "shortlist_members_changed": false,
+      "geography_shortlist_ids": [
+        "yakkasaroy-522000-4572800",
+        "yakkasaroy-520600-4570800",
+        "yakkasaroy-520200-4570400",
+        "yakkasaroy-521400-4571400",
+        "yakkasaroy-519000-4568000",
+        "yakkasaroy-519800-4569000",
+        "yakkasaroy-521200-4570800",
+        "yakkasaroy-520600-4568600"
+      ],
+      "review_supported_shortlist_ids": [
+        "yakkasaroy-522000-4572800",
+        "yakkasaroy-520600-4570800",
+        "yakkasaroy-520200-4570400",
+        "yakkasaroy-521400-4571400",
+        "yakkasaroy-519000-4568000",
+        "yakkasaroy-519800-4569000",
+        "yakkasaroy-521200-4570800",
+        "yakkasaroy-520600-4568600"
+      ],
+      "comparison": {
+        "common_ranked_candidates": 278,
+        "spearman_rank_correlation": 1.0,
+        "shortlist_size": 8,
+        "shortlist_overlap": 8,
+        "shortlist_jaccard": 1.0,
+        "mean_distance_to_closest_scenario_shortlist_m": 0.0,
+        "reference_areas_within_250m_of_scenario": 8,
+        "reference_candidates_within_250m_ids": [
+          "yakkasaroy-522000-4572800",
+          "yakkasaroy-520600-4570800",
+          "yakkasaroy-520200-4570400",
+          "yakkasaroy-521400-4571400",
+          "yakkasaroy-519000-4568000",
+          "yakkasaroy-519800-4569000",
+          "yakkasaroy-521200-4570800",
+          "yakkasaroy-520600-4568600"
+        ],
+        "reference_first_retained": true,
+        "retained_candidate_ids": [
+          "yakkasaroy-519000-4568000",
+          "yakkasaroy-519800-4569000",
+          "yakkasaroy-520200-4570400",
+          "yakkasaroy-520600-4568600",
+          "yakkasaroy-520600-4570800",
+          "yakkasaroy-521200-4570800",
+          "yakkasaroy-521400-4571400",
+          "yakkasaroy-522000-4572800"
+        ],
+        "scenario_shortlist_ids": [
+          "yakkasaroy-522000-4572800",
+          "yakkasaroy-520600-4570800",
+          "yakkasaroy-520200-4570400",
+          "yakkasaroy-521400-4571400",
+          "yakkasaroy-519000-4568000",
+          "yakkasaroy-519800-4569000",
+          "yakkasaroy-521200-4570800",
+          "yakkasaroy-520600-4568600"
+        ]
+      },
+      "interpretation": "Insufficient linked evidence: the geography-only score and ordering are unchanged."
+    },
+    {
+      "district": "bektemir",
+      "competition_radius_m": 500,
+      "weights": {
+        "pedestrian": 30.0,
+        "competition": 25.0,
+        "market_gap": 20.0,
+        "accessibility": 15.0,
+        "facilities": 10.0
+      },
+      "candidate_count": 434,
+      "shortlist_size": 8,
+      "geography_score_mode": "geography_only",
+      "score_mode_with_reviews": "geography_only",
+      "candidate_sentiment_counts": {
+        "available": 0,
+        "limited": 0,
+        "missing": 434
+      },
+      "linked_cafe_summary_count": 0,
+      "linked_cafe_ids": [],
+      "linked_review_count": 0,
+      "linked_independent_review_count": 0,
+      "supported_cafe_summary_count": 0,
+      "supported_cafe_ids": [],
+      "supported_independent_review_count": 0,
+      "counting_unit": "Unique input café summary IDs across candidate catchments; never summed across candidates.",
+      "candidates_with_score_change": 0,
+      "candidates_with_direct_review_contribution": 0,
+      "maximum_direct_review_contribution": 0.0,
+      "candidates_with_changed_rank": 0,
+      "ranking_changed": false,
+      "shortlist_order_changed": false,
+      "shortlist_members_changed": false,
+      "geography_shortlist_ids": [
+        "bektemir-528000-4565200",
+        "bektemir-527400-4565400",
+        "bektemir-531200-4566000",
+        "bektemir-531800-4566000",
+        "bektemir-528000-4563200",
+        "bektemir-531600-4566600",
+        "bektemir-531800-4567400",
+        "bektemir-532400-4566200"
+      ],
+      "review_supported_shortlist_ids": [
+        "bektemir-528000-4565200",
+        "bektemir-527400-4565400",
+        "bektemir-531200-4566000",
+        "bektemir-531800-4566000",
+        "bektemir-528000-4563200",
+        "bektemir-531600-4566600",
+        "bektemir-531800-4567400",
+        "bektemir-532400-4566200"
+      ],
+      "comparison": {
+        "common_ranked_candidates": 434,
+        "spearman_rank_correlation": 1.0,
+        "shortlist_size": 8,
+        "shortlist_overlap": 8,
+        "shortlist_jaccard": 1.0,
+        "mean_distance_to_closest_scenario_shortlist_m": 0.0,
+        "reference_areas_within_250m_of_scenario": 8,
+        "reference_candidates_within_250m_ids": [
+          "bektemir-528000-4565200",
+          "bektemir-527400-4565400",
+          "bektemir-531200-4566000",
+          "bektemir-531800-4566000",
+          "bektemir-528000-4563200",
+          "bektemir-531600-4566600",
+          "bektemir-531800-4567400",
+          "bektemir-532400-4566200"
+        ],
+        "reference_first_retained": true,
+        "retained_candidate_ids": [
+          "bektemir-527400-4565400",
+          "bektemir-528000-4563200",
+          "bektemir-528000-4565200",
+          "bektemir-531200-4566000",
+          "bektemir-531600-4566600",
+          "bektemir-531800-4566000",
+          "bektemir-531800-4567400",
+          "bektemir-532400-4566200"
+        ],
+        "scenario_shortlist_ids": [
+          "bektemir-528000-4565200",
+          "bektemir-527400-4565400",
+          "bektemir-531200-4566000",
+          "bektemir-531800-4566000",
+          "bektemir-528000-4563200",
+          "bektemir-531600-4566600",
+          "bektemir-531800-4567400",
+          "bektemir-532400-4566200"
+        ]
+      },
+      "interpretation": "Insufficient linked evidence: the geography-only score and ordering are unchanged."
+    },
+    {
+      "district": "chilonzor",
+      "competition_radius_m": 500,
+      "weights": {
+        "pedestrian": 30.0,
+        "competition": 25.0,
+        "market_gap": 20.0,
+        "accessibility": 15.0,
+        "facilities": 10.0
+      },
+      "candidate_count": 572,
+      "shortlist_size": 8,
+      "geography_score_mode": "geography_only",
+      "score_mode_with_reviews": "sentiment_supported",
+      "candidate_sentiment_counts": {
+        "available": 1,
+        "limited": 0,
+        "missing": 571
+      },
+      "linked_cafe_summary_count": 1,
+      "linked_cafe_ids": [
+        "node/11397485150"
+      ],
+      "linked_review_count": 9,
+      "linked_independent_review_count": 9,
+      "supported_cafe_summary_count": 1,
+      "supported_cafe_ids": [
+        "node/11397485150"
+      ],
+      "supported_independent_review_count": 9,
+      "counting_unit": "Unique input café summary IDs across candidate catchments; never summed across candidates.",
+      "candidates_with_score_change": 572,
+      "candidates_with_direct_review_contribution": 0,
+      "maximum_direct_review_contribution": 0.0,
+      "candidates_with_changed_rank": 0,
+      "ranking_changed": false,
+      "shortlist_order_changed": false,
+      "shortlist_members_changed": false,
+      "geography_shortlist_ids": [
+        "chilonzor-517800-4569600",
+        "chilonzor-517600-4570800",
+        "chilonzor-521200-4573200",
+        "chilonzor-518600-4571800",
+        "chilonzor-518400-4570600",
+        "chilonzor-518200-4569200",
+        "chilonzor-517600-4572000",
+        "chilonzor-519200-4571200"
+      ],
+      "review_supported_shortlist_ids": [
+        "chilonzor-517800-4569600",
+        "chilonzor-517600-4570800",
+        "chilonzor-521200-4573200",
+        "chilonzor-518600-4571800",
+        "chilonzor-518400-4570600",
+        "chilonzor-518200-4569200",
+        "chilonzor-517600-4572000",
+        "chilonzor-519200-4571200"
+      ],
+      "comparison": {
+        "common_ranked_candidates": 572,
+        "spearman_rank_correlation": 1.0,
+        "shortlist_size": 8,
+        "shortlist_overlap": 8,
+        "shortlist_jaccard": 1.0,
+        "mean_distance_to_closest_scenario_shortlist_m": 0.0,
+        "reference_areas_within_250m_of_scenario": 8,
+        "reference_candidates_within_250m_ids": [
+          "chilonzor-517800-4569600",
+          "chilonzor-517600-4570800",
+          "chilonzor-521200-4573200",
+          "chilonzor-518600-4571800",
+          "chilonzor-518400-4570600",
+          "chilonzor-518200-4569200",
+          "chilonzor-517600-4572000",
+          "chilonzor-519200-4571200"
+        ],
+        "reference_first_retained": true,
+        "retained_candidate_ids": [
+          "chilonzor-517600-4570800",
+          "chilonzor-517600-4572000",
+          "chilonzor-517800-4569600",
+          "chilonzor-518200-4569200",
+          "chilonzor-518400-4570600",
+          "chilonzor-518600-4571800",
+          "chilonzor-519200-4571200",
+          "chilonzor-521200-4573200"
+        ],
+        "scenario_shortlist_ids": [
+          "chilonzor-517800-4569600",
+          "chilonzor-517600-4570800",
+          "chilonzor-521200-4573200",
+          "chilonzor-518600-4571800",
+          "chilonzor-518400-4570600",
+          "chilonzor-518200-4569200",
+          "chilonzor-517600-4572000",
+          "chilonzor-519200-4571200"
+        ]
+      },
+      "interpretation": "Eligible reviews enable the common full-weight denominator. Separate its normalization delta from the direct review contribution."
+    },
+    {
+      "district": "mirobod",
+      "competition_radius_m": 500,
+      "weights": {
+        "pedestrian": 30.0,
+        "competition": 25.0,
+        "market_gap": 20.0,
+        "accessibility": 15.0,
+        "facilities": 10.0
+      },
+      "candidate_count": 357,
+      "shortlist_size": 8,
+      "geography_score_mode": "geography_only",
+      "score_mode_with_reviews": "geography_only",
+      "candidate_sentiment_counts": {
+        "available": 0,
+        "limited": 0,
+        "missing": 357
+      },
+      "linked_cafe_summary_count": 0,
+      "linked_cafe_ids": [],
+      "linked_review_count": 0,
+      "linked_independent_review_count": 0,
+      "supported_cafe_summary_count": 0,
+      "supported_cafe_ids": [],
+      "supported_independent_review_count": 0,
+      "counting_unit": "Unique input café summary IDs across candidate catchments; never summed across candidates.",
+      "candidates_with_score_change": 0,
+      "candidates_with_direct_review_contribution": 0,
+      "maximum_direct_review_contribution": 0.0,
+      "candidates_with_changed_rank": 0,
+      "ranking_changed": false,
+      "shortlist_order_changed": false,
+      "shortlist_members_changed": false,
+      "geography_shortlist_ids": [
+        "mirobod-523000-4570200",
+        "mirobod-524400-4571800",
+        "mirobod-525800-4569600",
+        "mirobod-523200-4573000",
+        "mirobod-526800-4567000",
+        "mirobod-524000-4571400",
+        "mirobod-522400-4570800",
+        "mirobod-523800-4572200"
+      ],
+      "review_supported_shortlist_ids": [
+        "mirobod-523000-4570200",
+        "mirobod-524400-4571800",
+        "mirobod-525800-4569600",
+        "mirobod-523200-4573000",
+        "mirobod-526800-4567000",
+        "mirobod-524000-4571400",
+        "mirobod-522400-4570800",
+        "mirobod-523800-4572200"
+      ],
+      "comparison": {
+        "common_ranked_candidates": 357,
+        "spearman_rank_correlation": 1.0,
+        "shortlist_size": 8,
+        "shortlist_overlap": 8,
+        "shortlist_jaccard": 1.0,
+        "mean_distance_to_closest_scenario_shortlist_m": 0.0,
+        "reference_areas_within_250m_of_scenario": 8,
+        "reference_candidates_within_250m_ids": [
+          "mirobod-523000-4570200",
+          "mirobod-524400-4571800",
+          "mirobod-525800-4569600",
+          "mirobod-523200-4573000",
+          "mirobod-526800-4567000",
+          "mirobod-524000-4571400",
+          "mirobod-522400-4570800",
+          "mirobod-523800-4572200"
+        ],
+        "reference_first_retained": true,
+        "retained_candidate_ids": [
+          "mirobod-522400-4570800",
+          "mirobod-523000-4570200",
+          "mirobod-523200-4573000",
+          "mirobod-523800-4572200",
+          "mirobod-524000-4571400",
+          "mirobod-524400-4571800",
+          "mirobod-525800-4569600",
+          "mirobod-526800-4567000"
+        ],
+        "scenario_shortlist_ids": [
+          "mirobod-523000-4570200",
+          "mirobod-524400-4571800",
+          "mirobod-525800-4569600",
+          "mirobod-523200-4573000",
+          "mirobod-526800-4567000",
+          "mirobod-524000-4571400",
+          "mirobod-522400-4570800",
+          "mirobod-523800-4572200"
+        ]
+      },
+      "interpretation": "Insufficient linked evidence: the geography-only score and ordering are unchanged."
+    },
+    {
+      "district": "mirzo-ulugbek",
+      "competition_radius_m": 500,
+      "weights": {
+        "pedestrian": 30.0,
+        "competition": 25.0,
+        "market_gap": 20.0,
+        "accessibility": 15.0,
+        "facilities": 10.0
+      },
+      "candidate_count": 636,
+      "shortlist_size": 8,
+      "geography_score_mode": "geography_only",
+      "score_mode_with_reviews": "sentiment_supported",
+      "candidate_sentiment_counts": {
+        "available": 13,
+        "limited": 13,
+        "missing": 610
+      },
+      "linked_cafe_summary_count": 2,
+      "linked_cafe_ids": [
+        "node/4134822068",
+        "node/5300318537"
+      ],
+      "linked_review_count": 6,
+      "linked_independent_review_count": 6,
+      "supported_cafe_summary_count": 1,
+      "supported_cafe_ids": [
+        "node/4134822068"
+      ],
+      "supported_independent_review_count": 5,
+      "counting_unit": "Unique input café summary IDs across candidate catchments; never summed across candidates.",
+      "candidates_with_score_change": 636,
+      "candidates_with_direct_review_contribution": 0,
+      "maximum_direct_review_contribution": 0.0,
+      "candidates_with_changed_rank": 0,
+      "ranking_changed": false,
+      "shortlist_order_changed": false,
+      "shortlist_members_changed": false,
+      "geography_shortlist_ids": [
+        "mirzo-ulugbek-523600-4573400",
+        "mirzo-ulugbek-528200-4576200",
+        "mirzo-ulugbek-528400-4573200",
+        "mirzo-ulugbek-525000-4574000",
+        "mirzo-ulugbek-526600-4574800",
+        "mirzo-ulugbek-528400-4577000",
+        "mirzo-ulugbek-530200-4575400",
+        "mirzo-ulugbek-527200-4574200"
+      ],
+      "review_supported_shortlist_ids": [
+        "mirzo-ulugbek-523600-4573400",
+        "mirzo-ulugbek-528200-4576200",
+        "mirzo-ulugbek-528400-4573200",
+        "mirzo-ulugbek-525000-4574000",
+        "mirzo-ulugbek-526600-4574800",
+        "mirzo-ulugbek-528400-4577000",
+        "mirzo-ulugbek-530200-4575400",
+        "mirzo-ulugbek-527200-4574200"
+      ],
+      "comparison": {
+        "common_ranked_candidates": 636,
+        "spearman_rank_correlation": 1.0,
+        "shortlist_size": 8,
+        "shortlist_overlap": 8,
+        "shortlist_jaccard": 1.0,
+        "mean_distance_to_closest_scenario_shortlist_m": 0.0,
+        "reference_areas_within_250m_of_scenario": 8,
+        "reference_candidates_within_250m_ids": [
+          "mirzo-ulugbek-523600-4573400",
+          "mirzo-ulugbek-528200-4576200",
+          "mirzo-ulugbek-528400-4573200",
+          "mirzo-ulugbek-525000-4574000",
+          "mirzo-ulugbek-526600-4574800",
+          "mirzo-ulugbek-528400-4577000",
+          "mirzo-ulugbek-530200-4575400",
+          "mirzo-ulugbek-527200-4574200"
+        ],
+        "reference_first_retained": true,
+        "retained_candidate_ids": [
+          "mirzo-ulugbek-523600-4573400",
+          "mirzo-ulugbek-525000-4574000",
+          "mirzo-ulugbek-526600-4574800",
+          "mirzo-ulugbek-527200-4574200",
+          "mirzo-ulugbek-528200-4576200",
+          "mirzo-ulugbek-528400-4573200",
+          "mirzo-ulugbek-528400-4577000",
+          "mirzo-ulugbek-530200-4575400"
+        ],
+        "scenario_shortlist_ids": [
+          "mirzo-ulugbek-523600-4573400",
+          "mirzo-ulugbek-528200-4576200",
+          "mirzo-ulugbek-528400-4573200",
+          "mirzo-ulugbek-525000-4574000",
+          "mirzo-ulugbek-526600-4574800",
+          "mirzo-ulugbek-528400-4577000",
+          "mirzo-ulugbek-530200-4575400",
+          "mirzo-ulugbek-527200-4574200"
+        ]
+      },
+      "interpretation": "Eligible reviews enable the common full-weight denominator. Separate its normalization delta from the direct review contribution."
+    },
+    {
+      "district": "olmazor",
+      "competition_radius_m": 500,
+      "weights": {
+        "pedestrian": 30.0,
+        "competition": 25.0,
+        "market_gap": 20.0,
+        "accessibility": 15.0,
+        "facilities": 10.0
+      },
+      "candidate_count": 665,
+      "shortlist_size": 8,
+      "geography_score_mode": "geography_only",
+      "score_mode_with_reviews": "geography_only",
+      "candidate_sentiment_counts": {
+        "available": 0,
+        "limited": 0,
+        "missing": 665
+      },
+      "linked_cafe_summary_count": 0,
+      "linked_cafe_ids": [],
+      "linked_review_count": 0,
+      "linked_independent_review_count": 0,
+      "supported_cafe_summary_count": 0,
+      "supported_cafe_ids": [],
+      "supported_independent_review_count": 0,
+      "counting_unit": "Unique input café summary IDs across candidate catchments; never summed across candidates.",
+      "candidates_with_score_change": 0,
+      "candidates_with_direct_review_contribution": 0,
+      "maximum_direct_review_contribution": 0.0,
+      "candidates_with_changed_rank": 0,
+      "ranking_changed": false,
+      "shortlist_order_changed": false,
+      "shortlist_members_changed": false,
+      "geography_shortlist_ids": [
+        "olmazor-518000-4576000",
+        "olmazor-517200-4577200",
+        "olmazor-519000-4576600",
+        "olmazor-516600-4577600",
+        "olmazor-519400-4575000",
+        "olmazor-519200-4577200",
+        "olmazor-518600-4578200",
+        "olmazor-520600-4575800"
+      ],
+      "review_supported_shortlist_ids": [
+        "olmazor-518000-4576000",
+        "olmazor-517200-4577200",
+        "olmazor-519000-4576600",
+        "olmazor-516600-4577600",
+        "olmazor-519400-4575000",
+        "olmazor-519200-4577200",
+        "olmazor-518600-4578200",
+        "olmazor-520600-4575800"
+      ],
+      "comparison": {
+        "common_ranked_candidates": 665,
+        "spearman_rank_correlation": 1.0,
+        "shortlist_size": 8,
+        "shortlist_overlap": 8,
+        "shortlist_jaccard": 1.0,
+        "mean_distance_to_closest_scenario_shortlist_m": 0.0,
+        "reference_areas_within_250m_of_scenario": 8,
+        "reference_candidates_within_250m_ids": [
+          "olmazor-518000-4576000",
+          "olmazor-517200-4577200",
+          "olmazor-519000-4576600",
+          "olmazor-516600-4577600",
+          "olmazor-519400-4575000",
+          "olmazor-519200-4577200",
+          "olmazor-518600-4578200",
+          "olmazor-520600-4575800"
+        ],
+        "reference_first_retained": true,
+        "retained_candidate_ids": [
+          "olmazor-516600-4577600",
+          "olmazor-517200-4577200",
+          "olmazor-518000-4576000",
+          "olmazor-518600-4578200",
+          "olmazor-519000-4576600",
+          "olmazor-519200-4577200",
+          "olmazor-519400-4575000",
+          "olmazor-520600-4575800"
+        ],
+        "scenario_shortlist_ids": [
+          "olmazor-518000-4576000",
+          "olmazor-517200-4577200",
+          "olmazor-519000-4576600",
+          "olmazor-516600-4577600",
+          "olmazor-519400-4575000",
+          "olmazor-519200-4577200",
+          "olmazor-518600-4578200",
+          "olmazor-520600-4575800"
+        ]
+      },
+      "interpretation": "Insufficient linked evidence: the geography-only score and ordering are unchanged."
+    },
+    {
+      "district": "sergeli",
+      "competition_radius_m": 500,
+      "weights": {
+        "pedestrian": 30.0,
+        "competition": 25.0,
+        "market_gap": 20.0,
+        "accessibility": 15.0,
+        "facilities": 10.0
+      },
+      "candidate_count": 760,
+      "shortlist_size": 8,
+      "geography_score_mode": "geography_only",
+      "score_mode_with_reviews": "geography_only",
+      "candidate_sentiment_counts": {
+        "available": 0,
+        "limited": 0,
+        "missing": 760
+      },
+      "linked_cafe_summary_count": 0,
+      "linked_cafe_ids": [],
+      "linked_review_count": 0,
+      "linked_independent_review_count": 0,
+      "supported_cafe_summary_count": 0,
+      "supported_cafe_ids": [],
+      "supported_independent_review_count": 0,
+      "counting_unit": "Unique input café summary IDs across candidate catchments; never summed across candidates.",
+      "candidates_with_score_change": 0,
+      "candidates_with_direct_review_contribution": 0,
+      "maximum_direct_review_contribution": 0.0,
+      "candidates_with_changed_rank": 0,
+      "ranking_changed": false,
+      "shortlist_order_changed": false,
+      "shortlist_members_changed": false,
+      "geography_shortlist_ids": [
+        "sergeli-517400-4563600",
+        "sergeli-524600-4565800",
+        "sergeli-525600-4565800",
+        "sergeli-517800-4564000",
+        "sergeli-518000-4562400",
+        "sergeli-525000-4566200",
+        "sergeli-519000-4567400",
+        "sergeli-521800-4566200"
+      ],
+      "review_supported_shortlist_ids": [
+        "sergeli-517400-4563600",
+        "sergeli-524600-4565800",
+        "sergeli-525600-4565800",
+        "sergeli-517800-4564000",
+        "sergeli-518000-4562400",
+        "sergeli-525000-4566200",
+        "sergeli-519000-4567400",
+        "sergeli-521800-4566200"
+      ],
+      "comparison": {
+        "common_ranked_candidates": 760,
+        "spearman_rank_correlation": 1.0,
+        "shortlist_size": 8,
+        "shortlist_overlap": 8,
+        "shortlist_jaccard": 1.0,
+        "mean_distance_to_closest_scenario_shortlist_m": 0.0,
+        "reference_areas_within_250m_of_scenario": 8,
+        "reference_candidates_within_250m_ids": [
+          "sergeli-517400-4563600",
+          "sergeli-524600-4565800",
+          "sergeli-525600-4565800",
+          "sergeli-517800-4564000",
+          "sergeli-518000-4562400",
+          "sergeli-525000-4566200",
+          "sergeli-519000-4567400",
+          "sergeli-521800-4566200"
+        ],
+        "reference_first_retained": true,
+        "retained_candidate_ids": [
+          "sergeli-517400-4563600",
+          "sergeli-517800-4564000",
+          "sergeli-518000-4562400",
+          "sergeli-519000-4567400",
+          "sergeli-521800-4566200",
+          "sergeli-524600-4565800",
+          "sergeli-525000-4566200",
+          "sergeli-525600-4565800"
+        ],
+        "scenario_shortlist_ids": [
+          "sergeli-517400-4563600",
+          "sergeli-524600-4565800",
+          "sergeli-525600-4565800",
+          "sergeli-517800-4564000",
+          "sergeli-518000-4562400",
+          "sergeli-525000-4566200",
+          "sergeli-519000-4567400",
+          "sergeli-521800-4566200"
+        ]
+      },
+      "interpretation": "Insufficient linked evidence: the geography-only score and ordering are unchanged."
+    },
+    {
+      "district": "shayxontohur",
+      "competition_radius_m": 500,
+      "weights": {
+        "pedestrian": 30.0,
+        "competition": 25.0,
+        "market_gap": 20.0,
+        "accessibility": 15.0,
+        "facilities": 10.0
+      },
+      "candidate_count": 603,
+      "shortlist_size": 8,
+      "geography_score_mode": "geography_only",
+      "score_mode_with_reviews": "sentiment_supported",
+      "candidate_sentiment_counts": {
+        "available": 18,
+        "limited": 7,
+        "missing": 578
+      },
+      "linked_cafe_summary_count": 2,
+      "linked_cafe_ids": [
+        "node/10039738128",
+        "node/11397485150"
+      ],
+      "linked_review_count": 11,
+      "linked_independent_review_count": 11,
+      "supported_cafe_summary_count": 1,
+      "supported_cafe_ids": [
+        "node/11397485150"
+      ],
+      "supported_independent_review_count": 9,
+      "counting_unit": "Unique input café summary IDs across candidate catchments; never summed across candidates.",
+      "candidates_with_score_change": 603,
+      "candidates_with_direct_review_contribution": 0,
+      "maximum_direct_review_contribution": 0.0,
+      "candidates_with_changed_rank": 0,
+      "ranking_changed": false,
+      "shortlist_order_changed": false,
+      "shortlist_members_changed": false,
+      "geography_shortlist_ids": [
+        "shayxontohur-521200-4573400",
+        "shayxontohur-521400-4574000",
+        "shayxontohur-519600-4574800",
+        "shayxontohur-517000-4577200",
+        "shayxontohur-520200-4574600",
+        "shayxontohur-517600-4572200",
+        "shayxontohur-518400-4575600",
+        "shayxontohur-516800-4576600"
+      ],
+      "review_supported_shortlist_ids": [
+        "shayxontohur-521200-4573400",
+        "shayxontohur-521400-4574000",
+        "shayxontohur-519600-4574800",
+        "shayxontohur-517000-4577200",
+        "shayxontohur-520200-4574600",
+        "shayxontohur-517600-4572200",
+        "shayxontohur-518400-4575600",
+        "shayxontohur-516800-4576600"
+      ],
+      "comparison": {
+        "common_ranked_candidates": 603,
+        "spearman_rank_correlation": 1.0,
+        "shortlist_size": 8,
+        "shortlist_overlap": 8,
+        "shortlist_jaccard": 1.0,
+        "mean_distance_to_closest_scenario_shortlist_m": 0.0,
+        "reference_areas_within_250m_of_scenario": 8,
+        "reference_candidates_within_250m_ids": [
+          "shayxontohur-521200-4573400",
+          "shayxontohur-521400-4574000",
+          "shayxontohur-519600-4574800",
+          "shayxontohur-517000-4577200",
+          "shayxontohur-520200-4574600",
+          "shayxontohur-517600-4572200",
+          "shayxontohur-518400-4575600",
+          "shayxontohur-516800-4576600"
+        ],
+        "reference_first_retained": true,
+        "retained_candidate_ids": [
+          "shayxontohur-516800-4576600",
+          "shayxontohur-517000-4577200",
+          "shayxontohur-517600-4572200",
+          "shayxontohur-518400-4575600",
+          "shayxontohur-519600-4574800",
+          "shayxontohur-520200-4574600",
+          "shayxontohur-521200-4573400",
+          "shayxontohur-521400-4574000"
+        ],
+        "scenario_shortlist_ids": [
+          "shayxontohur-521200-4573400",
+          "shayxontohur-521400-4574000",
+          "shayxontohur-519600-4574800",
+          "shayxontohur-517000-4577200",
+          "shayxontohur-520200-4574600",
+          "shayxontohur-517600-4572200",
+          "shayxontohur-518400-4575600",
+          "shayxontohur-516800-4576600"
+        ]
+      },
+      "interpretation": "Eligible reviews enable the common full-weight denominator. Separate its normalization delta from the direct review contribution."
+    },
+    {
+      "district": "uchtepa",
+      "competition_radius_m": 500,
+      "weights": {
+        "pedestrian": 30.0,
+        "competition": 25.0,
+        "market_gap": 20.0,
+        "accessibility": 15.0,
+        "facilities": 10.0
+      },
+      "candidate_count": 581,
+      "shortlist_size": 8,
+      "geography_score_mode": "geography_only",
+      "score_mode_with_reviews": "geography_only",
+      "candidate_sentiment_counts": {
+        "available": 0,
+        "limited": 0,
+        "missing": 581
+      },
+      "linked_cafe_summary_count": 0,
+      "linked_cafe_ids": [],
+      "linked_review_count": 0,
+      "linked_independent_review_count": 0,
+      "supported_cafe_summary_count": 0,
+      "supported_cafe_ids": [],
+      "supported_independent_review_count": 0,
+      "counting_unit": "Unique input café summary IDs across candidate catchments; never summed across candidates.",
+      "candidates_with_score_change": 0,
+      "candidates_with_direct_review_contribution": 0,
+      "maximum_direct_review_contribution": 0.0,
+      "candidates_with_changed_rank": 0,
+      "ranking_changed": false,
+      "shortlist_order_changed": false,
+      "shortlist_members_changed": false,
+      "geography_shortlist_ids": [
+        "uchtepa-515800-4570800",
+        "uchtepa-516000-4575000",
+        "uchtepa-515400-4574800",
+        "uchtepa-513600-4568600",
+        "uchtepa-516200-4569600",
+        "uchtepa-514600-4574800",
+        "uchtepa-514600-4570000",
+        "uchtepa-514000-4570800"
+      ],
+      "review_supported_shortlist_ids": [
+        "uchtepa-515800-4570800",
+        "uchtepa-516000-4575000",
+        "uchtepa-515400-4574800",
+        "uchtepa-513600-4568600",
+        "uchtepa-516200-4569600",
+        "uchtepa-514600-4574800",
+        "uchtepa-514600-4570000",
+        "uchtepa-514000-4570800"
+      ],
+      "comparison": {
+        "common_ranked_candidates": 581,
+        "spearman_rank_correlation": 1.0,
+        "shortlist_size": 8,
+        "shortlist_overlap": 8,
+        "shortlist_jaccard": 1.0,
+        "mean_distance_to_closest_scenario_shortlist_m": 0.0,
+        "reference_areas_within_250m_of_scenario": 8,
+        "reference_candidates_within_250m_ids": [
+          "uchtepa-515800-4570800",
+          "uchtepa-516000-4575000",
+          "uchtepa-515400-4574800",
+          "uchtepa-513600-4568600",
+          "uchtepa-516200-4569600",
+          "uchtepa-514600-4574800",
+          "uchtepa-514600-4570000",
+          "uchtepa-514000-4570800"
+        ],
+        "reference_first_retained": true,
+        "retained_candidate_ids": [
+          "uchtepa-513600-4568600",
+          "uchtepa-514000-4570800",
+          "uchtepa-514600-4570000",
+          "uchtepa-514600-4574800",
+          "uchtepa-515400-4574800",
+          "uchtepa-515800-4570800",
+          "uchtepa-516000-4575000",
+          "uchtepa-516200-4569600"
+        ],
+        "scenario_shortlist_ids": [
+          "uchtepa-515800-4570800",
+          "uchtepa-516000-4575000",
+          "uchtepa-515400-4574800",
+          "uchtepa-513600-4568600",
+          "uchtepa-516200-4569600",
+          "uchtepa-514600-4574800",
+          "uchtepa-514600-4570000",
+          "uchtepa-514000-4570800"
+        ]
+      },
+      "interpretation": "Insufficient linked evidence: the geography-only score and ordering are unchanged."
+    },
+    {
+      "district": "yangihayot",
+      "competition_radius_m": 500,
+      "weights": {
+        "pedestrian": 30.0,
+        "competition": 25.0,
+        "market_gap": 20.0,
+        "accessibility": 15.0,
+        "facilities": 10.0
+      },
+      "candidate_count": 518,
+      "shortlist_size": 8,
+      "geography_score_mode": "geography_only",
+      "score_mode_with_reviews": "geography_only",
+      "candidate_sentiment_counts": {
+        "available": 0,
+        "limited": 0,
+        "missing": 518
+      },
+      "linked_cafe_summary_count": 0,
+      "linked_cafe_ids": [],
+      "linked_review_count": 0,
+      "linked_independent_review_count": 0,
+      "supported_cafe_summary_count": 0,
+      "supported_cafe_ids": [],
+      "supported_independent_review_count": 0,
+      "counting_unit": "Unique input café summary IDs across candidate catchments; never summed across candidates.",
+      "candidates_with_score_change": 0,
+      "candidates_with_direct_review_contribution": 0,
+      "maximum_direct_review_contribution": 0.0,
+      "candidates_with_changed_rank": 0,
+      "ranking_changed": false,
+      "shortlist_order_changed": false,
+      "shortlist_members_changed": false,
+      "geography_shortlist_ids": [
+        "yangihayot-517200-4563400",
+        "yangihayot-517800-4562400",
+        "yangihayot-517000-4562400",
+        "yangihayot-516400-4562000",
+        "yangihayot-517600-4563000",
+        "yangihayot-517400-4562000",
+        "yangihayot-517000-4564000",
+        "yangihayot-518600-4561200"
+      ],
+      "review_supported_shortlist_ids": [
+        "yangihayot-517200-4563400",
+        "yangihayot-517800-4562400",
+        "yangihayot-517000-4562400",
+        "yangihayot-516400-4562000",
+        "yangihayot-517600-4563000",
+        "yangihayot-517400-4562000",
+        "yangihayot-517000-4564000",
+        "yangihayot-518600-4561200"
+      ],
+      "comparison": {
+        "common_ranked_candidates": 518,
+        "spearman_rank_correlation": 1.0,
+        "shortlist_size": 8,
+        "shortlist_overlap": 8,
+        "shortlist_jaccard": 1.0,
+        "mean_distance_to_closest_scenario_shortlist_m": 0.0,
+        "reference_areas_within_250m_of_scenario": 8,
+        "reference_candidates_within_250m_ids": [
+          "yangihayot-517200-4563400",
+          "yangihayot-517800-4562400",
+          "yangihayot-517000-4562400",
+          "yangihayot-516400-4562000",
+          "yangihayot-517600-4563000",
+          "yangihayot-517400-4562000",
+          "yangihayot-517000-4564000",
+          "yangihayot-518600-4561200"
+        ],
+        "reference_first_retained": true,
+        "retained_candidate_ids": [
+          "yangihayot-516400-4562000",
+          "yangihayot-517000-4562400",
+          "yangihayot-517000-4564000",
+          "yangihayot-517200-4563400",
+          "yangihayot-517400-4562000",
+          "yangihayot-517600-4563000",
+          "yangihayot-517800-4562400",
+          "yangihayot-518600-4561200"
+        ],
+        "scenario_shortlist_ids": [
+          "yangihayot-517200-4563400",
+          "yangihayot-517800-4562400",
+          "yangihayot-517000-4562400",
+          "yangihayot-516400-4562000",
+          "yangihayot-517600-4563000",
+          "yangihayot-517400-4562000",
+          "yangihayot-517000-4564000",
+          "yangihayot-518600-4561200"
+        ]
+      },
+      "interpretation": "Insufficient linked evidence: the geography-only score and ordering are unchanged."
+    },
+    {
+      "district": "yashnobod",
+      "competition_radius_m": 500,
+      "weights": {
+        "pedestrian": 30.0,
+        "competition": 25.0,
+        "market_gap": 20.0,
+        "accessibility": 15.0,
+        "facilities": 10.0
+      },
+      "candidate_count": 1176,
+      "shortlist_size": 8,
+      "geography_score_mode": "geography_only",
+      "score_mode_with_reviews": "sentiment_supported",
+      "candidate_sentiment_counts": {
+        "available": 5,
+        "limited": 0,
+        "missing": 1171
+      },
+      "linked_cafe_summary_count": 1,
+      "linked_cafe_ids": [
+        "node/4134822068"
+      ],
+      "linked_review_count": 5,
+      "linked_independent_review_count": 5,
+      "supported_cafe_summary_count": 1,
+      "supported_cafe_ids": [
+        "node/4134822068"
+      ],
+      "supported_independent_review_count": 5,
+      "counting_unit": "Unique input café summary IDs across candidate catchments; never summed across candidates.",
+      "candidates_with_score_change": 1174,
+      "candidates_with_direct_review_contribution": 0,
+      "maximum_direct_review_contribution": 0.0,
+      "candidates_with_changed_rank": 0,
+      "ranking_changed": false,
+      "shortlist_order_changed": false,
+      "shortlist_members_changed": false,
+      "geography_shortlist_ids": [
+        "yashnobod-525600-4572400",
+        "yashnobod-524800-4572800",
+        "yashnobod-528000-4565400",
+        "yashnobod-526200-4572600",
+        "yashnobod-528800-4569800",
+        "yashnobod-527200-4567200",
+        "yashnobod-529800-4570600",
+        "yashnobod-525800-4570000"
+      ],
+      "review_supported_shortlist_ids": [
+        "yashnobod-525600-4572400",
+        "yashnobod-524800-4572800",
+        "yashnobod-528000-4565400",
+        "yashnobod-526200-4572600",
+        "yashnobod-528800-4569800",
+        "yashnobod-527200-4567200",
+        "yashnobod-529800-4570600",
+        "yashnobod-525800-4570000"
+      ],
+      "comparison": {
+        "common_ranked_candidates": 1176,
+        "spearman_rank_correlation": 1.0,
+        "shortlist_size": 8,
+        "shortlist_overlap": 8,
+        "shortlist_jaccard": 1.0,
+        "mean_distance_to_closest_scenario_shortlist_m": 0.0,
+        "reference_areas_within_250m_of_scenario": 8,
+        "reference_candidates_within_250m_ids": [
+          "yashnobod-525600-4572400",
+          "yashnobod-524800-4572800",
+          "yashnobod-528000-4565400",
+          "yashnobod-526200-4572600",
+          "yashnobod-528800-4569800",
+          "yashnobod-527200-4567200",
+          "yashnobod-529800-4570600",
+          "yashnobod-525800-4570000"
+        ],
+        "reference_first_retained": true,
+        "retained_candidate_ids": [
+          "yashnobod-524800-4572800",
+          "yashnobod-525600-4572400",
+          "yashnobod-525800-4570000",
+          "yashnobod-526200-4572600",
+          "yashnobod-527200-4567200",
+          "yashnobod-528000-4565400",
+          "yashnobod-528800-4569800",
+          "yashnobod-529800-4570600"
+        ],
+        "scenario_shortlist_ids": [
+          "yashnobod-525600-4572400",
+          "yashnobod-524800-4572800",
+          "yashnobod-528000-4565400",
+          "yashnobod-526200-4572600",
+          "yashnobod-528800-4569800",
+          "yashnobod-527200-4567200",
+          "yashnobod-529800-4570600",
+          "yashnobod-525800-4570000"
+        ]
+      },
+      "interpretation": "Eligible reviews enable the common full-weight denominator. Separate its normalization delta from the direct review contribution."
+    },
+    {
+      "district": "yunusobod",
+      "competition_radius_m": 500,
+      "weights": {
+        "pedestrian": 30.0,
+        "competition": 25.0,
+        "market_gap": 20.0,
+        "accessibility": 15.0,
+        "facilities": 10.0
+      },
+      "candidate_count": 869,
+      "shortlist_size": 8,
+      "geography_score_mode": "geography_only",
+      "score_mode_with_reviews": "geography_only",
+      "candidate_sentiment_counts": {
+        "available": 0,
+        "limited": 0,
+        "missing": 869
+      },
+      "linked_cafe_summary_count": 0,
+      "linked_cafe_ids": [],
+      "linked_review_count": 0,
+      "linked_independent_review_count": 0,
+      "supported_cafe_summary_count": 0,
+      "supported_cafe_ids": [],
+      "supported_independent_review_count": 0,
+      "counting_unit": "Unique input café summary IDs across candidate catchments; never summed across candidates.",
+      "candidates_with_score_change": 0,
+      "candidates_with_direct_review_contribution": 0,
+      "maximum_direct_review_contribution": 0.0,
+      "candidates_with_changed_rank": 0,
+      "ranking_changed": false,
+      "shortlist_order_changed": false,
+      "shortlist_members_changed": false,
+      "geography_shortlist_ids": [
+        "yunusobod-522600-4574000",
+        "yunusobod-524400-4576800",
+        "yunusobod-523200-4580600",
+        "yunusobod-523800-4577000",
+        "yunusobod-525400-4580400",
+        "yunusobod-524000-4576200",
+        "yunusobod-522200-4573400",
+        "yunusobod-522800-4579000"
+      ],
+      "review_supported_shortlist_ids": [
+        "yunusobod-522600-4574000",
+        "yunusobod-524400-4576800",
+        "yunusobod-523200-4580600",
+        "yunusobod-523800-4577000",
+        "yunusobod-525400-4580400",
+        "yunusobod-524000-4576200",
+        "yunusobod-522200-4573400",
+        "yunusobod-522800-4579000"
+      ],
+      "comparison": {
+        "common_ranked_candidates": 869,
+        "spearman_rank_correlation": 1.0,
+        "shortlist_size": 8,
+        "shortlist_overlap": 8,
+        "shortlist_jaccard": 1.0,
+        "mean_distance_to_closest_scenario_shortlist_m": 0.0,
+        "reference_areas_within_250m_of_scenario": 8,
+        "reference_candidates_within_250m_ids": [
+          "yunusobod-522600-4574000",
+          "yunusobod-524400-4576800",
+          "yunusobod-523200-4580600",
+          "yunusobod-523800-4577000",
+          "yunusobod-525400-4580400",
+          "yunusobod-524000-4576200",
+          "yunusobod-522200-4573400",
+          "yunusobod-522800-4579000"
+        ],
+        "reference_first_retained": true,
+        "retained_candidate_ids": [
+          "yunusobod-522200-4573400",
+          "yunusobod-522600-4574000",
+          "yunusobod-522800-4579000",
+          "yunusobod-523200-4580600",
+          "yunusobod-523800-4577000",
+          "yunusobod-524000-4576200",
+          "yunusobod-524400-4576800",
+          "yunusobod-525400-4580400"
+        ],
+        "scenario_shortlist_ids": [
+          "yunusobod-522600-4574000",
+          "yunusobod-524400-4576800",
+          "yunusobod-523200-4580600",
+          "yunusobod-523800-4577000",
+          "yunusobod-525400-4580400",
+          "yunusobod-524000-4576200",
+          "yunusobod-522200-4573400",
+          "yunusobod-522800-4579000"
+        ]
+      },
+      "interpretation": "Insufficient linked evidence: the geography-only score and ordering are unchanged."
+    }
+  ]
+}

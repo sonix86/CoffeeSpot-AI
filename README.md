@@ -2,27 +2,42 @@
 
 **AI-Powered Coffee Shop Location Recommendation System for Tashkent**
 
-CoffeeSpot AI is a CSAI-3210 university project by Sofiya Raxmankulova at Webster University in Tashkent. The pilot helps an entrepreneur shortlist areas to visit when looking for a site for a new coffee shop in Yakkasaray district.
+CoffeeSpot AI is a CSAI-3210 university project by Sofiya Raxmankulova at Webster University in Tashkent. It helps an entrepreneur shortlist areas to visit when looking for a site for a new coffee shop in Tashkent.
 
 The app uses mapped competition, demand and accessibility data. It shows an interactive map, five to ten ranked areas, the evidence behind each score and the available-data indicator. Local sentiment can inform the score when eligible café review evidence is available. Each result is a search area that needs on-site and property checks.
 
 ## Run the dashboard
 
+The public web version covers all twelve districts and includes interactive map controls, adjustable scoring priorities, CSV export, and historical café review coverage. Its browser ranking matched Python across 108 district, radius and weight combinations, including the switch to map-only scoring. The public build uses derived area-level review estimates and aggregate model evaluation results. [CoffeeSpot AI](https://coffeespot-tashkent.curioushotel64.chatgpt.site)
+
 Use Python 3.11 from the repository root. The app reads a saved geographic snapshot and starts with the verified 500 m ranking. The first screen includes an interactive map, adjustable ranking settings, and a downloadable shortlist. The other pages show the evaluation and methodology.
 
 ```powershell
+git clone https://github.com/sonix86/CoffeeSpot-AI.git
+cd CoffeeSpot-AI
 py -3.11 -m venv .venv
 .venv/Scripts/python.exe -X utf8 -m pip install -r requirements.txt
 .venv/Scripts/python.exe -m streamlit run app.py --server.address 127.0.0.1
 ```
 
-Open [localhost:8501](http://127.0.0.1:8501). Select a competition radius and shortlist size, then choose **Analyze locations**. Select an area from the ranked list or the map to inspect the score and surrounding places.
+Open [localhost:8501](http://127.0.0.1:8501). Choose a **District**, **Café search radius** and number of **Areas to show**. Results update automatically. Select a numbered map point or an area card to see its score and nearby places below the map. **Save this shortlist** downloads the results as CSV. Advanced weights are under **Adjust scoring priorities**. [District coverage and data sources](reports/tashkent_district_coverage.md)
 
-![CoffeeSpot AI location dashboard](reports/screenshots/explore-locations.png)
+![CoffeeSpot AI location dashboard](reports/screenshots/explore-locations-redesign.jpg)
 
-The app serves the saved map and geographic features from disk. Rebuild the feature bundle after updating the geographic snapshot with `.venv/Scripts/python.exe -m src.dashboard_data --rebuild`. The current app runs locally. For a future Streamlit Community Cloud deployment, the entry point is `app.py`, with Python 3.11 and the root `requirements.txt`. [Streamlit Community Cloud app dependencies](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/app-dependencies)
+The app serves the selected district's map and geographic features from disk. Rebuild a feature bundle after updating its snapshot with `.venv/Scripts/python.exe -m src.dashboard_data --rebuild --district mirobod`. Omit `--district` to rebuild the original Yakkasaroy bundle. The current app runs locally. For a future Streamlit Community Cloud deployment, the entry point is `app.py`, with Python 3.11 and the root `requirements.txt`. [Streamlit Community Cloud app dependencies](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/app-dependencies)
 
-With eligible, approved Tashkent café aggregates available, set `COFFEESPOT_CAFE_SENTIMENT` to the local path produced by `src.cafe_sentiment` with the OSM allowlist. The app switches to a review-supported score when the evidence meets the existing coverage rules. [Café sentiment interface](docs/cafe_sentiment.md)
+The local app automatically loads approved aggregates from `data/processed/cafe_sentiment.csv`. The linked pilot has **17 independent review groups across four branches**. Tandiriy has nine and U Babushki has five. Both meet the evidence threshold. Coverage for Arrows & Sparrows and Podushechnaya is limited. Review-supported scoring runs in four districts at the default 500 m radius, including neighboring catchments. The direct market-gap contribution is zero in this run, and the recommendation order stays the same. Both dashboards show the historical review period and distinguish the separately qualified restaurant serving coffee. Set `COFFEESPOT_CAFE_SENTIMENT` to another approved file in the local app or to an empty string to disable loading. [Latest reviewed run and limitations](reports/review_supported_run.md), [café sentiment interface](docs/cafe_sentiment.md)
+
+## Build the standalone web version
+
+With the dashboard dependencies installed, build and serve the frontend locally. The export uses the checked-in geographic snapshots and café aggregates.
+
+```powershell
+.venv/Scripts/python.exe -m scripts.export_public_dashboard
+.venv/Scripts/python.exe -m http.server 8000 --bind 127.0.0.1 --directory output/public-dashboard
+```
+
+Open [localhost:8000](http://127.0.0.1:8000). The browser assets are in [`web`](web). The build writes map data and attribution notices to `output/public-dashboard/data`.
 
 ## Collect local café reviews
 
@@ -34,11 +49,11 @@ The separate participant form accepts original feedback for the verified Yakkasa
 
 [Open the local survey](http://127.0.0.1:8502). The [collection guide](docs/review_collection.md) covers the consent, response count and private annotation export. [Verified pilot branches](reports/review_pilot_roster.md)
 
-The project also has a separate private academic queue of 16 existing Tashkent café reviews from Sharh. It retains brand and city evidence, with branch IDs and overall sentiment labels pending. [Sharh provenance and counts](docs/review_source_update.md)
+The initial private Sharh annotation queue contains 16 café reviews. The focused linkage audit now covers 68 records across eleven café-like names: 17 approved, one promotional record and fifty unresolved records. Only approved records enter geographic aggregation. The five previously pending U Babushki texts have been resolved through documented venue classification; a historical source window supports nine Tandiriy records before its later Khiva expansion. [Sharh provenance](docs/review_source_update.md), [current linkage decisions and limits](reports/review_supported_run.md)
 
 ## Current status
 
-The workspace contains a local Streamlit dashboard, a sentiment training and inference pipeline, and an offline location ranking for Yakkasaray. Follow [project status](PROJECT_STATUS.md) for completed work and outstanding requirements.
+The workspace contains a local Streamlit dashboard, a sentiment training and inference pipeline, and offline location rankings by district. Follow [project status](PROJECT_STATUS.md) for completed work and outstanding requirements.
 
 - [Architecture and evaluation design](docs/architecture.md)
 - [Yakkasaray geographic inspection and map](reports/geography.md)
@@ -50,11 +65,11 @@ The workspace contains a local Streamlit dashboard, a sentiment training and inf
 - [Café review source and permission checks](docs/review_collection.md)
 - [Original review survey draft](docs/coffee_shop_review_form.md)
 
-The external restaurant benchmark has 1,000 manually labeled English sentences. On its 150-row test split, E5 + logistic regression obtained **0.9400 macro F1**, compared with **0.8267** for TF-IDF + logistic regression and **0.3333** for the majority baseline. A labeled Tashkent café test set, local sentiment evaluation and public deployment are pending.
+The external restaurant benchmark has 1,000 manually labeled English sentences. On its 150-row test split, E5 + logistic regression obtained **0.9400 macro F1**, compared with **0.8267** for TF-IDF + logistic regression and **0.3333** for the majority baseline. A separate small Uzbek food-service holdout obtained **0.743 macro F1**. The public geographic explorer is available, and the local review-supported pipeline now has sufficient sample size for two branches. A larger independently labeled local evaluation and field verification remain open. The 17 linked inference records are not a new accuracy test. [Uzbek evaluation](reports/uzbek_sentiment_evaluation.md), [current integration evidence](reports/review_supported_run.md)
 
-## How the AI components will connect
+## How the AI components connect
 
-The pretrained multilingual E5 model encodes review text as vectors. A trained logistic regression classifier uses those vectors to predict sentiment. The evaluation compares majority class, TF-IDF plus logistic regression, and E5 plus logistic regression on identical duplicate-group-aware splits. Macro F1 is the primary metric. When local café predictions are available, café-level sentiment and review coverage can contribute to the planned ranking, alongside distances and derived geographic proxies.
+The pretrained multilingual E5 model encodes review text as vectors. A trained logistic regression classifier uses those vectors to predict sentiment. The evaluation compares majority class, TF-IDF plus logistic regression, and E5 plus logistic regression on identical duplicate-group-aware splits. Macro F1 is the primary metric. Reviewed local inference records carry a text-specific branch manifest and their own review scope while retaining the model's training scope. Café-level predictions and review coverage feed the geographic scorer; two current branch samples meet the five-group gate. The unchanged classifier predicted 15 positive and two negative records, with one separately flagged for review rather than manually overriding its prediction.
 
 ## Train and evaluate the sentiment models
 
@@ -72,12 +87,14 @@ The prediction example scores every input review. Use the held-out scores from t
 
 Add `--keyword-check` to the prediction command for two optional columns. `keyword_signal` reports a negative cue, positive cue, mixed cues, or no cue. `keyword_matches` lists the matched short expressions. The rules check phrases in Russian, English and Uzbek, including positive uses of negation such as `not bad`. The original model label and probabilities are preserved. Use these cues to prioritize manual review. Evaluation still uses independently labeled review text.
 
+For Uzbek reviews, select the locally fitted `e5_uzbek.joblib` artifact with the same prediction command. Its academic evaluation covers the original complaints, a separate venue holdout, and the earlier café praise samples. [Uzbek complaint evaluation and commands](reports/uzbek_sentiment_evaluation.md)
+
 ```powershell
 .venv/Scripts/python.exe -X utf8 -m pip install pytest==8.4.2
 .venv/Scripts/python.exe -m pytest -q tests/test_review_data.py tests/test_sentiment.py tests/test_cafe_sentiment.py
 ```
 
-## Rank areas for a new coffee shop
+## Reproduce the original Yakkasaray ranking
 
 The offline pilot scored 278 Yakkasaray candidates and shortlisted eight search areas. It uses mapped geography while local review evidence is pending. Add the geographic packages to the model environment, then run the snapshot, ranking and verification commands from the repository root.
 
@@ -104,7 +121,7 @@ py -3.11 -m venv .venv
 
 The pinned CSV contains 1,172 product reviews, 930 positive labels, 242 negative labels, and 168 exact duplicate occurrences beyond the first. Stars reconstruct the labels. Raw reviews from this source require separate rights verification for training or redistribution. [Original product-review repository](https://github.com/sssplash6/uzbek-sentiment-analysis)
 
-The proposal draft is saved in [`output/pdf`](output/pdf/proposal_raxmankulova.pdf). Pass `--repository` with the verified CoffeeSpot AI GitHub root when that repository is established.
+The original proposal draft is saved in [`output/pdf`](output/pdf/proposal_raxmankulova.pdf). To regenerate the draft with the project link, pass `--repository https://github.com/sonix86/CoffeeSpot-AI` to the proposal script.
 
 ## Data and interpretation
 

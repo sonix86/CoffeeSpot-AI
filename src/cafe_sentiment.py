@@ -8,6 +8,8 @@ from dataclasses import dataclass
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 
+from .review_linkage import TARGET_PROVENANCE_FIELDS, read_linkage_manifest, validate_prediction_provenance
+
 
 PREDICTION_COLUMNS = {
     "review_id", "cafe_id", "negative_probability", "positive_probability", "predicted_sentiment",
@@ -18,6 +20,7 @@ SUMMARY_COLUMNS = (
     "evidence_fraction", "coverage",
 )
 MIN_REVIEWS_FOR_COVERAGE = 5
+TARGET_SUMMARY_FIELDS = ("review_scope", "linkage_manifest_sha256")
 
 
 @dataclass(frozen=True)
@@ -28,6 +31,7 @@ class ReviewPrediction:
     predicted_sentiment: str
     duplicate_group_id: str = ""
     model_scope: str = ""
+    target_provenance: tuple = ()
 
 
 def csv_rows(path, required_columns):
@@ -65,7 +69,10 @@ def read_predictions(path):
         model_scope = (row.get("model_scope") or "").strip()
         if model_scope not in {"", "external_pilot", "tashkent_cafe"}:
             raise ValueError(f"{context} has an invalid model_scope")
-        yield ReviewPrediction(review_id, cafe_id, negative / total, label, group_id, model_scope)
+        provenance = tuple((field, (row.get(field) or "").strip()) for field in TARGET_PROVENANCE_FIELDS)
+        if not any(value for _, value in provenance):
+            provenance = ()
+        yield ReviewPrediction(review_id, cafe_id, negative / total, label, group_id, model_scope, provenance)
 
 
 def read_cafe_ids(path):
@@ -80,18 +87,28 @@ def read_cafe_ids(path):
     return cafe_ids
 
 
-def summarize_cafes(predictions, cafe_ids=None, prior_strength=5.0):
+def summarize_cafes(predictions, cafe_ids=None, prior_strength=5.0, *, linkage=None):
     if not math.isfinite(prior_strength) or prior_strength <= 0:
         raise ValueError("Prior strength must be positive and finite")
+    if linkage is not None and cafe_ids is None:
+        raise ValueError("Reviewed branch linkage requires an approved café allowlist")
 
     reviews_by_cafe = defaultdict(list)
     review_ids = set()
     for review in predictions:
         if review.review_id in review_ids:
             raise ValueError(f"Repeated review_id: {review.review_id}")
+        verified_target = False
+        if review.target_provenance and linkage is None:
+            raise ValueError("A reviewed linkage manifest is required to validate local target provenance")
+        if linkage is not None:
+            validate_prediction_provenance(
+                review.review_id, review.cafe_id, dict(review.target_provenance), linkage,
+            )
+            verified_target = True
         if cafe_ids is not None:
-            if review.model_scope == "external_pilot":
-                raise ValueError("external_pilot predictions cannot be linked to the local café allowlist")
+            if review.model_scope == "external_pilot" and not verified_target:
+                raise ValueError("external_pilot predictions need verified local target linkage for the local café allowlist")
             if review.cafe_id not in cafe_ids:
                 raise ValueError(f"Prediction refers to an unapproved cafe_id: {review.cafe_id}")
         review_ids.add(review.review_id)
@@ -127,7 +144,7 @@ def summarize_cafes(predictions, cafe_ids=None, prior_strength=5.0):
             mean = shrunk = None
             coverage = "missing"
 
-        summaries.append({
+        summary = {
             "cafe_id": cafe_id,
             "review_count": len(reviews),
             "independent_review_count": count,
@@ -137,17 +154,25 @@ def summarize_cafes(predictions, cafe_ids=None, prior_strength=5.0):
             "shrunk_negative_probability": shrunk,
             "evidence_fraction": count / (count + prior_strength),
             "coverage": coverage,
-        })
+        }
+        if linkage is not None:
+            summary.update({
+                "review_scope": "tashkent_cafe" if reviews else "",
+                "linkage_manifest_sha256": linkage.sha256 if reviews else "",
+            })
+        summaries.append(summary)
     return summaries
 
 
 def write_summaries(path, summaries):
+    summaries = list(summaries)
     path.parent.mkdir(parents=True, exist_ok=True)
     stream = NamedTemporaryFile(mode="w", encoding="utf-8", newline="", dir=path.parent, delete=False)
     temporary = Path(stream.name)
     try:
         with stream:
-            writer = csv.DictWriter(stream, fieldnames=SUMMARY_COLUMNS)
+            target_fields = TARGET_SUMMARY_FIELDS if any("review_scope" in row for row in summaries) else ()
+            writer = csv.DictWriter(stream, fieldnames=SUMMARY_COLUMNS + target_fields)
             writer.writeheader()
             writer.writerows(summaries)
         temporary.replace(path)
@@ -160,15 +185,19 @@ def main():
     parser.add_argument("predictions", type=Path, help="CSV of eligible in-domain café review predictions")
     parser.add_argument("output", type=Path, help="Path for the café-level CSV")
     parser.add_argument("--cafes", type=Path, help="CSV allowlist with a cafe_id column")
+    parser.add_argument("--linkage", type=Path, help="Same reviewed linkage CSV used during prediction")
     parser.add_argument("--prior-strength", type=float, default=5.0, help="Equivalent pooled review count")
     options = parser.parse_args()
 
-    inputs = (options.predictions, options.cafes)
+    inputs = (options.predictions, options.cafes, options.linkage)
     if any(path is not None and path.resolve() == options.output.resolve() for path in inputs):
         parser.error("The output path must differ from the input paths")
     try:
         cafe_ids = read_cafe_ids(options.cafes) if options.cafes is not None else None
-        summaries = summarize_cafes(read_predictions(options.predictions), cafe_ids, options.prior_strength)
+        linkage = read_linkage_manifest(options.linkage) if options.linkage is not None else None
+        summaries = summarize_cafes(
+            read_predictions(options.predictions), cafe_ids, options.prior_strength, linkage=linkage,
+        )
         write_summaries(options.output, summaries)
     except (OSError, ValueError, csv.Error) as error:
         parser.exit(1, f"{error}\n")

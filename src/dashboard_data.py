@@ -14,19 +14,69 @@ from .location_scoring import score_locations
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_DATA_DIR = ROOT / "data" / "processed"
-DEFAULT_SNAPSHOT = ROOT / "data" / "raw" / "osm_yakkasaroy"
+DEFAULT_RAW_DIR = ROOT / "data" / "raw"
+DEFAULT_DISTRICT = "yakkasaroy"
+DEFAULT_SNAPSHOT = DEFAULT_RAW_DIR / f"osm_{DEFAULT_DISTRICT}"
 FEATURE_BUNDLE = "dashboard_features.json.gz"
 SUPPORTED_RADII = (300, 500, 1_000)
 DEFAULT_RADIUS_M = 500
 DEFAULT_SEPARATION_M = 450
-DISTRICT = "Yakkasaroy"
+DISTRICTS = {
+    DEFAULT_DISTRICT: "Yakkasaroy",
+    "bektemir": "Bektemir",
+    "chilonzor": "Chilonzor",
+    "mirobod": "Mirobod",
+    "mirzo-ulugbek": "Mirzo Ulugbek",
+    "olmazor": "Olmazor",
+    "sergeli": "Sergeli",
+    "shayxontohur": "Shayxontohur",
+    "uchtepa": "Uchtepa",
+    "yangihayot": "Yangihayot",
+    "yashnobod": "Yashnobod",
+    "yunusobod": "Yunusobod",
+}
+SNAPSHOT_FILES = ("district.geojson", "exclusions.geojson", "metadata.json")
+MAP_LAYERS = ("pois.geojson", "streets.geojson")
 SCHEMA_VERSION = 1
 
 
-def _read_scenario(radius_m, data_dir):
+def district_name(district):
+    try:
+        return DISTRICTS[district]
+    except KeyError as error:
+        raise ValueError(f"Unsupported Tashkent district: {district}") from error
+
+
+def district_snapshot(district, *, raw_dir=DEFAULT_RAW_DIR):
+    district_name(district)
+    return Path(raw_dir) / f"osm_{district}"
+
+
+def feature_bundle_path(district, *, data_dir=DEFAULT_DATA_DIR):
+    district_name(district)
+    name = FEATURE_BUNDLE if district == DEFAULT_DISTRICT else f"dashboard_features_{district}.json.gz"
+    return Path(data_dir) / name
+
+
+def available_districts(*, raw_dir=DEFAULT_RAW_DIR, data_dir=DEFAULT_DATA_DIR):
+    """Offer districts that have both map layers and an offline analysis bundle."""
+    available = {}
+    for district, name in DISTRICTS.items():
+        snapshot = district_snapshot(district, raw_dir=raw_dir)
+        has_snapshot = all((snapshot / file_name).is_file() for file_name in SNAPSHOT_FILES)
+        has_layers = all(
+            (snapshot / name).is_file() or (snapshot / f"{name}.gz").is_file() for name in MAP_LAYERS
+        )
+        if has_snapshot and has_layers and feature_bundle_path(district, data_dir=data_dir).is_file():
+            available[district] = "Yakkasaray" if district == DEFAULT_DISTRICT else name
+    return available
+
+
+def _read_scenario(radius_m, data_dir, district):
     if radius_m not in SUPPORTED_RADII:
         raise ValueError("The dashboard supports competition radii of 300, 500 and 1,000 m")
-    path = Path(data_dir) / FEATURE_BUNDLE
+    path = feature_bundle_path(district, data_dir=data_dir)
+    name = district_name(district)
     try:
         with gzip.open(path, "rt", encoding="utf-8") as stream:
             bundle = json.load(stream)
@@ -35,8 +85,8 @@ def _read_scenario(radius_m, data_dir):
 
     if not isinstance(bundle, dict) or bundle.get("schema_version") != SCHEMA_VERSION:
         raise ValueError("The dashboard feature bundle has an unsupported schema")
-    if bundle.get("district") != DISTRICT or not isinstance(bundle.get("scenarios"), dict):
-        raise ValueError("The dashboard feature bundle needs a Yakkasaroy analysis")
+    if bundle.get("district") != name or not isinstance(bundle.get("scenarios"), dict):
+        raise ValueError(f"The dashboard feature bundle needs a {name} analysis")
     scenario = bundle["scenarios"].get(str(int(radius_m)))
     if not isinstance(scenario, dict):
         raise ValueError(f"The dashboard feature bundle is missing its {radius_m:g} m analysis")
@@ -49,7 +99,7 @@ def _valid_coordinate(value, limit):
     return isinstance(value, (int, float)) and not isinstance(value, bool) and -limit <= value <= limit
 
 
-def _validate_features(features, radius_m=None):
+def _validate_features(features, radius_m=None, district=None):
     seen = set()
     for row in features:
         if not isinstance(row, Mapping):
@@ -60,20 +110,20 @@ def _validate_features(features, radius_m=None):
         seen.add(key)
         if not _valid_coordinate(row.get("latitude"), 90) or not _valid_coordinate(row.get("longitude"), 180):
             raise ValueError(f"Dashboard candidate {key} has invalid coordinates")
-        if radius_m is not None and (row.get("district") != DISTRICT or row.get("competition_radius_m") != radius_m):
+        if radius_m is not None and (row.get("district") != district or row.get("competition_radius_m") != radius_m):
             raise ValueError(f"Dashboard candidate {key} does not belong to the selected analysis")
 
 
-def load_features(radius_m=DEFAULT_RADIUS_M, *, data_dir=DEFAULT_DATA_DIR) -> tuple[dict, ...]:
+def load_features(radius_m=DEFAULT_RADIUS_M, *, district=DEFAULT_DISTRICT, data_dir=DEFAULT_DATA_DIR) -> tuple[dict, ...]:
     """Read one precomputed competition scenario from the local feature bundle."""
-    features = _read_scenario(radius_m, data_dir)["features"]
-    _validate_features(features, radius_m)
+    features = _read_scenario(radius_m, data_dir, district)["features"]
+    _validate_features(features, radius_m, district_name(district))
     return tuple(features)
 
 
-def load_feature_metadata(radius_m=DEFAULT_RADIUS_M, *, data_dir=DEFAULT_DATA_DIR) -> dict:
+def load_feature_metadata(radius_m=DEFAULT_RADIUS_M, *, district=DEFAULT_DISTRICT, data_dir=DEFAULT_DATA_DIR) -> dict:
     """Return the source provenance and generation settings for the scenario."""
-    return _read_scenario(radius_m, data_dir)["metadata"]
+    return _read_scenario(radius_m, data_dir, district)["metadata"]
 
 
 def analyze_for_dashboard(
@@ -103,18 +153,22 @@ def analyze_for_dashboard(
     return scores, shortlist
 
 
-def build_feature_bundle(snapshot=DEFAULT_SNAPSHOT, output=DEFAULT_DATA_DIR / FEATURE_BUNDLE) -> Path:
+def build_feature_bundle(snapshot=None, output=None, *, district=DEFAULT_DISTRICT) -> Path:
     """Generate the reproducible dashboard artifact from the bundled OSM files."""
     from .geo_features import build_candidate_features
 
+    snapshot = district_snapshot(district) if snapshot is None else Path(snapshot)
+    output = feature_bundle_path(district) if output is None else Path(output)
+    name = district_name(district)
     scenarios = {}
     for radius in SUPPORTED_RADII:
         features, metadata = build_candidate_features(snapshot, competition_radius_m=radius)
-        _validate_features(features, radius)
+        if metadata.get("district") != name or not features:
+            raise ValueError(f"Expected eligible {name} candidates in {snapshot}")
+        _validate_features(features, radius, name)
         scenarios[str(radius)] = {"features": features, "metadata": metadata}
-    bundle = {"schema_version": SCHEMA_VERSION, "district": DISTRICT, "scenarios": scenarios}
+    bundle = {"schema_version": SCHEMA_VERSION, "district": name, "scenarios": scenarios}
     payload = json.dumps(bundle, ensure_ascii=False, allow_nan=False, separators=(",", ":")).encode("utf-8")
-    output = Path(output)
     output.parent.mkdir(parents=True, exist_ok=True)
     with NamedTemporaryFile(dir=output.parent, delete=False) as stream:
         temporary = Path(stream.name)
@@ -131,11 +185,12 @@ def build_feature_bundle(snapshot=DEFAULT_SNAPSHOT, output=DEFAULT_DATA_DIR / FE
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--rebuild", action="store_true", required=True, help="Build the dashboard feature bundle")
-    parser.add_argument("--snapshot", type=Path, default=DEFAULT_SNAPSHOT, help="Local geographic snapshot directory")
-    parser.add_argument("--output", type=Path, default=DEFAULT_DATA_DIR / FEATURE_BUNDLE)
+    parser.add_argument("--district", choices=DISTRICTS, default=DEFAULT_DISTRICT)
+    parser.add_argument("--snapshot", type=Path, help="Local geographic snapshot directory")
+    parser.add_argument("--output", type=Path)
     arguments = parser.parse_args()
     try:
-        output = build_feature_bundle(arguments.snapshot, arguments.output)
+        output = build_feature_bundle(arguments.snapshot, arguments.output, district=arguments.district)
     except (OSError, ValueError) as error:
         parser.error(str(error))
     print(f"Wrote {output}")

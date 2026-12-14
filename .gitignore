@@ -19,3 +19,10 @@ data/raw/uzum*/
 data/raw/uzum*.csv
 data/processed/reviews*
 *.joblib
+/config/sharh_branch_links.json
+/reports/metrics/review_linkage_audit_20261213.json
+/reports/metrics/tandiriy_linkage_evidence.json
+
+# Hosting checkouts and generated static deployment
+/sites/
+/output/public-dashboard/

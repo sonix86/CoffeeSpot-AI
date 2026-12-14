@@ -1,0 +1,26 @@
+cafe_id,name,latitude,longitude,district,category,coffee_shop_tag,position_method,source,retrieval_date
+node/12873607396,Sultan burger,41.2257544,69.1989263,Yangihayot,cafe,False,mapped_node,https://www.openstreetmap.org/node/12873607396,2026-12-11
+node/13516850904,Чайхона,41.2195878,69.2231653,,cafe,False,mapped_node,https://www.openstreetmap.org/node/13516850904,2026-12-11
+node/1814767417,Baht Kushi,41.2098968,69.2306827,,cafe,False,mapped_node,https://www.openstreetmap.org/node/1814767417,2026-12-11
+node/4163555390,Сырдарья,41.2142437,69.2298671,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4163555390,2026-12-11
+node/4214905000,Гурман (Корейская кухня),41.1895833,69.2227778,Yangihayot,cafe,False,mapped_node,https://www.openstreetmap.org/node/4214905000,2026-12-11
+node/4230995790,Эврика,41.1943814,69.2139661,Yangihayot,cafe,False,mapped_node,https://www.openstreetmap.org/node/4230995790,2026-12-11
+node/4378479990,,41.2241884,69.2133969,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4378479990,2026-12-11
+node/4378479992,,41.2261776,69.2176963,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4378479992,2026-12-11
+node/4378526990,Табака (закрылось),41.2237185,69.2122891,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4378526990,2026-12-11
+node/4569929489,Dimond,41.207947,69.2257705,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4569929489,2026-12-11
+node/4662975889,Олим полвон кошонаси,41.2317097,69.1712208,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4662975889,2026-12-11
+node/4752873526,ДУР,41.2163346,69.2169328,,cafe,True,mapped_node,https://www.openstreetmap.org/node/4752873526,2026-12-11
+node/4798147821,Garden (Снесли),41.2150904,69.2281948,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4798147821,2026-12-11
+node/4946054421,Шашлычный дворик,41.1936132,69.2261707,Yangihayot,cafe,False,mapped_node,https://www.openstreetmap.org/node/4946054421,2026-12-11
+node/5004111121,Кимчи,41.2044016,69.2273472,Yangihayot,cafe,False,mapped_node,https://www.openstreetmap.org/node/5004111121,2026-12-11
+node/6102983886,посидим,41.201958,69.216877,Yangihayot,cafe,False,mapped_node,https://www.openstreetmap.org/node/6102983886,2026-12-11
+node/6405870326,На Заречной,41.1995801,69.2520632,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6405870326,2026-12-11
+node/6497377791,Бухара,41.1942042,69.2135644,Yangihayot,cafe,False,mapped_node,https://www.openstreetmap.org/node/6497377791,2026-12-11
+node/6502282057,Donik,41.1998707,69.2124094,Yangihayot,cafe,False,mapped_node,https://www.openstreetmap.org/node/6502282057,2026-12-11
+node/6502282058,Cafe 16,41.1995648,69.2117964,Yangihayot,cafe,False,mapped_node,https://www.openstreetmap.org/node/6502282058,2026-12-11
+node/6537169299,Alnur choyxona,41.2303642,69.2069062,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6537169299,2026-12-11
+node/7070714586,Cappadocia Cafe and Restaurant,41.2300403,69.206276,,cafe,False,mapped_node,https://www.openstreetmap.org/node/7070714586,2026-12-11
+node/7246650886,Миллий Таомлар,41.175289,69.2061457,,cafe,False,mapped_node,https://www.openstreetmap.org/node/7246650886,2026-12-11
+node/9894442517,Astera Sea,41.2149998,69.2180429,,cafe,False,mapped_node,https://www.openstreetmap.org/node/9894442517,2026-12-11
+way/437902850,Fayz,41.199939,69.22630885000001,Yangihayot,cafe,False,bbox_center,https://www.openstreetmap.org/way/437902850,2026-12-11

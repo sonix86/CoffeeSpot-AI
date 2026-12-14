@@ -1,0 +1,306 @@
+{
+  "qualified_osm_id": "node/4134822068",
+  "validation": "Independent expected deltas from the original candidate coordinates and pinned OSM point; original competitor tags/counts distinguished from qualification.",
+  "scenarios": [
+    {
+      "district": "mirzo-ulugbek",
+      "radius_m": 300,
+      "candidates": 636,
+      "candidate_coordinates_unchanged": true,
+      "candidates_with_added_competitor": 5,
+      "maximum_competition_intensity_error": 5.889792421553963e-07,
+      "maximum_nearest_distance_error_m": 0,
+      "geography_only_changed_ranks": 110,
+      "geography_only_shortlist_comparison": {
+        "common_ranked_candidates": 636,
+        "spearman_rank_correlation": 0.999927,
+        "shortlist_size": 8,
+        "shortlist_overlap": 8,
+        "shortlist_jaccard": 1.0,
+        "mean_distance_to_closest_scenario_shortlist_m": 0.0,
+        "reference_areas_within_250m_of_scenario": 8,
+        "reference_candidates_within_250m_ids": [
+          "mirzo-ulugbek-523600-4573400",
+          "mirzo-ulugbek-524800-4573800",
+          "mirzo-ulugbek-527600-4574800",
+          "mirzo-ulugbek-528200-4576400",
+          "mirzo-ulugbek-524800-4573000",
+          "mirzo-ulugbek-526800-4574600",
+          "mirzo-ulugbek-527200-4574200",
+          "mirzo-ulugbek-528200-4577000"
+        ],
+        "reference_first_retained": true,
+        "retained_candidate_ids": [
+          "mirzo-ulugbek-523600-4573400",
+          "mirzo-ulugbek-524800-4573000",
+          "mirzo-ulugbek-524800-4573800",
+          "mirzo-ulugbek-526800-4574600",
+          "mirzo-ulugbek-527200-4574200",
+          "mirzo-ulugbek-527600-4574800",
+          "mirzo-ulugbek-528200-4576400",
+          "mirzo-ulugbek-528200-4577000"
+        ],
+        "scenario_shortlist_ids": [
+          "mirzo-ulugbek-523600-4573400",
+          "mirzo-ulugbek-524800-4573800",
+          "mirzo-ulugbek-527600-4574800",
+          "mirzo-ulugbek-528200-4576400",
+          "mirzo-ulugbek-524800-4573000",
+          "mirzo-ulugbek-526800-4574600",
+          "mirzo-ulugbek-527200-4574200",
+          "mirzo-ulugbek-528200-4577000"
+        ]
+      }
+    },
+    {
+      "district": "mirzo-ulugbek",
+      "radius_m": 500,
+      "candidates": 636,
+      "candidate_coordinates_unchanged": true,
+      "candidates_with_added_competitor": 13,
+      "maximum_competition_intensity_error": 8.624552880753811e-07,
+      "maximum_nearest_distance_error_m": 0,
+      "geography_only_changed_ranks": 115,
+      "geography_only_shortlist_comparison": {
+        "common_ranked_candidates": 636,
+        "spearman_rank_correlation": 0.999929,
+        "shortlist_size": 8,
+        "shortlist_overlap": 8,
+        "shortlist_jaccard": 1.0,
+        "mean_distance_to_closest_scenario_shortlist_m": 0.0,
+        "reference_areas_within_250m_of_scenario": 8,
+        "reference_candidates_within_250m_ids": [
+          "mirzo-ulugbek-523600-4573400",
+          "mirzo-ulugbek-528200-4576200",
+          "mirzo-ulugbek-528400-4573200",
+          "mirzo-ulugbek-525000-4574000",
+          "mirzo-ulugbek-526600-4574800",
+          "mirzo-ulugbek-528400-4577000",
+          "mirzo-ulugbek-530200-4575400",
+          "mirzo-ulugbek-527200-4574200"
+        ],
+        "reference_first_retained": true,
+        "retained_candidate_ids": [
+          "mirzo-ulugbek-523600-4573400",
+          "mirzo-ulugbek-525000-4574000",
+          "mirzo-ulugbek-526600-4574800",
+          "mirzo-ulugbek-527200-4574200",
+          "mirzo-ulugbek-528200-4576200",
+          "mirzo-ulugbek-528400-4573200",
+          "mirzo-ulugbek-528400-4577000",
+          "mirzo-ulugbek-530200-4575400"
+        ],
+        "scenario_shortlist_ids": [
+          "mirzo-ulugbek-523600-4573400",
+          "mirzo-ulugbek-528200-4576200",
+          "mirzo-ulugbek-528400-4573200",
+          "mirzo-ulugbek-525000-4574000",
+          "mirzo-ulugbek-526600-4574800",
+          "mirzo-ulugbek-528400-4577000",
+          "mirzo-ulugbek-530200-4575400",
+          "mirzo-ulugbek-527200-4574200"
+        ]
+      }
+    },
+    {
+      "district": "mirzo-ulugbek",
+      "radius_m": 1000,
+      "candidates": 636,
+      "candidate_coordinates_unchanged": true,
+      "candidates_with_added_competitor": 40,
+      "maximum_competition_intensity_error": 9.66640409161279e-07,
+      "maximum_nearest_distance_error_m": 0,
+      "geography_only_changed_ranks": 169,
+      "geography_only_shortlist_comparison": {
+        "common_ranked_candidates": 636,
+        "spearman_rank_correlation": 0.999959,
+        "shortlist_size": 8,
+        "shortlist_overlap": 8,
+        "shortlist_jaccard": 1.0,
+        "mean_distance_to_closest_scenario_shortlist_m": 0.0,
+        "reference_areas_within_250m_of_scenario": 8,
+        "reference_candidates_within_250m_ids": [
+          "mirzo-ulugbek-528200-4576400",
+          "mirzo-ulugbek-530200-4575400",
+          "mirzo-ulugbek-528600-4573000",
+          "mirzo-ulugbek-528200-4577000",
+          "mirzo-ulugbek-523800-4573800",
+          "mirzo-ulugbek-526400-4574400",
+          "mirzo-ulugbek-527600-4575000",
+          "mirzo-ulugbek-524200-4573400"
+        ],
+        "reference_first_retained": true,
+        "retained_candidate_ids": [
+          "mirzo-ulugbek-523800-4573800",
+          "mirzo-ulugbek-524200-4573400",
+          "mirzo-ulugbek-526400-4574400",
+          "mirzo-ulugbek-527600-4575000",
+          "mirzo-ulugbek-528200-4576400",
+          "mirzo-ulugbek-528200-4577000",
+          "mirzo-ulugbek-528600-4573000",
+          "mirzo-ulugbek-530200-4575400"
+        ],
+        "scenario_shortlist_ids": [
+          "mirzo-ulugbek-528200-4576400",
+          "mirzo-ulugbek-530200-4575400",
+          "mirzo-ulugbek-528600-4573000",
+          "mirzo-ulugbek-528200-4577000",
+          "mirzo-ulugbek-523800-4573800",
+          "mirzo-ulugbek-526400-4574400",
+          "mirzo-ulugbek-527600-4575000",
+          "mirzo-ulugbek-524200-4573400"
+        ]
+      }
+    },
+    {
+      "district": "yashnobod",
+      "radius_m": 300,
+      "candidates": 1176,
+      "candidate_coordinates_unchanged": true,
+      "candidates_with_added_competitor": 1,
+      "maximum_competition_intensity_error": 2.614671230638521e-07,
+      "maximum_nearest_distance_error_m": 0,
+      "geography_only_changed_ranks": 11,
+      "geography_only_shortlist_comparison": {
+        "common_ranked_candidates": 1176,
+        "spearman_rank_correlation": 1.0,
+        "shortlist_size": 8,
+        "shortlist_overlap": 8,
+        "shortlist_jaccard": 1.0,
+        "mean_distance_to_closest_scenario_shortlist_m": 0.0,
+        "reference_areas_within_250m_of_scenario": 8,
+        "reference_candidates_within_250m_ids": [
+          "yashnobod-524000-4573000",
+          "yashnobod-525600-4572400",
+          "yashnobod-525200-4572800",
+          "yashnobod-527800-4565600",
+          "yashnobod-526200-4572600",
+          "yashnobod-525800-4573200",
+          "yashnobod-528800-4569800",
+          "yashnobod-527200-4567200"
+        ],
+        "reference_first_retained": true,
+        "retained_candidate_ids": [
+          "yashnobod-524000-4573000",
+          "yashnobod-525200-4572800",
+          "yashnobod-525600-4572400",
+          "yashnobod-525800-4573200",
+          "yashnobod-526200-4572600",
+          "yashnobod-527200-4567200",
+          "yashnobod-527800-4565600",
+          "yashnobod-528800-4569800"
+        ],
+        "scenario_shortlist_ids": [
+          "yashnobod-524000-4573000",
+          "yashnobod-525600-4572400",
+          "yashnobod-525200-4572800",
+          "yashnobod-527800-4565600",
+          "yashnobod-526200-4572600",
+          "yashnobod-525800-4573200",
+          "yashnobod-528800-4569800",
+          "yashnobod-527200-4567200"
+        ]
+      }
+    },
+    {
+      "district": "yashnobod",
+      "radius_m": 500,
+      "candidates": 1176,
+      "candidate_coordinates_unchanged": true,
+      "candidates_with_added_competitor": 5,
+      "maximum_competition_intensity_error": 7.686774659010354e-07,
+      "maximum_nearest_distance_error_m": 0,
+      "geography_only_changed_ranks": 40,
+      "geography_only_shortlist_comparison": {
+        "common_ranked_candidates": 1176,
+        "spearman_rank_correlation": 0.999998,
+        "shortlist_size": 8,
+        "shortlist_overlap": 8,
+        "shortlist_jaccard": 1.0,
+        "mean_distance_to_closest_scenario_shortlist_m": 0.0,
+        "reference_areas_within_250m_of_scenario": 8,
+        "reference_candidates_within_250m_ids": [
+          "yashnobod-525600-4572400",
+          "yashnobod-524800-4572800",
+          "yashnobod-528000-4565400",
+          "yashnobod-526200-4572600",
+          "yashnobod-528800-4569800",
+          "yashnobod-527200-4567200",
+          "yashnobod-529800-4570600",
+          "yashnobod-525800-4570000"
+        ],
+        "reference_first_retained": true,
+        "retained_candidate_ids": [
+          "yashnobod-524800-4572800",
+          "yashnobod-525600-4572400",
+          "yashnobod-525800-4570000",
+          "yashnobod-526200-4572600",
+          "yashnobod-527200-4567200",
+          "yashnobod-528000-4565400",
+          "yashnobod-528800-4569800",
+          "yashnobod-529800-4570600"
+        ],
+        "scenario_shortlist_ids": [
+          "yashnobod-525600-4572400",
+          "yashnobod-524800-4572800",
+          "yashnobod-528000-4565400",
+          "yashnobod-526200-4572600",
+          "yashnobod-528800-4569800",
+          "yashnobod-527200-4567200",
+          "yashnobod-529800-4570600",
+          "yashnobod-525800-4570000"
+        ]
+      }
+    },
+    {
+      "district": "yashnobod",
+      "radius_m": 1000,
+      "candidates": 1176,
+      "candidate_coordinates_unchanged": true,
+      "candidates_with_added_competitor": 25,
+      "maximum_competition_intensity_error": 7.577899480137873e-07,
+      "maximum_nearest_distance_error_m": 0,
+      "geography_only_changed_ranks": 126,
+      "geography_only_shortlist_comparison": {
+        "common_ranked_candidates": 1176,
+        "spearman_rank_correlation": 0.999996,
+        "shortlist_size": 8,
+        "shortlist_overlap": 8,
+        "shortlist_jaccard": 1.0,
+        "mean_distance_to_closest_scenario_shortlist_m": 0.0,
+        "reference_areas_within_250m_of_scenario": 8,
+        "reference_candidates_within_250m_ids": [
+          "yashnobod-525600-4572400",
+          "yashnobod-527800-4565600",
+          "yashnobod-527200-4567200",
+          "yashnobod-526200-4572600",
+          "yashnobod-525200-4572800",
+          "yashnobod-530400-4570400",
+          "yashnobod-534400-4576000",
+          "yashnobod-528400-4572800"
+        ],
+        "reference_first_retained": true,
+        "retained_candidate_ids": [
+          "yashnobod-525200-4572800",
+          "yashnobod-525600-4572400",
+          "yashnobod-526200-4572600",
+          "yashnobod-527200-4567200",
+          "yashnobod-527800-4565600",
+          "yashnobod-528400-4572800",
+          "yashnobod-530400-4570400",
+          "yashnobod-534400-4576000"
+        ],
+        "scenario_shortlist_ids": [
+          "yashnobod-525600-4572400",
+          "yashnobod-527800-4565600",
+          "yashnobod-527200-4567200",
+          "yashnobod-526200-4572600",
+          "yashnobod-525200-4572800",
+          "yashnobod-530400-4570400",
+          "yashnobod-534400-4576000",
+          "yashnobod-528400-4572800"
+        ]
+      }
+    }
+  ]
+}

@@ -14,15 +14,16 @@ from .collect_geography import PROJECT, read_json
 from .geo_features import SNAPSHOT, read_layer
 
 
-BACKGROUND = "#f5eee2"
-DISTRICT_FILL = "#fdf8ee"
-DISTRICT_OUTLINE = "#735b45"
-STREET = "#d9cbb7"
-ARTERIAL = "#b6a188"
-WATER = "#c9dedb"
-TEXT = "#38291f"
-GREEN = "#244c3c"
-GREEN_SCALE = ((0, "#e4bb82"), (0.40, "#c6b781"), (0.65, "#77996d"), (1, "#24684f"))
+BACKGROUND = "#f4f7f5"
+DISTRICT_FILL = "#ffffff"
+DISTRICT_OUTLINE = "#789083"
+STREET = "#e2e9e4"
+ARTERIAL = "#b4c5b9"
+WATER = "#dcebef"
+TEXT = "#203b2e"
+GREEN = "#173c2c"
+ACCENT = "#d98552"
+GREEN_SCALE = ((0, "#dfe8e1"), (0.40, "#b9cdbd"), (0.65, "#719e80"), (1, "#246546"))
 MAIN_ROADS = {"motorway", "trunk", "primary", "secondary", "tertiary"}
 
 
@@ -52,11 +53,11 @@ class MapLayers:
 
 
 POI_STYLES = {
-    "cafe": ("Mapped cafés", "café", "#a7563c", "circle", 7),
-    "office_site": ("Offices", "office", "#80698a", "circle", 6),
-    "university": ("Universities", "university", "#59737e", "triangle-up", 10),
-    "bus_stop_mapping": ("Bus stop mapping", "bus stop", "#3e777c", "square", 6),
-    "metro_station": ("Metro stations", "metro station", "#385678", "diamond", 12),
+    "cafe": ("Mapped cafés", "café", "#c77a50", "circle", 6),
+    "office_site": ("Offices", "office", "#8b83a1", "circle", 6),
+    "university": ("Universities", "university", "#698594", "triangle-up", 10),
+    "bus_stop_mapping": ("Bus stop mapping", "bus stop", "#5d9186", "square", 6),
+    "metro_station": ("Metro stations", "metro station", "#48739d", "diamond", 11),
 }
 
 
@@ -130,7 +131,7 @@ def add_pois(figure, layers, category):
     figure.add_trace(go.Scattergl(
         x=[point.x for point in points], y=[point.y for point in points], mode="markers",
         name=label, text=[escape(point.name) for point in points],
-        marker=dict(color=color, symbol=symbol, size=size, line=dict(color=DISTRICT_FILL, width=0.6)),
+        marker=dict(color=color, symbol=symbol, size=size, opacity=0.8, line=dict(color=DISTRICT_FILL, width=0.7)),
         hovertemplate=f"<b>%{{text}}</b><br>{label}<extra></extra>",
     ))
 
@@ -157,32 +158,39 @@ def add_candidates(figure, scored, shortlist, selected_candidate_id, show_suitab
     shortlist = list(plottable(shortlist))
     if show_suitability and scored:
         figure.add_trace(candidate_trace(
-            scored, mode="markers", name="Suitability grid",
+            scored, mode="markers", name="Suitability grid", showlegend=False,
             marker=dict(
-                size=8, opacity=0.77, color=[score for _, _, _, score in scored], colorscale=GREEN_SCALE,
+                size=6, opacity=0.52, color=[score for _, _, _, score in scored], colorscale=GREEN_SCALE,
                 cmin=0, cmax=100, showscale=True,
-                colorbar=dict(title=dict(text="Site score", side="top"), thickness=9, len=0.34, x=0.12,
-                              xanchor="left", y=0.92, yanchor="top", tickvals=[0, 50, 100], outlinewidth=0),
+                colorbar=dict(
+                    title=dict(text="Area score", side="top", font=dict(size=12)),
+                    orientation="h", thickness=7, lenmode="pixels", len=124, x=0.98, xanchor="right",
+                    y=0.98, yanchor="top", tickvals=[0, 50, 100], tickfont=dict(size=12),
+                    ticklabeloverflow="allow",
+                    outlinewidth=0, bgcolor="rgba(255,255,255,0.92)", xpad=8, ypad=8,
+                ),
             ),
-            hovertemplate="Search area<br>Suitability <b>%{customdata[1]:.1f} / 100</b><extra></extra>",
+            hovertemplate="Area score <b>%{customdata[1]:.1f} / 100</b><extra></extra>",
         ))
 
     if selected_candidate_id is not None:
         selected = next((item for item in shortlist + scored if item[0]["candidate_id"] == selected_candidate_id), None)
         if selected is not None:
             figure.add_trace(candidate_trace(
-                [selected], mode="markers", marker=dict(color="rgba(255,255,255,0)", size=38,
-                                                         line=dict(color="#b7793f", width=2.5)),
+                [selected], mode="markers", marker=dict(color="rgba(217,133,82,0.15)", size=46,
+                                                         line=dict(color=ACCENT, width=2.5)),
                 name="Selected search area", showlegend=False, hoverinfo="skip",
             ))
 
     if shortlist:
         figure.add_trace(candidate_trace(
             shortlist, mode="markers+text", name="Shortlisted areas",
-            marker=dict(color=GREEN, size=27, line=dict(color=DISTRICT_FILL, width=2)),
+            marker=dict(color=GREEN, size=30, line=dict(color=DISTRICT_FILL, width=2.5)),
             text=[str(row["rank"]) for row, _, _, _ in shortlist], textposition="middle center",
-            textfont=dict(color="white", size=13, family="Arial"),
-            hovertemplate="<b>Rank %{text}</b><br>Suitability %{customdata[1]:.1f} / 100<extra></extra>",
+            textfont=dict(color="white", size=14, family="Arial"),
+            selected=dict(marker=dict(opacity=1)),
+            unselected=dict(marker=dict(opacity=1)),
+            hovertemplate="<b>Area %{text}</b><br>Area score %{customdata[1]:.1f} / 100<extra></extra>",
         ))
 
 
@@ -201,14 +209,14 @@ def build_map(
             x=layers.water.x, y=layers.water.y, mode="lines", fill="toself", fillcolor=WATER,
             line=dict(width=0), name="Mapped water", hoverinfo="skip", showlegend=False,
         ))
-    for geometry, color, width in ((layers.local_streets, STREET, 0.8), (layers.main_streets, ARTERIAL, 1.25)):
+    for geometry, color, width in ((layers.local_streets, STREET, 0.9), (layers.main_streets, ARTERIAL, 1.4)):
         if geometry.x:
             figure.add_trace(go.Scattergl(
                 x=geometry.x, y=geometry.y, mode="lines", line=dict(color=color, width=width),
                 name="Mapped street network", hoverinfo="skip", showlegend=False,
             ))
     figure.add_trace(go.Scattergl(
-        x=layers.outline.x, y=layers.outline.y, mode="lines", line=dict(color=DISTRICT_OUTLINE, width=2.1),
+        x=layers.outline.x, y=layers.outline.y, mode="lines", line=dict(color=DISTRICT_OUTLINE, width=1.5),
         name="District boundary", hoverinfo="skip", showlegend=False,
     ))
 
@@ -222,18 +230,22 @@ def build_map(
     padding = 330
     source = '<a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>'
     if layers.source_date:
-        source += f" · {escape(layers.source_date)}"
+        source += f"<br>Map data {escape(layers.source_date)}"
     figure.update_layout(
         height=height, autosize=True, paper_bgcolor=BACKGROUND, plot_bgcolor=BACKGROUND,
-        font=dict(color=TEXT, family="Arial"), margin=dict(l=10, r=12, t=12, b=55),
+        font=dict(color=TEXT, family="Arial", size=13), margin=dict(l=10, r=10, t=12, b=68),
         xaxis=dict(range=[x_min - padding, x_max + padding], visible=False, constrain="domain"),
         yaxis=dict(range=[y_min - padding, y_max + padding], visible=False, scaleanchor="x", scaleratio=1),
         dragmode="pan", clickmode="event+select", hovermode="closest", uirevision=layers.district, template="none",
-        legend=dict(orientation="h", x=0, y=-0.02, xanchor="left", yanchor="top", font=dict(size=10)),
+        hoverlabel=dict(bgcolor="white", bordercolor="#dce6df", font=dict(color=TEXT, size=13)),
+        legend=dict(orientation="h", x=0, y=-0.03, xanchor="left", yanchor="top", font=dict(size=12),
+                    itemclick=False, itemdoubleclick=False),
         annotations=[
-            dict(x=0.025, y=0.96, xref="paper", yref="paper", text="<b>N</b><br>↑", showarrow=False, font=dict(size=14)),
-            dict(x=1, y=0.01, xref="paper", yref="paper", text=source, xanchor="right", yanchor="bottom",
-                 showarrow=False, bgcolor=BACKGROUND, font=dict(size=10, color="#654f3d")),
+            dict(x=0.02, y=0.98, xref="paper", yref="paper", text="<b>N</b><br>↑", showarrow=False,
+                 bgcolor="rgba(255,255,255,0.9)", borderpad=5, font=dict(size=14)),
+            dict(x=1, y=0.005, xref="paper", yref="paper", text=source, xanchor="right", yanchor="bottom",
+                 showarrow=False, bgcolor="rgba(255,255,255,0.9)", borderpad=4,
+                 font=dict(size=12, color="#62786a")),
         ],
     )
     return figure

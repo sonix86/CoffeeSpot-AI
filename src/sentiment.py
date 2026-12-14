@@ -10,6 +10,7 @@ import numpy as np
 
 from .e5 import E5_REVISION, E5Encoder
 from .review_data import clean_review_text, duplicate_group_ids
+from .review_linkage import TARGET_PROVENANCE_FIELDS, read_linkage_manifest
 from .sentiment_keywords import keyword_signals
 from .train import ARTIFACT_VERSION, MODEL_LABELS, SCOPES
 
@@ -49,13 +50,19 @@ def read_prediction_inputs(path):
     return rows
 
 
-def predictions_for(artifact, rows, batch_size=16):
+def predictions_for(artifact, rows, batch_size=16, *, linkage=None):
     name = artifact.get("model_id")
     scope = artifact.get("scope")
     if artifact.get("artifact_version") != ARTIFACT_VERSION or name not in MODEL_LABELS or scope not in SCOPES:
         raise ValueError("Unrecognized sentiment artifact. Use a trusted file created with src.train.")
     if not rows:
         return []
+
+    provenance = [
+        linkage.provenance_for(row["review_id"], row["cafe_id"], text=row["review_text"])
+        if linkage is not None else {}
+        for row in rows
+    ]
 
     texts = [row["review_text"] for row in rows]
     if name == "e5":
@@ -77,18 +84,21 @@ def predictions_for(artifact, rows, batch_size=16):
             "duplicate_group_id": row["duplicate_group_id"], "predicted_sentiment": label,
             "negative_probability": float(probability[negative]), "positive_probability": float(probability[positive]),
             "model_scope": scope,
+            **target,
         }
-        for row, label, probability in zip(rows, labels, probabilities, strict=True)
+        for row, label, probability, target in zip(rows, labels, probabilities, provenance, strict=True)
     ]
 
 
-def predict(artifact_path, source, destination, batch_size=16, *, keyword_check=False):
-    if source.resolve() == destination.resolve() or artifact_path.resolve() == destination.resolve():
+def predict(artifact_path, source, destination, batch_size=16, *, keyword_check=False, linkage=None):
+    inputs = (source, artifact_path, linkage)
+    if any(path is not None and path.resolve() == destination.resolve() for path in inputs):
         raise ValueError("Choose a separate destination path for predictions")
     rows = read_prediction_inputs(source)
+    manifest = read_linkage_manifest(linkage) if linkage is not None else None
     artifact = joblib.load(artifact_path)
-    predictions = predictions_for(artifact, rows, batch_size)
-    fields = PREDICTION_FIELDS
+    predictions = predictions_for(artifact, rows, batch_size, linkage=manifest)
+    fields = PREDICTION_FIELDS + (TARGET_PROVENANCE_FIELDS if manifest is not None else ())
     if keyword_check:
         fields += KEYWORD_FIELDS
         for row, prediction in zip(rows, predictions, strict=True):
@@ -110,11 +120,15 @@ def main():
     parser.add_argument("predictions", type=Path, help="Destination CSV for predictions")
     parser.add_argument("--batch-size", type=int, default=16)
     parser.add_argument("--keyword-check", action="store_true", help="Include separate phrase cues for manual review")
+    parser.add_argument("--linkage", type=Path, help="Reviewed, text-hashed branch linkage manifest CSV")
     args = parser.parse_args()
     if args.batch_size < 1:
         parser.error("--batch-size must be at least 1")
     try:
-        count = predict(args.artifact, args.reviews, args.predictions, args.batch_size, keyword_check=args.keyword_check)
+        count = predict(
+            args.artifact, args.reviews, args.predictions, args.batch_size,
+            keyword_check=args.keyword_check, linkage=args.linkage,
+        )
     except (csv.Error, OSError, ValueError) as error:
         parser.error(str(error))
     print(f"Scored {count} reviews.")

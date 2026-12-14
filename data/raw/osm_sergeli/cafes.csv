@@ -1,0 +1,114 @@
+cafe_id,name,latitude,longitude,district,category,coffee_shop_tag,position_method,source,retrieval_date
+node/10102518483,,41.2729832,69.2576424,,cafe,False,mapped_node,https://www.openstreetmap.org/node/10102518483,2026-12-11
+node/1029439100,Куйлюкский дворик,41.2466262,69.3008001,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/1029439100,2026-12-11
+node/11001178911,,41.2541223,69.2035635,,cafe,False,mapped_node,https://www.openstreetmap.org/node/11001178911,2026-12-11
+node/1140347867,Дустлар,41.2708231,69.2607896,,cafe,False,mapped_node,https://www.openstreetmap.org/node/1140347867,2026-12-11
+node/1140349810,Бухара кафе,41.2689786,69.299159,,cafe,False,mapped_node,https://www.openstreetmap.org/node/1140349810,2026-12-11
+node/11851754680,Национальная кухня,41.2449047,69.2863843,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/11851754680,2026-12-11
+node/11873873869,Lagman Mohinur,41.2620003,69.3175218,,cafe,False,mapped_node,https://www.openstreetmap.org/node/11873873869,2026-12-11
+node/1196637988,Зигир-ёг Ош,41.2734901,69.2450484,,cafe,False,mapped_node,https://www.openstreetmap.org/node/1196637988,2026-12-11
+node/12026977038,,41.2677027,69.2344908,,cafe,False,mapped_node,https://www.openstreetmap.org/node/12026977038,2026-12-11
+node/12179177300,Book Cafe,41.26657,69.2380009,,cafe,False,mapped_node,https://www.openstreetmap.org/node/12179177300,2026-12-11
+node/12179309954,Olot somsa,41.2697437,69.2561879,,cafe,False,mapped_node,https://www.openstreetmap.org/node/12179309954,2026-12-11
+node/1254060566,,41.2531037,69.2175076,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/1254060566,2026-12-11
+node/12691606626,O'zbegim taomlar,41.2721394,69.3089743,,cafe,False,mapped_node,https://www.openstreetmap.org/node/12691606626,2026-12-11
+node/12819621979,Cho'ng'ara,41.2525581,69.3133436,,cafe,False,mapped_node,https://www.openstreetmap.org/node/12819621979,2026-12-11
+node/12873607396,Sultan burger,41.2257544,69.1989263,,cafe,False,mapped_node,https://www.openstreetmap.org/node/12873607396,2026-12-11
+node/12973010403,Mazzali,41.2452024,69.3114332,,cafe,False,mapped_node,https://www.openstreetmap.org/node/12973010403,2026-12-11
+node/12976325245,Навруз туйхонаси,41.2648576,69.2209604,,cafe,False,mapped_node,https://www.openstreetmap.org/node/12976325245,2026-12-11
+node/1308693142,Уголок,41.2497643,69.3009793,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/1308693142,2026-12-11
+node/13516850904,Чайхона,41.2195878,69.2231653,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/13516850904,2026-12-11
+node/13598468871,Хаёт,41.2460024,69.3021153,,cafe,False,mapped_node,https://www.openstreetmap.org/node/13598468871,2026-12-11
+node/13715994558,SiPPY,41.2496552,69.3102852,,coffee_retail,False,mapped_node,https://www.openstreetmap.org/node/13715994558,2026-12-11
+node/13750275331,Плов Девзира,41.2676149,69.2272645,,cafe,False,mapped_node,https://www.openstreetmap.org/node/13750275331,2026-12-11
+node/14200491793,Mooz,41.2509495,69.2654307,Sergeli,cafe,True,mapped_node,https://www.openstreetmap.org/node/14200491793,2026-12-11
+node/14405755401,Бешказан,41.2723415,69.3092699,,cafe,False,mapped_node,https://www.openstreetmap.org/node/14405755401,2026-12-11
+node/1501172851,CarWash,41.2632981,69.3158533,,cafe,False,mapped_node,https://www.openstreetmap.org/node/1501172851,2026-12-11
+node/1560905642,Art-Max,41.2587606,69.318548,,cafe,False,mapped_node,https://www.openstreetmap.org/node/1560905642,2026-12-11
+node/1759393714,КымСан,41.222799,69.2637497,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/1759393714,2026-12-11
+node/1759393715,Piknik,41.2428104,69.2769237,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/1759393715,2026-12-11
+node/1763884666,"""Centr"" kafe",41.2727165,69.2992701,,cafe,False,mapped_node,https://www.openstreetmap.org/node/1763884666,2026-12-11
+node/1814767417,Baht Kushi,41.2098968,69.2306827,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/1814767417,2026-12-11
+node/1857122445,Кафе Городок,41.2686075,69.2789407,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/1857122445,2026-12-11
+node/2049521089,Nargiza,41.2614242,69.2532579,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/2049521089,2026-12-11
+node/3478526994,Sayhun,41.2463934,69.3098033,,cafe,False,mapped_node,https://www.openstreetmap.org/node/3478526994,2026-12-11
+node/3683609754,Колобок,41.2452079,69.3120236,,cafe,False,mapped_node,https://www.openstreetmap.org/node/3683609754,2026-12-11
+node/3788695079,Elite Burger,41.2469505,69.3098033,,cafe,False,mapped_node,https://www.openstreetmap.org/node/3788695079,2026-12-11
+node/3910631782,Karimbek,41.2579541,69.2102012,,cafe,False,mapped_node,https://www.openstreetmap.org/node/3910631782,2026-12-11
+node/4080075218,,41.279326,69.2853369,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4080075218,2026-12-11
+node/4163555390,Сырдарья,41.2142437,69.2298671,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/4163555390,2026-12-11
+node/4217488825,"Кафе ""Mojiza""",41.2352041,69.2152568,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/4217488825,2026-12-11
+node/4243117689,"Кафе ""Джурабек""",41.2488343,69.2175709,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/4243117689,2026-12-11
+node/4270094090,Ўзбек миллий таомлари,41.2588137,69.2230161,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4270094090,2026-12-11
+node/4271055692,My Burgers,41.2680762,69.2522273,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4271055692,2026-12-11
+node/4327603489,Весна Кафе,41.2788715,69.2893557,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4327603489,2026-12-11
+node/4378479990,,41.2241884,69.2133969,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/4378479990,2026-12-11
+node/4378479992,,41.2261776,69.2176963,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/4378479992,2026-12-11
+node/4378526990,Табака (закрылось),41.2237185,69.2122891,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/4378526990,2026-12-11
+node/4378527790,,41.2273413,69.2188123,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/4378527790,2026-12-11
+node/4379142997,,41.2295361,69.2175629,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/4379142997,2026-12-11
+node/4458589595,rePUBlic,41.2432034,69.3272218,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4458589595,2026-12-11
+node/4461263895,Шамс,41.2435876,69.2882808,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/4461263895,2026-12-11
+node/4476674790,Дода Чойхона,41.2686162,69.2980614,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4476674790,2026-12-11
+node/4485011895,Sharq Milliy Taomlar,41.2388297,69.2136308,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/4485011895,2026-12-11
+node/4508486494,Good zone,41.2693828,69.3003516,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4508486494,2026-12-11
+node/4509413591,кафе/виноводочный,41.2771255,69.2740872,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4509413591,2026-12-11
+node/4509456289,Очил дастурхон,41.273048,69.2841236,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4509456289,2026-12-11
+node/4569929489,Dimond,41.207947,69.2257705,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/4569929489,2026-12-11
+node/4627557194,Пловчик южный,41.2597274,69.2156378,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4627557194,2026-12-11
+node/4702877789,Таверна,41.2736635,69.2779434,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4702877789,2026-12-11
+node/4713381691,Татарская,41.2674639,69.3173602,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4713381691,2026-12-11
+node/4715861591,Миллий таомлар,41.2639646,69.2207145,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4715861591,2026-12-11
+node/4746746925,JizBiz,41.2222276,69.22209,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/4746746925,2026-12-11
+node/4752873526,ДУР,41.2163346,69.2169328,Sergeli,cafe,True,mapped_node,https://www.openstreetmap.org/node/4752873526,2026-12-11
+node/4769608422,Бухара,41.2734516,69.2776764,,cafe,True,mapped_node,https://www.openstreetmap.org/node/4769608422,2026-12-11
+node/4798147821,Garden (Снесли),41.2150904,69.2281948,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/4798147821,2026-12-11
+node/4884992223,Tursun Tolqin Taom Bisness,41.2364819,69.3285711,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4884992223,2026-12-11
+node/4965236522,Aka Uka,41.2545375,69.2029623,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4965236522,2026-12-11
+node/4978881069,Abduvohid,41.254523,69.2027807,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4978881069,2026-12-11
+node/4999069125,Beerloga,41.268725,69.2985205,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4999069125,2026-12-11
+node/5004111121,Кимчи,41.2044016,69.2273472,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5004111121,2026-12-11
+node/5041320246,Asl Osh,41.2208671,69.2241475,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/5041320246,2026-12-11
+node/5109089029,,41.2479749,69.3018343,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5109089029,2026-12-11
+node/5134609622,Придорожная чайхана,41.2406087,69.3177863,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/5134609622,2026-12-11
+node/5150132821,Гиждуван,41.265427,69.2250657,,cafe,True,mapped_node,https://www.openstreetmap.org/node/5150132821,2026-12-11
+node/5185319655,,41.2713068,69.2632214,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5185319655,2026-12-11
+node/5222870152,Happy House Cafe,41.2705046,69.2806062,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/5222870152,2026-12-11
+node/5409225848,,41.272747,69.2783915,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5409225848,2026-12-11
+node/5409247068,,41.2744943,69.2764301,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5409247068,2026-12-11
+node/5409247069,,41.2737152,69.2773438,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5409247069,2026-12-11
+node/5411578882,,41.268598,69.2806247,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/5411578882,2026-12-11
+node/5444583126,Бухара,41.2728718,69.2780793,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5444583126,2026-12-11
+node/5468954607,Андижанская рыбка,41.2497798,69.2990823,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/5468954607,2026-12-11
+node/5523518522,Al Hayat,41.2540626,69.2033247,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5523518522,2026-12-11
+node/5524415723,Master food,41.22632,69.2198592,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/5524415723,2026-12-11
+node/5566558721,Самарканд зигир ош,41.2729926,69.2449409,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5566558721,2026-12-11
+node/5631635423,Омад,41.247954,69.3245078,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5631635423,2026-12-11
+node/5660024621,Националная блюда,41.2594604,69.2189905,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5660024621,2026-12-11
+node/5668208527,Самса,41.2697406,69.2767332,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/5668208527,2026-12-11
+node/5756040996,,41.2706109,69.2646749,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5756040996,2026-12-11
+node/5794294254,Milliy taomlar,41.2406561,69.3282152,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5794294254,2026-12-11
+node/5823714053,уют,41.2215284,69.2225895,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/5823714053,2026-12-11
+node/5833852197,Национальная кухня,41.2439535,69.310475,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/5833852197,2026-12-11
+node/5861173085,Лимаг,41.2447046,69.2877402,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/5861173085,2026-12-11
+node/5874653785,,41.2275391,69.2196627,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/5874653785,2026-12-11
+node/5972189485,У Абильфаса,41.2719452,69.2798561,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5972189485,2026-12-11
+node/6102981086,олтин водий #1,41.2437227,69.3127351,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/6102981086,2026-12-11
+node/6102983886,посидим,41.201958,69.216877,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6102983886,2026-12-11
+node/6286691386,Мэридиан,41.2712096,69.2595166,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6286691386,2026-12-11
+node/6405870326,На Заречной,41.1995801,69.2520632,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/6405870326,2026-12-11
+node/6490374285,Чинор,41.2441278,69.2240972,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/6490374285,2026-12-11
+node/6502282057,Donik,41.1998707,69.2124094,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6502282057,2026-12-11
+node/6502282058,Cafe 16,41.1995648,69.2117964,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6502282058,2026-12-11
+node/6537169299,Alnur choyxona,41.2303642,69.2069062,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/6537169299,2026-12-11
+node/7024222385,BOUNTY COFFEE BAR,41.2775967,69.286986,,cafe,False,mapped_node,https://www.openstreetmap.org/node/7024222385,2026-12-11
+node/7070714586,Cappadocia Cafe and Restaurant,41.2300403,69.206276,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/7070714586,2026-12-11
+node/9211773417,Сомсахона,41.2774346,69.2730647,,cafe,False,mapped_node,https://www.openstreetmap.org/node/9211773417,2026-12-11
+node/9606104317,Моя Семья,41.2755312,69.2634376,,cafe,False,mapped_node,https://www.openstreetmap.org/node/9606104317,2026-12-11
+node/9894442517,Astera Sea,41.2149998,69.2180429,Sergeli,cafe,False,mapped_node,https://www.openstreetmap.org/node/9894442517,2026-12-11
+way/167286829,Осьминожка,41.21944015,69.22640885,Sergeli,cafe,False,bbox_center,https://www.openstreetmap.org/way/167286829,2026-12-11
+way/194447674,NARGIZA,41.26144375,69.25317115,Sergeli,cafe,False,bbox_center,https://www.openstreetmap.org/way/194447674,2026-12-11
+way/220476931,The Brothers,41.2451011,69.28373485,Sergeli,cafe,False,bbox_center,https://www.openstreetmap.org/way/220476931,2026-12-11
+way/299405867,Элефант,41.24461745,69.326351,,cafe,False,bbox_center,https://www.openstreetmap.org/way/299405867,2026-12-11
+way/437902850,Fayz,41.199939,69.22630885000001,,cafe,False,bbox_center,https://www.openstreetmap.org/way/437902850,2026-12-11
+way/529178208,Летнее кафе,41.24571175,69.2837512,Sergeli,cafe,False,bbox_center,https://www.openstreetmap.org/way/529178208,2026-12-11

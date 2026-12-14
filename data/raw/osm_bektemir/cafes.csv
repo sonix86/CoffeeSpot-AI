@@ -1,0 +1,41 @@
+cafe_id,name,latitude,longitude,district,category,coffee_shop_tag,position_method,source,retrieval_date
+node/12041106643,Корейская кухня,41.233465,69.3778431,Bektemir,cafe,False,mapped_node,https://www.openstreetmap.org/node/12041106643,2026-12-11
+node/13542521866,,41.2632932,69.3763401,,cafe,False,mapped_node,https://www.openstreetmap.org/node/13542521866,2026-12-11
+node/3683609754,Колобок,41.2452079,69.3120236,,cafe,False,mapped_node,https://www.openstreetmap.org/node/3683609754,2026-12-11
+node/4107339851,Кашкадарё таомлари,41.2542722,69.3433242,,cafe,True,mapped_node,https://www.openstreetmap.org/node/4107339851,2026-12-11
+node/4154248990,караоке Алмаз,41.2310937,69.334707,Bektemir,cafe,False,mapped_node,https://www.openstreetmap.org/node/4154248990,2026-12-11
+node/4232054389,Нахат шурва,41.2388493,69.3542358,Bektemir,cafe,False,mapped_node,https://www.openstreetmap.org/node/4232054389,2026-12-11
+node/4447965189,Омад,41.2553475,69.3755512,Bektemir,cafe,False,mapped_node,https://www.openstreetmap.org/node/4447965189,2026-12-11
+node/4447965289,Бургер,41.255144,69.3752737,Bektemir,cafe,True,mapped_node,https://www.openstreetmap.org/node/4447965289,2026-12-11
+node/4458589595,rePUBlic,41.2432034,69.3272218,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4458589595,2026-12-11
+node/4683610690,,41.2450534,69.3411274,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4683610690,2026-12-11
+node/4701315989,Mehr gullari,41.254777,69.3431116,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4701315989,2026-12-11
+node/4772092323,Миллий таомлар,41.263481,69.363284,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4772092323,2026-12-11
+node/4807146422,Rohat,41.2626784,69.363005,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4807146422,2026-12-11
+node/4828182950,,41.2545697,69.3437063,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4828182950,2026-12-11
+node/4884992223,Tursun Tolqin Taom Bisness,41.2364819,69.3285711,Bektemir,cafe,False,mapped_node,https://www.openstreetmap.org/node/4884992223,2026-12-11
+node/4941497021,Лисанг,41.2264432,69.3701645,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4941497021,2026-12-11
+node/4993900925,,41.2524721,69.3867816,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4993900925,2026-12-11
+node/4993901021,миллий таомлар,41.2544034,69.3749563,Bektemir,cafe,False,mapped_node,https://www.openstreetmap.org/node/4993901021,2026-12-11
+node/5058817423,Брониславский кафе,41.2271966,69.3724449,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5058817423,2026-12-11
+node/5134609622,Придорожная чайхана,41.2406087,69.3177863,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5134609622,2026-12-11
+node/5147892423,Красный Перец,41.2293881,69.3715026,Bektemir,cafe,False,mapped_node,https://www.openstreetmap.org/node/5147892423,2026-12-11
+node/5164370021,Дос Амигос,41.2297287,69.3357985,Bektemir,cafe,False,mapped_node,https://www.openstreetmap.org/node/5164370021,2026-12-11
+node/5187908122,Лагманная,41.2252786,69.3325507,Bektemir,cafe,False,mapped_node,https://www.openstreetmap.org/node/5187908122,2026-12-11
+node/5382699521,Koryo,41.2290545,69.3357156,Bektemir,cafe,False,mapped_node,https://www.openstreetmap.org/node/5382699521,2026-12-11
+node/5447707803,Самса,41.2319542,69.3330764,Bektemir,cafe,False,mapped_node,https://www.openstreetmap.org/node/5447707803,2026-12-11
+node/5447707805,Миллий таомлар,41.2313483,69.3320124,Bektemir,cafe,False,mapped_node,https://www.openstreetmap.org/node/5447707805,2026-12-11
+node/5500905524,У Ларисы,41.2266212,69.3729824,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5500905524,2026-12-11
+node/5621357121,Мисо,41.2362331,69.3417682,Bektemir,cafe,False,mapped_node,https://www.openstreetmap.org/node/5621357121,2026-12-11
+node/5631635423,Омад,41.247954,69.3245078,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5631635423,2026-12-11
+node/5659621426,,41.2390376,69.3517233,Bektemir,cafe,False,mapped_node,https://www.openstreetmap.org/node/5659621426,2026-12-11
+node/5678412222,Корейские Салаты,41.2266253,69.3339354,Bektemir,cafe,False,mapped_node,https://www.openstreetmap.org/node/5678412222,2026-12-11
+node/5794294254,Milliy taomlar,41.2406561,69.3282152,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5794294254,2026-12-11
+node/5833852197,Национальная кухня,41.2439535,69.310475,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5833852197,2026-12-11
+node/6102981086,олтин водий #1,41.2437227,69.3127351,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6102981086,2026-12-11
+node/6505271785,Fayz Makon,41.2710874,69.3637173,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6505271785,2026-12-11
+node/6642750885,Лагман Бектемир,41.2278306,69.3332147,Bektemir,cafe,False,mapped_node,https://www.openstreetmap.org/node/6642750885,2026-12-11
+node/6896365185,Алмаз плюс,41.2406299,69.3483752,Bektemir,cafe,False,mapped_node,https://www.openstreetmap.org/node/6896365185,2026-12-11
+node/9467941517,Чинор,41.230358,69.3745742,,cafe,False,mapped_node,https://www.openstreetmap.org/node/9467941517,2026-12-11
+relation/7628829,Три Пальмы Бассейн,41.22525965,69.36850615,,cafe,False,bbox_center,https://www.openstreetmap.org/relation/7628829,2026-12-11
+way/299405867,Элефант,41.24461745,69.326351,,cafe,False,bbox_center,https://www.openstreetmap.org/way/299405867,2026-12-11

@@ -51,7 +51,47 @@ The proposal draft contains the eight official sections, five real geographic re
 - Imported 16 unique reviews from three Tashkent café brands from the permission-documented Sharh academic release. Verified the deposited file, omitted ratings and aspect labels, and saved the academic queue privately. These records have brand and city linkage. Exact branch links and manual overall sentiment labels are pending. [Sharh provenance and counts](docs/review_source_update.md)
 - Added an optional multilingual phrase check to sentiment prediction exports. It flags explicit negative, positive, and conflicting cues for annotation review and preserves the trained model's output. A bare negation provides no cue. The local pilot still needs independently annotated negative examples. [Prediction command](README.md#train-and-evaluate-the-sentiment-models)
 
-## Planned phases
+## District expansion | 11 December 2026
+
+- Added offline OpenStreetMap data and precomputed rankings for the eleven other districts on Tashkent's municipal list. The dashboard updates the map, shortlist and CSV when a new district is applied. The default 500 m settings score 7,449 candidate points across the twelve districts. [District coverage and sources](reports/tashkent_district_coverage.md)
+
+## Interface refresh | 12 December 2026
+
+The main controls are now on the page, and district, radius and result-count changes apply automatically. Area cards use nearby mapped landmarks, with score explanations and customer-review status in the detail view. Browser checks covered desktop and mobile layouts, map selection, district changes and CSV export. [Current dashboard](reports/screenshots/explore-locations-redesign.jpg)
+
+## Public web release | 12 December 2026
+
+The public geographic explorer has access for anyone holding its URL. Browser ranking uses the exported geographic factors and matches the Python implementation. Production checks covered anonymous access, initial map loading and switching to Yunusobod. [Public CoffeeSpot AI](https://coffeespot-tashkent.curioushotel64.chatgpt.site)
+
+## Reviewed local inference and ranking connection | 12 December 2026
+
+- Audited 52 records across eight café-like names in the pinned Sharh archive. Approved two records for the single operator-listed Arrows & Sparrows Uzbekistan venue in Tashkent City Park; 50 remain excluded. Single-location corroboration and missing review dates are explicitly recorded. [Linkage decisions and limitations](reports/review_location_integration.md)
+- Added text-hash and branch-manifest checks for local inference and aggregation. The frozen model's `external_pilot` training scope is retained separately from the verified `tashkent_cafe` inference scope. Both real texts were predicted positive and were absent from the reconstructed 239-row training sample. Raw texts and per-review provenance stay private.
+- The local app now automatically loads the approved aggregate and shows the collected sample and limited coverage. With two independent groups, the branch does not meet the unchanged five-group threshold. Comparing all 7,449 candidates at 500 m found zero changes in scores, ordering or shortlists. No observed review-supported ranking is claimed. [Measured impact](reports/metrics/review_location_impact.json)
+- Sufficient real branch-linked feedback is still required to close the data acceptance criterion. Public hosting changes remain postponed.
+- Verification completed with 144 tests passed and one optional collection-dependency test skipped. Actual frozen-model inference, aggregate generation and the all-district before/after comparison were executed.
+
+## Additional linked review collection | 13 December 2026
+
+- Added a real Podushechnaya review with operator menu, branch catalogue and founder-interview corroboration for the existing mapped café. The frozen E5 classifier predicted negative. The current aggregate has three independent reviews across two café branches: two positive predictions and one negative. The model artifact is unchanged and none of the three texts or their brands occurs in the reconstructed training sample.
+- The focused source audit now covers 59 records across ten names. Five additional `У бабушки` texts remain in a separate private pending queue; one promotional text is excluded. Unverified menu-to-branch evidence does not enter the approved linkage manifest. The older author's raw CSV adds no new unique texts; duplicate rows were not counted as independent reviews.
+- Repeated the all-district comparison: zero changes across 7,449 candidates at 500 m because each linked branch remains below five independent groups. Updated the default local aggregate and preserved the initial run. [Current evidence and source checks](reports/review_collection_expansion.md), [actual impact](reports/metrics/review_location_impact_20261213.json)
+- Executed the full suite with the existing optional collection dependency: 147 tests passed. Public hosting changes remain postponed.
+
+## Eligible review-supported analysis | 13 December 2026
+
+- Resolved five U Babushki texts using primary branch identity and explicit secondary coffee-service evidence, preserving the actual OSM restaurant tag in a separate derived qualification layer. Added nine Tandiriy records through owner-linked location/menu proof and the publisher's March–June 2025 posting window; the later Khiva expansion is disclosed. The current focused audit covers 68 source records, with 17 independent groups admitted across four branches. One promotional and fifty unresolved records remain excluded. [Latest run](reports/review_supported_run.md), [historical Tandiriy evidence](reports/tandiriy_review_linkage.md)
+- Retained the frozen E5 artifact and original training scope. No approved text or brand occurs in the reconstructed training sample, whose source/exclusion hashes match the artifact. Inference produced 15 positive and two negative predictions. One assistant-identified questionable prediction is retained unchanged and flagged privately; this is not a new accuracy measurement.
+- The two samples of five and nine groups meet the unchanged threshold. At 500 m, four districts including neighboring catchments use review-supported scoring. All 7,449 candidates were compared; direct review contribution is zero and ranking/shortlists remain unchanged. Numeric score changes are attributed separately to the common denominator. [Measured impact](reports/metrics/review_location_impact_qualified.json)
+- Rebuilt only Mirzo Ulugbek and Yashnobod bundles for the single explicitly qualified venue, preserving prior bundles privately. Independent expected-delta checks passed for 5,436 candidate/radius comparisons. The local UI distinguishes the restaurant classification and shows historical review dates from an aggregate-hash-bound sidecar. Public hosting changes remain postponed.
+- Final verification: 178 tests passed, including actual default review-supported UI data and historical date display. The full comparison and frozen-model inference were executed; no new accuracy or ranking-quality improvement is claimed.
+
+## Public review-supported release | 14 December 2026
+
+- Updated the existing public academic demonstration with the current geographic bundles and derived results from 17 review groups across four venues. The static release includes a review priority control, area-level coverage, a map-only score comparison and source attribution.
+- Compared the browser scoring code with Python across 108 district, radius and priority combinations. All 67,041 candidate scores and each shortlist matched. In Mirzo Ulugbek, the deployed page switched between the two scoring modes and displayed the March–June 2025 review window. Map zoom worked and the browser reported no errors. [Public CoffeeSpot AI](https://coffeespot-tashkent.curioushotel64.chatgpt.site)
+
+## Remaining acceptance work
 
 | Phase | Acceptance evidence |
 | --- | --- |

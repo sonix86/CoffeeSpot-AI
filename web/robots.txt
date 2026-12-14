@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://coffeespot-tashkent.curioushotel64.chatgpt.site/sitemap.xml

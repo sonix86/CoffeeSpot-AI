@@ -1,0 +1,98 @@
+{
+  "checked_at": "2026-12-13",
+  "source_release_url": "https://doi.org/10.5281/zenodo.24057870",
+  "reviewed_cafe_like_records": 68,
+  "approved_reviews": 17,
+  "approved_branches": 4,
+  "pending_review_count": 0,
+  "rejected_non_review_count": 1,
+  "linkage_manifest_sha256": "38045d77eeb61c93fef37ce418750e1cb085c9942f9bb80b35059edefb9dbc94",
+  "approval_methods": [
+    "verified_single_location"
+  ],
+  "source_review_period": {
+    "start": "2025-03-07",
+    "end": "2025-06-20",
+    "meaning": "Publisher-described review posting window; individual review dates were removed.",
+    "evidence_url": "https://zenodo.org/records/24057870/files/01_README.md?download=1",
+    "evidence_sha256": "7fe8702ae081a0e42ec19b1130782d0e903df8b4ca895421d2b379fee644913d"
+  },
+  "excluded": [
+    {
+      "business_name": "Pie Republic",
+      "review_count": 13,
+      "source_review_count": 13,
+      "reason": "The source has no per-review branch reference; the known brand/city match does not identify a branch."
+    },
+    {
+      "business_name": "FreshCa.fe",
+      "review_count": 1,
+      "source_review_count": 1,
+      "reason": "A published Shastri Street address was found, but no matching approved cafe object is present in the current geographic snapshots. Do not substitute a nearby cafe."
+    },
+    {
+      "business_name": "Socials Cafe",
+      "review_count": 1,
+      "source_review_count": 1,
+      "reason": "The operator lists multiple branches, including outside Tashkent; this review does not identify one."
+    },
+    {
+      "business_name": "Giotto",
+      "review_count": 8,
+      "source_review_count": 8,
+      "reason": "No branch reference occurs in the selected texts. A single mapped object is not evidence that the brand has only one branch."
+    },
+    {
+      "business_name": "Chaykof tashkent",
+      "review_count": 16,
+      "source_review_count": 16,
+      "reason": "City-level brand wording does not identify one of the multiple mapped cafe locations."
+    },
+    {
+      "business_name": "Cakelab",
+      "review_count": 6,
+      "source_review_count": 6,
+      "reason": "The source name and selected texts do not distinguish the multiple mapped Cake Lab branches."
+    },
+    {
+      "business_name": "Yalpiz",
+      "review_count": 5,
+      "source_review_count": 5,
+      "reason": "Different venue addresses occur in published material. Without review dates or branch references, the source name cannot securely select the Shota Rustaveli map object."
+    },
+    {
+      "business_name": "У бабушки",
+      "review_count": 1,
+      "source_review_count": 6,
+      "reason": "The five review-like texts have been approved through corroborated venue identity and explicit secondary coffee-service qualification. The remaining record uses promotional business wording and is excluded from independent customer evidence."
+    }
+  ],
+  "limitation": "Linkage is not a sentiment label or an independent model evaluation. Corpus review dates are unavailable.",
+  "model_artifact": "e5_uzbek.joblib",
+  "model_sha256": "2e82001d7c9554f7d9d4b53d84ef171271d9d416c627ab668174e86abcc313b2",
+  "unchanged_model_artifact": true,
+  "training_scope": "external_pilot",
+  "inference_review_scope": "tashkent_cafe",
+  "reconstructed_training_rows": 239,
+  "training_reconstruction_inputs_match_artifact": true,
+  "approved_brands_in_training": [],
+  "approved_texts_in_training": 0,
+  "review_prediction_counts": {
+    "positive": 15,
+    "negative": 2
+  },
+  "independent_review_groups": 17,
+  "branches_meeting_scoring_threshold": 2,
+  "minimum_independent_reviews_per_branch": 5,
+  "aggregate_sha256": "d4c2fbe0c828f71836bbaf05a8385d58483e0b4719714ff471be203713a0963f",
+  "raw_text_storage": "private_only",
+  "qualification_layer_sha256": "fe31be061de2b5bf706a0b7a9885ee2580e13a5b9da5aa624e83b6515caab7e2",
+  "verification": {
+    "full_suite_passed": 178,
+    "full_suite_skipped": 0,
+    "geographic_candidate_radius_checks": 5436,
+    "ui_verification": "Streamlit AppTest, including current default aggregates and historical date display"
+  },
+  "assistant_quality_flag_count": 1,
+  "assistant_quality_flag_status": "Pending independent review"
+}

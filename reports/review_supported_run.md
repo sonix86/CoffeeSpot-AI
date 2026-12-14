@@ -1,0 +1,52 @@
+# Qualified review-supported run — 13 December 2026
+
+The current run contains **17 approved review records, 17 text-level independent groups and four mapped branches**. The unchanged classifier predicted **15 positive and two negative** labels. Two branches meet the existing five-group scoring threshold: **У Бабушки with five groups** and **Tandiriy with nine**. These are model predictions and evidence counts; branch linkage does not supply sentiment ground truth. Text-level grouping cannot establish distinct customers because reviewer identities are unavailable. [Run audit](metrics/review_linkage_audit_qualified.json), [branch linkage method](../docs/review_linkage.md)
+
+| Branch | Exact OSM ID | Review groups | Positive / negative predictions | Coverage |
+| --- | --- | ---: | ---: | --- |
+| Arrows & Sparrows Uzbekistan | `node/10039738128` | 2 | 2 / 0 | Limited |
+| Подушечная | `node/5300318537` | 1 | 0 / 1 | Limited |
+| У Бабушки | `node/4134822068` | 5 | 5 / 0 | Available |
+| Tandiriy | `node/11397485150` | 9 | 8 / 1 | Available |
+
+The publisher describes a **7 March–20 June 2025 posting window**. Individual posting dates, visit dates and source links were removed. These historical records are not fresh or current feedback, even though venue evidence was checked in December 2026. The academic source remains subject to CC BY-NC 4.0 and the documented platform permission. [Source period and evidence](../data/processed/cafe_sentiment.metadata.json), [source rights](../docs/review_source_update.md)
+
+У Бабушки is the exact pinned OSM point at `69.3175698, 41.318528`. Its original `amenity=restaurant` and all original tags remain unchanged. The OSM Instagram contact matches the primary operator profile and its Mirzo Ulugbek 9 address and phone. Coffee service is supported separately by a secondary directory matching those contacts. This explicitly recorded `coffee_serving_restaurant` qualification is derived cafe participation; it does not assert an OSM cafe tag or a verified primary coffee menu. Only this listed point is added through the optional overlay, within the existing district context buffer. Five review-like records are approved; one promotional business invitation remains excluded. [Qualification and provenance](../data/raw/qualified_coffee_venues.geojson), [validation rules](../src/qualified_cafes.py)
+
+The nine newly approved Tandiriy records link to the existing `amenity=cafe` object `node/11397485150` through matching operator contacts, location and an owner-linked coffee menu. Their single-location inference is limited to the publisher's historical posting window. The documented Khiva expansion advertisements begin on 31 July 2025, after the 20 June cutoff. This does not establish that the brand currently has one branch, and the reviews themselves contain no branch addresses. Contrary evidence of another pre-cutoff branch would require reopening the linkage. [Detailed Tandiriy verification](tandiriy_review_linkage.md)
+
+Across all **7,449 candidates**, the 500 m comparison uses the default weights and an eight-location shortlist. Four districts enter `sentiment_supported` mode because their candidate catchments reach one of the two eligible branches, including neighboring-district context. The other eight districts retain geography-only scoring. [Measured comparison](metrics/review_location_impact_qualified.json), [per-candidate decomposition](../data/processed/review_location_impact_qualified.csv)
+
+| District | Candidates | Available / limited / missing catchments | Eligible branch evidence | Numeric score changes |
+| --- | ---: | ---: | --- | ---: |
+| Chilonzor | 572 | 1 / 0 / 571 | Tandiriy, through context | 572 |
+| Mirzo Ulugbek | 636 | 13 / 13 / 610 | У Бабушки | 636 |
+| Shayxontohur | 603 | 18 / 7 / 578 | Tandiriy | 603 |
+| Yashnobod | 1,176 | 5 / 0 / 1,171 | У Бабушки, through context | 1,174 |
+
+**No candidate rank, shortlist order or shortlist membership changes when reviews are added to the same qualified geography.** There are **2,985 numeric score changes**, all caused by the existing normalization denominator. The default weights allocate 20 of 100 points to market gap; when sufficient evidence enables this component, geography contributes 80% of its geography-only normalized score. The measured direct market-gap/review contribution is **zero for every candidate**. The decomposition is `score_with_reviews = geography_score + normalization_delta + direct_review_contribution`. These results do not show improved ranking, model accuracy or business profitability. Branch totals are counted once per branch; repeated appearance in neighboring catchments does not create more reviews. [Comparison and decomposition](metrics/review_location_impact_qualified.json)
+
+The geographic overlay was checked independently from review scoring. The Mirzo Ulugbek and Yashnobod feature bundles were rebuilt for **300, 500 and 1,000 m** radii. There are **5,436 candidate-radius comparisons** against the original candidate coordinates and the pinned OSM point. Candidate coordinates and original OSM tags were unchanged. The largest competition-intensity discrepancy from independently calculated expected additions was below `0.000001`; the nearest-distance discrepancy was zero. Qualification itself causes some geography-only rank shifts, while all eight-location shortlists retain their order and members in the six checked scenarios. Those geographic changes are separate from the zero review-induced rank changes reported above. [Independent geographic validation](metrics/qualified_geography_validation.json)
+
+The model remains `data/private/sentiment_models/e5_uzbek.joblib`, SHA-256 `2e82001d7c9554f7d9d4b53d84ef171271d9d416c627ab668174e86abcc313b2`. Its training scope remains `external_pilot`; confirmed local inference carries `review_scope=tashkent_cafe`. Reconstruction of the same 239-row training sample matched the artifact inputs and found **none of the four approved brands and none of the 17 approved texts in training**. This overlap check is not an independent accuracy evaluation. [Run audit](metrics/review_linkage_audit_qualified.json)
+
+An assistant review flagged one possible prediction discrepancy for independent annotation. The aggregate retains the original model output. [Aggregate run audit](metrics/review_linkage_audit_qualified.json)
+
+Raw texts, individual predictions, linkage manifests and quality notes remain in the Git-ignored `data/private/linked_cafe_reviews_20261213_qualified` directory. The application receives only four cafe-level rows representing the 17 groups in [cafe_sentiment.csv](../data/processed/cafe_sentiment.csv). Its [metadata](../data/processed/cafe_sentiment.metadata.json) binds the aggregate hash, source period, manifest hash and model hash. The aggregate SHA-256 is `d4c2fbe0c828f71836bbaf05a8385d58483e0b4719714ff471be203713a0963f`; the linkage manifest SHA-256 is `38045d77eeb61c93fef37ce418750e1cb085c9942f9bb80b35059edefb9dbc94`. The original [two-review](review_location_integration.md) and [three-review](review_collection_expansion.md) runs and reports remain retained. Copies of both pre-qualification geographic bundles remain under `data/private/linked_cafe_reviews_20261213_qualified/geography_before_qualification`.
+
+The final full test suite passed **178 tests in 35.01 seconds**, with the optional collection dependency installed. Validation included the actual default Mirzo Ulugbek interface with five available У Бабушки reviews and the historical period, aggregate-period hash and reversed-date guards, overlay provenance and bounds, map compatibility, and partial-approval counting.
+
+Install the model dependencies and run these commands from the repository root. Obtain the permission-documented Sharh archive, the reviewed branch decisions for the qualified run and the frozen classifier as separate local inputs. Choose a new reproduction directory and report filenames if any destination already exists. The preparation command requires a fresh output directory. [Branch linkage method](../docs/review_linkage.md)
+
+```powershell
+.venv/Scripts/python.exe -m scripts.prepare_linked_cafe_reviews --source data/private/sharh/zenodo_v4_full.json --decisions data/private/sharh/sharh_branch_links_qualified.json --output data/private/linked_cafe_reviews_qualified_reproduction
+.venv/Scripts/python.exe -m src.sentiment data/private/sentiment_models/e5_uzbek.joblib data/private/linked_cafe_reviews_qualified_reproduction/reviews.csv data/private/linked_cafe_reviews_qualified_reproduction/predictions.csv --linkage data/private/linked_cafe_reviews_qualified_reproduction/linkage.csv
+.venv/Scripts/python.exe -m src.cafe_sentiment data/private/linked_cafe_reviews_qualified_reproduction/predictions.csv data/private/linked_cafe_reviews_qualified_reproduction/aggregates.csv --cafes data/private/linked_cafe_reviews_qualified_reproduction/cafes.csv --linkage data/private/linked_cafe_reviews_qualified_reproduction/linkage.csv
+.venv/Scripts/python.exe -m src.dashboard_data --rebuild --district mirzo-ulugbek --output data/private/linked_cafe_reviews_qualified_reproduction/dashboard_features_mirzo-ulugbek.json.gz
+.venv/Scripts/python.exe -m src.dashboard_data --rebuild --district yashnobod --output data/private/linked_cafe_reviews_qualified_reproduction/dashboard_features_yashnobod.json.gz
+Get-FileHash -Algorithm SHA256 data/private/linked_cafe_reviews_qualified_reproduction/dashboard_features_mirzo-ulugbek.json.gz, data/processed/dashboard_features_mirzo-ulugbek.json.gz
+Get-FileHash -Algorithm SHA256 data/private/linked_cafe_reviews_qualified_reproduction/dashboard_features_yashnobod.json.gz, data/processed/dashboard_features_yashnobod.json.gz
+.venv/Scripts/python.exe -m scripts.evaluate_review_impact --sentiment data/private/linked_cafe_reviews_qualified_reproduction/aggregates.csv --radius 500 --top 8 --output reports/metrics/review_location_impact_qualified_reproduction.json --csv data/private/linked_cafe_reviews_qualified_reproduction/impact.csv
+```
+
+Each rebuild produces all three supported radii. Check that each freshly rebuilt bundle hash matches its installed counterpart before interpreting the comparison: the comparison CLI reads the installed qualified bundles for all twelve districts. The fresh private copies permit this check without replacing them. The comparison JSON and numeric CSV are new outputs and the comparison command refuses existing destinations.

@@ -69,6 +69,12 @@ class GeographicFeatureTests(unittest.TestCase):
         self.assertEqual({place.osm_id for place in unique}, {"node/2", "node/3", "node/4", "node/5"})
         self.assertEqual(aliases, {"node/2": ["way/1"]})
 
+    def test_qualified_restaurant_is_explicit_in_nearby_evidence(self):
+        place = Place("node/1", "Synthetic Restaurant", 0, 100, ("cafe",), qualified_restaurant=True)
+        nearby = competition_features(Point(0, 0), [place], {}, 500)
+        self.assertEqual(nearby["nearby_cafe_name_distance_json"][0]["venue_type"], "Restaurant serving coffee")
+        self.assertEqual(nearby["nearby_coffee_shop_tagged"], 0)
+
     def test_pedestrian_proxy_clips_way_length_to_the_search_radius(self):
         line = LineString([(-100, 0), (100, 0)])
         tree = STRtree([line])

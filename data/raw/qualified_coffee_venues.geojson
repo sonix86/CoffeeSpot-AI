@@ -1,0 +1,50 @@
+{
+  "type": "FeatureCollection",
+  "name": "Reviewed coffee-serving venue qualifications",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.3175698,
+          41.318528
+        ]
+      },
+      "properties": {
+        "osm_id": "node/4134822068",
+        "name": "У Бабушки",
+        "original_osm_tags": {
+          "addr:postcode": "100007",
+          "amenity": "restaurant",
+          "contact:instagram": "u_babushki_kafe",
+          "cuisine": "local;russian",
+          "indoor_seating": "yes",
+          "name": "У Бабушки",
+          "opening_hours": "24/7",
+          "outdoor_seating": "yes",
+          "website": "https://bekgroup.uz/"
+        },
+        "source_osm_url": "https://www.openstreetmap.org/node/4134822068",
+        "source_snapshot": "https://download.geofabrik.de/asia/uzbekistan/uzbekistan-261210.osm.pbf",
+        "source_snapshot_sha256": "dc10602ed4648aa525ff30cb7bb0f78a1828b251b63e9e4d1e038654200a08aa",
+        "qualified_category": "coffee_serving_restaurant",
+        "coffee_service_evidence_url": "https://ru.restaurantguru.com/Art-kafe-U-Babushki-Tashkent",
+        "coffee_service_evidence_type": "secondary_directory",
+        "branch_evidence_url": "https://www.instagram.com/u_babushki_kafe/",
+        "checked_at": "2026-12-13",
+        "qualification_note": "The OSM restaurant tag and coordinates are preserved. The OSM contact:instagram identifies the operator account, whose public profile gives Mirzo Ulugbek 9 and the matching phone. The secondary directory matches those branch contacts and explicitly describes coffee service. This is a documented derived coffee-serving-restaurant qualification; it is not a claim of an OSM cafe tag or of primary menu verification. The unresolved same-name QR menu is not used as evidence.",
+        "corroborating_urls": [
+          "https://www.instagram.com/kafe_u_babushki/",
+          "https://www.afisha.uz/ru/places/u-babushki",
+          "https://tashkent.ayle.ru/v-tashkente/966161-u-babushki/"
+        ],
+        "source_data_timestamp": "2026-12-10T21:21:06Z"
+      }
+    }
+  ],
+  "attribution": "© OpenStreetMap contributors",
+  "license": "ODbL 1.0",
+  "license_url": "https://www.openstreetmap.org/copyright",
+  "classification_note": "The coffee-serving restaurant category is a separately documented project qualification. Original OSM tags and geometry are retained; source review text is not part of this layer."
+}

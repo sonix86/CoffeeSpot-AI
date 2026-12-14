@@ -32,9 +32,9 @@ def _class_chart(class_counts):
         tooltip=["Sentiment:N", alt.Tooltip("Sentences:Q", format=",d")],
     )
     colored = bars.mark_bar(size=20, cornerRadiusEnd=4).encode(
-        color=alt.Color("Sentiment:N", scale=alt.Scale(domain=CLASSES, range=["#b96544", "#54745b"]), legend=None),
+        color=alt.Color("Sentiment:N", scale=alt.Scale(domain=CLASSES, range=["#b96b4e", "#35694c"]), legend=None),
     )
-    labels = bars.mark_text(align="left", dx=8, fontSize=13).encode(text=alt.Text("Sentences:Q", format=",d"))
+    labels = bars.mark_text(align="left", dx=8, fontSize=14).encode(text=alt.Text("Sentences:Q", format=",d"))
     st.altair_chart((colored + labels).properties(height=82).configure_view(stroke=None), width="stretch")
 
 
@@ -49,15 +49,16 @@ def _confusion_chart(matrix):
         y=alt.Y("Actual:N", sort=CLASSES, axis=alt.Axis(ticks=False, domain=False)),
         tooltip=["Actual:N", "Predicted:N", "Sentences:Q"],
     )
-    grid = cells.mark_rect(cornerRadius=5, stroke="#fffaf4", strokeWidth=6).encode(
-        color=alt.condition("datum.Correct", alt.value("#dbe8dd"), alt.value("#f7e3d9")),
+    grid = cells.mark_rect(cornerRadius=8, stroke="#ffffff", strokeWidth=6).encode(
+        color=alt.condition("datum.Correct", alt.value("#e4eee7"), alt.value("#f8e7df")),
     )
-    labels = cells.mark_text(fontSize=24, fontWeight="bold", color="#35261d").encode(text="Sentences:Q")
+    labels = cells.mark_text(fontSize=24, fontWeight="bold", color="#173c2c").encode(text="Sentences:Q")
     st.altair_chart((grid + labels).properties(height=172).configure_view(stroke=None), width="stretch")
 
 
 def render_model_evaluation(metrics_path: Path) -> None:
-    st.title("Model evaluation")
+    st.title("Review model quality")
+    st.write("See how well the model recognizes positive feedback and complaints.")
     try:
         report = json.loads(Path(metrics_path).read_text(encoding="utf-8"))
         model_results = {key: report["models"][key] for key in MODEL_NAMES}
@@ -67,118 +68,183 @@ def render_model_evaluation(metrics_path: Path) -> None:
     except (OSError, UnicodeError, json.JSONDecodeError, KeyError, TypeError):
         st.warning("The saved sentiment evaluation could not be loaded.")
         return
-    is_uci_benchmark = report.get("data_sha256") == UCI_BENCHMARK_SHA256
-    st.caption(report["dataset"])
-    if is_uci_benchmark:
-        st.info("These results measure an external English benchmark. Performance on Tashkent café reviews, Uzbek, and Russian is still unmeasured.")
-    elif report.get("scope") == "external_pilot":
-        st.info("These results measure an external benchmark. Performance on Tashkent café reviews is still unmeasured.")
-
-    total, held_out, final = st.columns(3)
-    total.metric("Labeled sentences", f"{report['rows']:,}")
-    held_out.metric("Held-out examples", f"{partitions['test']['rows']:,}")
-    final.metric("Selected test macro F1", f"{selected['test']['macro_f1']:.4f}")
-
-    st.subheader("Baseline comparison")
-    comparison = [
-        {
-            "Model": MODEL_NAMES[key],
-            "Validation macro F1": result["validation_macro_f1"],
-            "Test macro F1": result["test"]["macro_f1"],
-            "Test accuracy": result["test"]["accuracy"],
-        }
-        for key, result in model_results.items()
-    ]
-    st.dataframe(comparison, width="stretch", hide_index=True, column_config={
-        "Validation macro F1": st.column_config.NumberColumn(format="%.4f"),
-        "Test macro F1": st.column_config.NumberColumn(format="%.4f"),
-        "Test accuracy": st.column_config.NumberColumn(format="percent"),
-    })
-    st.caption(
-        f"Validation selected {MODEL_NAMES[selected_key]}. Macro F1 gives equal weight to both sentiment classes. "
-        "Accuracy is the fraction of sentences classified correctly."
-    )
-
-    st.subheader("Held-out errors")
-    variants = tuple(model_results)
-    model_key = st.selectbox("Model to inspect", variants, index=variants.index(selected_key), format_func=MODEL_NAMES.__getitem__)
-    test = model_results[model_key]["test"]
-    matrix = test["confusion_matrix"]
-    counts, breakdown = st.columns(2)
-    with counts:
-        st.caption(f"Confusion matrix · {matrix[0][0] + matrix[1][1]:,} correct predictions")
-        _confusion_chart(matrix)
-    with breakdown:
-        st.caption("Class-level results")
-        class_results = []
-        for label in CLASSES:
-            metrics = test["by_class"][label.lower()]
-            class_results.append({
-                "Sentiment": label, "Precision": metrics["precision"], "Recall": metrics["recall"], "F1": metrics["f1-score"],
-            })
-        st.dataframe(class_results, width="stretch", hide_index=True, column_config={
-            field: st.column_config.NumberColumn(format="%.4f") for field in ("Precision", "Recall", "F1")
-        })
-        st.caption(f"{matrix[0][1]:,} negative sentences were labeled positive. {matrix[1][0]:,} positive sentences were labeled negative.")
-    if is_uci_benchmark and model_key == "e5":
-        st.markdown(
-            "The reviewed E5 errors included a positive idiom read as negative, a food contamination report "
-            "with little explicit sentiment, and a complaint expressed as a decision never to return."
-        )
-
-    st.subheader("Dataset and shared splits")
-    distribution, splits = st.columns(2)
-    with distribution:
-        st.caption("Sentiment labels across all benchmark sentences")
-        _class_chart(report["class_counts"])
-    with splits:
-        split_rows = [
+    benchmark, uzbek = st.tabs(["English benchmark", "Uzbek pilot"])
+    with benchmark:
+        st.caption(report["dataset"])
+        if report.get("scope") == "external_pilot":
+            st.info("These scores describe an external restaurant benchmark. Local café performance needs its own review sample.")
+        with st.container(border=True, key="model-summary"):
+            accuracy, tested, balanced = st.columns(3)
+            accuracy.metric("Reviews classified correctly", f"{selected['test']['accuracy']:.0%}")
+            tested.metric("Reviews in the test", f"{partitions['test']['rows']:,}")
+            balanced.metric("Balanced F1 score", f"{selected['test']['macro_f1']:.3f}",
+                            help="Macro F1 gives equal weight to recognizing positive and negative reviews. Higher is better.")
+        st.subheader("Compare models")
+        comparison = [
             {
-                "Split": label,
-                "Sentences": partitions[key]["rows"],
-                **{name: partitions[key]["class_counts"][name.lower()] for name in CLASSES},
+                "Model": MODEL_NAMES[key],
+                "Correct predictions": result["test"]["accuracy"],
+                "Balanced F1": result["test"]["macro_f1"],
+                "Validation F1": result["validation_macro_f1"],
             }
-            for key, label in PARTITIONS.items()
+            for key, result in model_results.items()
         ]
-        st.dataframe(split_rows, width="stretch", hide_index=True)
-    st.caption(
-        f"All models use the same splits. The run used seed {report['seed']} and kept each of the "
-        f"{report['duplicate_groups']:,} normalized duplicate groups together. The model input was review text only."
+        st.dataframe(comparison, width="stretch", hide_index=True, column_config={
+            "Correct predictions": st.column_config.NumberColumn(format="percent"),
+            "Balanced F1": st.column_config.NumberColumn(format="%.3f"),
+            "Validation F1": st.column_config.NumberColumn(format="%.3f"),
+        })
+        st.caption(f"Validation results selected {MODEL_NAMES[selected_key]} for the final test.")
+
+        with st.expander("Explore model mistakes"):
+            variants = tuple(model_results)
+            model_key = st.selectbox("Choose a model", variants, index=variants.index(selected_key), format_func=MODEL_NAMES.__getitem__)
+            test = model_results[model_key]["test"]
+            matrix = test["confusion_matrix"]
+            st.write(f"{matrix[0][1]:,} complaints were classified as positive. {matrix[1][0]:,} positive reviews were classified as negative.")
+            counts, breakdown = st.columns(2)
+            with counts:
+                st.caption("Actual labels and model answers")
+                _confusion_chart(matrix)
+            with breakdown:
+                st.caption("Results for each sentiment")
+                class_results = []
+                for label in CLASSES:
+                    metrics = test["by_class"][label.lower()]
+                    class_results.append({
+                        "Sentiment": label, "Precision": metrics["precision"], "Recall": metrics["recall"], "F1": metrics["f1-score"],
+                    })
+                st.dataframe(class_results, width="stretch", hide_index=True, column_config={
+                    field: st.column_config.NumberColumn(format="%.3f") for field in ("Precision", "Recall", "F1")
+                })
+            if report.get("data_sha256") == UCI_BENCHMARK_SHA256 and model_key == "e5":
+                st.write(
+                    "Reviewed errors included a positive idiom, a food contamination complaint with little explicit sentiment, "
+                    "and a reviewer saying they would never return."
+                )
+
+        with st.expander("Dataset, sources and test setup"):
+            distribution, splits = st.columns(2)
+            with distribution:
+                st.caption(f"Labels across {report['rows']:,} sentences")
+                _class_chart(report["class_counts"])
+            with splits:
+                split_rows = [
+                    {"Split": label, "Sentences": partitions[key]["rows"],
+                     **{name: partitions[key]["class_counts"][name.lower()] for name in CLASSES}}
+                    for key, label in PARTITIONS.items()
+                ]
+                st.dataframe(split_rows, width="stretch", hide_index=True)
+            st.write(
+                f"All models use the same splits and seed {report['seed']}. Each of the "
+                f"{report['duplicate_groups']:,} normalized duplicate groups stays together. The classifier receives review text."
+            )
+            if report.get("data_sha256") == UCI_BENCHMARK_SHA256:
+                st.caption(
+                    "The source supplies manually labeled English sentences with clear polarity. Venue identifiers were unavailable. "
+                    "[UCI dataset and license](https://doi.org/10.24432/C57604) · "
+                    "[Multilingual E5 model card](https://huggingface.co/intfloat/multilingual-e5-small)"
+                )
+    with uzbek:
+        _render_uzbek_pilot(Path(metrics_path).with_name("uzbek_sentiment_evaluation.json"))
+
+
+def _render_uzbek_pilot(path):
+    try:
+        report = json.loads(path.read_text(encoding="utf-8"))
+        datasets = {item["dataset"]: item for item in report["datasets"]}
+        held_out = datasets["uzbek_holdout"]
+        adapted = held_out["models"]["adapted"]
+        original = datasets["original_complaints"]
+        matrix = adapted["confusion_matrix"]
+    except (OSError, UnicodeError, json.JSONDecodeError, KeyError, TypeError):
+        st.info("The Uzbek pilot evaluation is not available in this snapshot.")
+        return
+    st.subheader("Uzbek review check")
+    st.write(f"Tested on {held_out['binary_rows']} original reviews from {held_out['binary_businesses']} food-service businesses excluded from training.")
+    negative_count = held_out["rows_by_label"]["negative"]
+    positive_count = held_out["rows_by_label"]["positive"]
+    with st.container(border=True, key="uzbek-summary"):
+        complaints, praise, balanced = st.columns(3)
+        complaints.metric("Complaints recognized", f"{matrix[0][0]} / {negative_count}")
+        praise.metric("Positive reviews recognized", f"{matrix[1][1]} / {positive_count}")
+        balanced.metric("Balanced F1 score", f"{adapted['macro_f1']:.3f}")
+    st.write(
+        "Both versions achieved the same results on this test. "
+        f"The original complaint sample improved from {original['models']['baseline']['confusion_matrix'][0][0]} "
+        f"to {original['models']['adapted']['confusion_matrix'][0][0]} detected complaints out of "
+        f"{original['rows_by_label']['negative']}."
     )
-    if is_uci_benchmark:
-        st.caption(
-            "The source supplies manually labeled English sentences with clear polarity. Venue identifiers were unavailable. "
-            "[UCI dataset and license](https://doi.org/10.24432/C57604) · "
-            "[Multilingual E5 model card](https://huggingface.co/intfloat/multilingual-e5-small)"
+    st.caption("This small, selected sample includes restaurants and other food-service businesses. More café reviews are needed to estimate performance across Tashkent.")
+    with st.expander("Compare samples and review the labels"):
+        sample_names = {"uzbek_holdout": "New Uzbek test", "original_complaints": "Original complaints",
+                        "sharh_annotation_check": "Earlier café praise"}
+        rows = []
+        for key, label in sample_names.items():
+            if key not in datasets:
+                continue
+            sample = datasets[key]
+            before = sample["models"]["baseline"]["confusion_matrix"]
+            after = sample["models"]["adapted"]["confusion_matrix"]
+            rows.append({"Review sample": label, "Reviews scored": sample["binary_rows"],
+                         "Baseline correct": before[0][0] + before[1][1],
+                         "Adapted correct": after[0][0] + after[1][1]})
+        st.dataframe(rows, width="stretch", hide_index=True)
+        st.write(
+            "Reviewers assigned overall sentiment from the complete texts before inference. "
+            "Seven mixed reviews in the original complaint sample were excluded from binary scoring. "
+            "The earlier café praise check uses the student's 11 definite positive labels."
         )
+        st.write(
+            "The adapted classifier was trained on the Sharh academic corpus using agreement between ratings and aspect annotations as weak labels. "
+            "Evaluation businesses and normalized duplicate texts were excluded from training."
+        )
+        st.caption("[Sharh academic corpus and license](https://doi.org/10.5281/zenodo.24057870)")
 
 
 def render_methodology() -> None:
-    st.title("Methodology")
-    st.caption("How CoffeeSpot AI scores an area for a potential new café in Yakkasaroy.")
-    geography, scoring, sentiment = st.tabs(["Map evidence", "Suitability score", "Review sentiment"])
+    st.title("How recommendations work")
+    st.write("Use the score to compare areas and decide which ones to visit.")
+    with st.container(border=True, key="method-overview"):
+        meaning, comparison, visit = st.columns(3)
+        with meaning:
+            st.markdown("**Read the score**")
+            st.write("A higher score means stronger mapped conditions for a café.")
+        with comparison:
+            st.markdown("**Compare the surroundings**")
+            st.write("Look at nearby cafés, public transport and places that may attract customers.")
+        with visit:
+            st.markdown("**Check the area in person**")
+            st.write("Confirm pedestrian activity, suitable premises, rent and permits.")
+    geography, scoring, sentiment = st.tabs(["Map data", "Score details", "Customer reviews"])
 
     with geography:
-        st.subheader("Where candidate points come from")
+        st.subheader("What the map considers")
+        st.dataframe([
+            {"Factor": "Competition", "What is measured": "Nearby café groups, with a larger effect for closer cafés"},
+            {"Factor": "Public transport", "What is measured": "Bus access points and distance to the nearest mapped metro station"},
+            {"Factor": "Nearby activity", "What is measured": f"Offices, universities, housing and commercial objects within {DEFAULT_RADIUS_M} m"},
+            {"Factor": "Walking environment", "What is measured": "Mapped pedestrian path density"},
+        ], width="stretch", hide_index=True)
+        st.caption("Pedestrian activity is estimated from map features. Measured footfall and walking routes are still unavailable.")
+        st.subheader("How an area reaches the shortlist")
         st.write(
             f"The district is sampled with a {DEFAULT_GRID_M} m grid. The analysis keeps points inside the boundary, "
-            f"outside mapped water or restricted areas, and within {DEFAULT_ACCESS_M} m of a qualifying street or path. "
-            "Distances are measured in meters in UTM zone 42N. The saved OpenStreetMap extract also covers 1 km outside the district."
+            f"outside mapped water or restricted areas, and within {DEFAULT_ACCESS_M} m of a qualifying street or path."
         )
-        st.markdown(
-            "- **Competition** counts nearby café groups. A nearer café contributes more to the competition penalty. "
-            "Coffee retailers are tracked separately.\n"
-            f"- **Facilities** counts mapped offices, universities, housing, and commercial objects within {DEFAULT_RADIUS_M} m.\n"
-            "- **Transit** uses grouped bus access points and straight-line distance to the nearest mapped metro station.\n"
-            "- **Pedestrian activity** is estimated from mapped path density. Pedestrian counts and walking routes remain unmeasured."
-        )
-        st.caption("Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).")
+        with st.expander("Map sources and distance measurements"):
+            st.write(
+                "Distances use meters in UTM zone 42N. Metro distance is a straight line. "
+                "The saved OpenStreetMap extract includes 1 km outside the selected district so nearby places across its border can contribute. "
+                "Coffee retailers are tracked separately from café groups."
+            )
+            st.caption("Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).")
 
     with scoring:
-        st.subheader("What moves the score")
+        st.subheader("What raises the score")
         st.write(
-            "Every component is scaled to 0–100 before weighting. Favorable geography includes denser pedestrian "
-            "infrastructure, useful nearby facilities, accessible transit, and lighter competition."
+            "The score combines the walking environment, nearby activity, transport access and lower café competition. "
+            "Each factor uses a 0–100 scale."
         )
         labels = {
             "pedestrian": "Pedestrian infrastructure", "competition": "Competition opportunity",
@@ -189,24 +255,25 @@ def render_methodology() -> None:
         weights = [
             {
                 "Component": label,
-                "Geography-only weight": f"{GEOGRAPHIC_WEIGHTS[key] / geographic_total:.2%}" if key in GEOGRAPHIC_WEIGHTS else "Unavailable",
-                "With review evidence": f"{DEFAULT_WEIGHTS[key] / full_total:.0%}",
+                "Map-based ranking": f"{GEOGRAPHIC_WEIGHTS[key] / geographic_total:.2%}" if key in GEOGRAPHIC_WEIGHTS else "Pending review data",
+                "Ranking with reviews": f"{DEFAULT_WEIGHTS[key] / full_total:.0%}",
             }
             for key, label in labels.items()
         ]
         st.dataframe(weights, width="stretch", hide_index=True)
-        st.write(
-            f"When the demand proxy falls below {DEMAND_FOR_FULL_SCORE:g} out of 100, the score is reduced in proportion to the demand. "
-            "The proxy combines pedestrian infrastructure and nearby facilities. Missing geographic inputs reduce the score and the available-data indicator."
-        )
-        st.markdown(
-            "**Shortlist stability.** The shortlist skips nearby points so users can compare distinct areas. "
-            "Sensitivity checks change competition radius, weights, or grid spacing and look for alternative shortlisted "
-            "points within 250 m. A stable area still needs a site visit to check access, premises, rent, and permits."
-        )
+        with st.expander("Scoring rules and stability checks"):
+            st.write(
+                f"When estimated demand falls below {DEMAND_FOR_FULL_SCORE:g} out of 100, the score is reduced in proportion to demand. "
+                "The estimate combines pedestrian infrastructure and nearby facilities. Missing geographic inputs reduce the score and the available-data indicator."
+            )
+            st.write(
+                "The shortlist keeps areas apart so users can compare distinct locations. "
+                "Sensitivity checks change the competition radius, weights or grid spacing and look for alternative shortlisted points within 250 m."
+            )
 
     with sentiment:
-        st.subheader("How reviews would affect the ranking")
+        st.subheader("When customer feedback affects the score")
+        st.info("Review-based scoring becomes available when enough eligible feedback is linked to nearby cafés. Each area shows its review coverage.")
         st.write(
             "The pretrained multilingual E5 encoder converts review text into vectors. A logistic regression model trained "
             "on those vectors estimates positive or negative sentiment. The café-level aggregator combines eligible predictions "
@@ -216,4 +283,3 @@ def render_methodology() -> None:
             f"A café needs at least {MIN_REVIEWS_FOR_COVERAGE} independent review groups. The market-gap estimate uses "
             "negative sentiment above 50%, scaled by the share of nearby cafés with sufficient review evidence."
         )
-        st.info("The Yakkasaroy pilot currently uses geography alone. Eligible local review evidence is unavailable, so customer sentiment and complaints remain unmeasured.")

@@ -28,6 +28,10 @@ The student supplied 11 definite positive labels and three tentative positive la
 
 The full `uzbek_multi_domain_absa_full.json` archive was checked separately. Its 4,024,826 bytes matched the published MD5 `952930ef853e69f2cb385d8ea3b8ce3a`, and it contained 5,038 records. The same three confirmed brands matched the same 16 source IDs and texts. This full-file comparison added no examples for those brands. Star ratings were used as a search aid and kept outside the annotation and classifier input. [Full archive metadata](https://zenodo.org/api/records/24057870)
 
+## Branch-linked follow-up | 13 December 2026
+
+The current branch-linked follow-up admits 17 independent groups across four branches after a focused audit of 68 records. It resolves the five U Babushki texts with explicit venue-classification evidence and adds nine historically linked Tandiriy records. One promotional record and fifty unresolved records remain excluded. The publisher states that these reviews were posted between 7 March and 20 June 2025; individual dates were removed. This bounds historical linkage and does not make the corpus current customer feedback. The follow-up preserves the original 16-row annotation queue and does not increase the source corpus size. [Latest reviewed run](../reports/review_supported_run.md), [earlier three-review snapshot](../reports/review_collection_expansion.md)
+
 ## Reproduce the private queue
 
 ```powershell

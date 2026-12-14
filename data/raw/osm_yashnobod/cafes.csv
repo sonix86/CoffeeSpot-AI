@@ -1,0 +1,287 @@
+cafe_id,name,latitude,longitude,district,category,coffee_shop_tag,position_method,source,retrieval_date
+node/10268022627,Pomod`oro,41.3109184,69.3333406,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/10268022627,2026-12-11
+node/10268039886,Ильмира,41.308006,69.3274388,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/10268039886,2026-12-11
+node/10282936510,Gloria Jean's Coffees,41.3174342,69.2798317,,cafe,False,mapped_node,https://www.openstreetmap.org/node/10282936510,2026-12-11
+node/1062515497,Darhan cafe,41.3200603,69.3014081,,cafe,False,mapped_node,https://www.openstreetmap.org/node/1062515497,2026-12-11
+node/10635376005,TaSushi,41.3108613,69.2890985,,cafe,False,mapped_node,https://www.openstreetmap.org/node/10635376005,2026-12-11
+node/10723151173,Choco Locma,41.3185639,69.3187171,,coffee_retail,False,mapped_node,https://www.openstreetmap.org/node/10723151173,2026-12-11
+node/10807327550,Столовая,41.2980345,69.3206877,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/10807327550,2026-12-11
+node/10856275378,Breadly Ecopark,41.3137541,69.2936654,,cafe,False,mapped_node,https://www.openstreetmap.org/node/10856275378,2026-12-11
+node/10860446216,Yaponamama,41.3112387,69.3134452,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/10860446216,2026-12-11
+node/1096136097,Кафе Ягодка,41.2836239,69.3479899,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/1096136097,2026-12-11
+node/1096136100,Россия,41.2837947,69.3487367,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/1096136100,2026-12-11
+node/11001552683,Testo,41.3062721,69.2904202,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/11001552683,2026-12-11
+node/11036911867,Bon!,41.2995659,69.2776914,,cafe,True,mapped_node,https://www.openstreetmap.org/node/11036911867,2026-12-11
+node/11036911873,Bon!,41.3054747,69.2850315,,cafe,True,mapped_node,https://www.openstreetmap.org/node/11036911873,2026-12-11
+node/11133421705,Community coffee bar,41.3012007,69.2761109,,cafe,True,mapped_node,https://www.openstreetmap.org/node/11133421705,2026-12-11
+node/11438553369,Bay Iskender Doner,41.3079622,69.2697851,,cafe,False,mapped_node,https://www.openstreetmap.org/node/11438553369,2026-12-11
+node/11809387378,Кофе с собой,41.3239367,69.303675,,cafe,True,mapped_node,https://www.openstreetmap.org/node/11809387378,2026-12-11
+node/11816816269,Maliki,41.305273,69.2903819,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/11816816269,2026-12-11
+node/11828398802,Costa Coffee,41.2975577,69.2806139,,cafe,True,mapped_node,https://www.openstreetmap.org/node/11828398802,2026-12-11
+node/11828398803,Costa Coffee,41.3075015,69.2839775,Yashnobod,cafe,True,mapped_node,https://www.openstreetmap.org/node/11828398803,2026-12-11
+node/11828398804,Costa Coffee,41.3140091,69.2939177,,cafe,True,mapped_node,https://www.openstreetmap.org/node/11828398804,2026-12-11
+node/11828398810,Winesday,41.296759,69.2808776,,cafe,False,mapped_node,https://www.openstreetmap.org/node/11828398810,2026-12-11
+node/11873873869,Lagman Mohinur,41.2620003,69.3175218,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/11873873869,2026-12-11
+node/11919761695,B&B,41.3049749,69.2864156,Yashnobod,cafe,True,mapped_node,https://www.openstreetmap.org/node/11919761695,2026-12-11
+node/12232047299,Caffetruck Coffee,41.3082337,69.2923886,,cafe,True,mapped_node,https://www.openstreetmap.org/node/12232047299,2026-12-11
+node/1228954880,Studio,41.3051032,69.2892792,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/1228954880,2026-12-11
+node/12326858694,Рассвет,41.3054309,69.2727944,,coffee_retail,False,mapped_node,https://www.openstreetmap.org/node/12326858694,2026-12-11
+node/1234812147,,41.2923022,69.2996031,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/1234812147,2026-12-11
+node/12463122077,Plov City,41.3155486,69.3151618,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/12463122077,2026-12-11
+node/1249959134,петак,41.3014238,69.2896318,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/1249959134,2026-12-11
+node/12531488401,Ankara Picnic,41.3159277,69.3286614,,cafe,False,mapped_node,https://www.openstreetmap.org/node/12531488401,2026-12-11
+node/1262978814,"Компьютерный клуб ""LISNET""",41.2934909,69.3407961,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/1262978814,2026-12-11
+node/1264033995,Бытовая техника,41.2966698,69.3422839,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/1264033995,2026-12-11
+node/1264054749,"Компьютерный клуб ""SHARK""",41.2916446,69.3400355,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/1264054749,2026-12-11
+node/12691606626,O'zbegim taomlar,41.2721394,69.3089743,,cafe,False,mapped_node,https://www.openstreetmap.org/node/12691606626,2026-12-11
+node/12819621979,Cho'ng'ara,41.2525581,69.3133436,,cafe,False,mapped_node,https://www.openstreetmap.org/node/12819621979,2026-12-11
+node/12977819339,Mollie,41.3010752,69.2761315,,cafe,False,mapped_node,https://www.openstreetmap.org/node/12977819339,2026-12-11
+node/13019650824,Лаби Анхор,41.293906,69.2852303,,cafe,False,mapped_node,https://www.openstreetmap.org/node/13019650824,2026-12-11
+node/13197173301,Take a Bread,41.2969045,69.2853598,,cafe,False,mapped_node,https://www.openstreetmap.org/node/13197173301,2026-12-11
+node/13343163748,Старый Ташкент,41.3173777,69.3380161,,cafe,False,mapped_node,https://www.openstreetmap.org/node/13343163748,2026-12-11
+node/13463271901,Тепло,41.3077666,69.2827763,,cafe,False,mapped_node,https://www.openstreetmap.org/node/13463271901,2026-12-11
+node/13542521866,,41.2632932,69.3763401,,cafe,False,mapped_node,https://www.openstreetmap.org/node/13542521866,2026-12-11
+node/13602904902,,41.3055123,69.2905921,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/13602904902,2026-12-11
+node/13614604486,PappaRoti Alfraganus,41.2901022,69.2961426,,cafe,True,mapped_node,https://www.openstreetmap.org/node/13614604486,2026-12-11
+node/13626459062,Dolcetta,41.311935,69.2758287,,cafe,False,mapped_node,https://www.openstreetmap.org/node/13626459062,2026-12-11
+node/13627129481,Coffee Way,41.3139604,69.2929806,,cafe,False,mapped_node,https://www.openstreetmap.org/node/13627129481,2026-12-11
+node/13629368285,LEGEND,41.3143172,69.2928408,,cafe,False,mapped_node,https://www.openstreetmap.org/node/13629368285,2026-12-11
+node/13671005287,Кафе,41.2835206,69.3356822,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/13671005287,2026-12-11
+node/13805498311,Soul Backery,41.3118868,69.3334315,,cafe,True,mapped_node,https://www.openstreetmap.org/node/13805498311,2026-12-11
+node/13897949101,BARISTA specialty coffee,41.2908948,69.2863638,,cafe,False,mapped_node,https://www.openstreetmap.org/node/13897949101,2026-12-11
+node/13945480909,Tarelka Bistro Hockey Planet,41.338034,69.4032875,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/13945480909,2026-12-11
+node/13992856841,Самарканд,41.2738564,69.3150221,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/13992856841,2026-12-11
+node/14245307601,Shavi Coffee Roasters,41.3105382,69.2698968,,cafe,False,mapped_node,https://www.openstreetmap.org/node/14245307601,2026-12-11
+node/14381906098,Safia,41.3164229,69.2901869,,cafe,False,mapped_node,https://www.openstreetmap.org/node/14381906098,2026-12-11
+node/14405755401,Бешказан,41.2723415,69.3092699,,cafe,False,mapped_node,https://www.openstreetmap.org/node/14405755401,2026-12-11
+node/1468383705,Восток,41.2840481,69.3017814,,cafe,False,mapped_node,https://www.openstreetmap.org/node/1468383705,2026-12-11
+node/1501172851,CarWash,41.2632981,69.3158533,,cafe,False,mapped_node,https://www.openstreetmap.org/node/1501172851,2026-12-11
+node/1560905642,Art-Max,41.2587606,69.318548,,cafe,False,mapped_node,https://www.openstreetmap.org/node/1560905642,2026-12-11
+node/1763884666,"""Centr"" kafe",41.2727165,69.2992701,,cafe,False,mapped_node,https://www.openstreetmap.org/node/1763884666,2026-12-11
+node/1772589986,,41.3200095,69.2812234,,cafe,False,mapped_node,https://www.openstreetmap.org/node/1772589986,2026-12-11
+node/1773701970,,41.3114134,69.2986316,,cafe,False,mapped_node,https://www.openstreetmap.org/node/1773701970,2026-12-11
+node/2460340709,Бешчинор кафе-столовая,41.2810051,69.3027119,,cafe,False,mapped_node,https://www.openstreetmap.org/node/2460340709,2026-12-11
+node/2592670531,Le Maurice (бывшее На Невской),41.3134804,69.3148639,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/2592670531,2026-12-11
+node/2664870801,Bon!,41.3053363,69.2732036,,cafe,True,mapped_node,https://www.openstreetmap.org/node/2664870801,2026-12-11
+node/2956999558,Book Cafe,41.3080237,69.2823471,,cafe,True,mapped_node,https://www.openstreetmap.org/node/2956999558,2026-12-11
+node/2985939152,Табака,41.2803479,69.3498976,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/2985939152,2026-12-11
+node/3318125063,Cavern club,41.3111778,69.2875322,,cafe,False,mapped_node,https://www.openstreetmap.org/node/3318125063,2026-12-11
+node/3325223822,CoffeeMilk,41.3034688,69.2870315,,cafe,False,mapped_node,https://www.openstreetmap.org/node/3325223822,2026-12-11
+node/3487255756,"Кафе ""Мажнунтол""",41.283634,69.3361916,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/3487255756,2026-12-11
+node/3511637380,,41.3113814,69.3271158,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/3511637380,2026-12-11
+node/359470289,Bibigon,41.3116241,69.2898272,,cafe,False,mapped_node,https://www.openstreetmap.org/node/359470289,2026-12-11
+node/3843481479,Maffin,41.3149926,69.2875085,,cafe,True,mapped_node,https://www.openstreetmap.org/node/3843481479,2026-12-11
+node/3874257852,Апельсин,41.3068679,69.3103446,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/3874257852,2026-12-11
+node/3875842957,Чайхона,41.2730211,69.3431649,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/3875842957,2026-12-11
+node/3878726958,Олтин сарой,41.3190219,69.2940095,,cafe,False,mapped_node,https://www.openstreetmap.org/node/3878726958,2026-12-11
+node/3910207983,Dilshod Plov,41.28055,69.294717,,cafe,False,mapped_node,https://www.openstreetmap.org/node/3910207983,2026-12-11
+node/3910234385,Eatery,41.2819502,69.2965791,,cafe,False,mapped_node,https://www.openstreetmap.org/node/3910234385,2026-12-11
+node/3910234386,Mannob Shashlik,41.2819038,69.296652,,cafe,False,mapped_node,https://www.openstreetmap.org/node/3910234386,2026-12-11
+node/3910234388,Chebureki,41.2819775,69.296453,,cafe,False,mapped_node,https://www.openstreetmap.org/node/3910234388,2026-12-11
+node/3926545151,Пенная,41.3094586,69.3238888,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/3926545151,2026-12-11
+node/4056070630,Sher,41.2876109,69.3045107,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4056070630,2026-12-11
+node/4107339851,Кашкадарё таомлари,41.2542722,69.3433242,Yashnobod,cafe,True,mapped_node,https://www.openstreetmap.org/node/4107339851,2026-12-11
+node/4112384190,Bonte,41.3118541,69.2880608,,cafe,True,mapped_node,https://www.openstreetmap.org/node/4112384190,2026-12-11
+node/4126852602,Ecorn,41.3097001,69.2924438,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4126852602,2026-12-11
+node/4126853901,Joints,41.3046032,69.2807458,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4126853901,2026-12-11
+node/4126853999,Timekeeper,41.3049246,69.2811949,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4126853999,2026-12-11
+node/4138012890,Дустлар,41.3077746,69.2706883,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4138012890,2026-12-11
+node/4151745092,Florya,41.3098281,69.27286,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4151745092,2026-12-11
+node/4154248990,караоке Алмаз,41.2310937,69.334707,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4154248990,2026-12-11
+node/4192286494,Dolce Italia,41.3136562,69.2913917,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4192286494,2026-12-11
+node/4200044695,Дастурхан,41.318594,69.3133486,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4200044695,2026-12-11
+node/4218637393,Чойхона,41.2683284,69.3272382,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4218637393,2026-12-11
+node/4226772798,Миллениум,41.3340126,69.3762483,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4226772798,2026-12-11
+node/4232054389,Нахат шурва,41.2388493,69.3542358,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4232054389,2026-12-11
+node/4253915689,Barlos,41.3346963,69.3692959,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4253915689,2026-12-11
+node/4271221991,PIE REPUBLIC,41.3108042,69.2874675,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4271221991,2026-12-11
+node/4271235589,У Влада,41.3141193,69.3166348,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4271235589,2026-12-11
+node/4271235690,plov-somsa.uz,41.3078106,69.2822902,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4271235690,2026-12-11
+node/4277794892,Asiana,41.3183816,69.2807717,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4277794892,2026-12-11
+node/4302073090,Do'stlar - sevgi va sadoqat bilan,41.3073135,69.2708167,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4302073090,2026-12-11
+node/4333585892,Cake Lab,41.3242849,69.3236075,,cafe,True,mapped_node,https://www.openstreetmap.org/node/4333585892,2026-12-11
+node/4369457998,Кафе Тортик,41.2887253,69.3439468,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4369457998,2026-12-11
+node/4369457999,Кафе Бухара,41.2829084,69.3404012,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4369457999,2026-12-11
+node/4369688690,,41.3148905,69.2891649,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4369688690,2026-12-11
+node/4371551894,Кукси У Лазаря,41.2930729,69.3575257,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4371551894,2026-12-11
+node/4371551895,Шашлык Машлык,41.2928747,69.3568632,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4371551895,2026-12-11
+node/4371605592,Пивной Барон,41.292791,69.3549416,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4371605592,2026-12-11
+node/4379886590,Шашлычный двор,41.3148015,69.3146118,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4379886590,2026-12-11
+node/4380779789,Кафе Шарк,41.3392419,69.3836266,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4380779789,2026-12-11
+node/4383817400,У Аркадия,41.3125504,69.3157061,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4383817400,2026-12-11
+node/4387179390,Кафе бар Ара 2,41.2932918,69.3249501,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4387179390,2026-12-11
+node/4388903990,,41.3409412,69.3898805,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4388903990,2026-12-11
+node/4403343891,Сомса Томчи,41.2909491,69.3420103,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4403343891,2026-12-11
+node/4421641290,Юлдашабад,41.2851019,69.3472535,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4421641290,2026-12-11
+node/4426053793,Лагман (уйгурский);мороженое,41.289796,69.3487642,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4426053793,2026-12-11
+node/4426063890,"Сосисочная, Самса",41.2922288,69.345738,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4426063890,2026-12-11
+node/4432291791,Диет бистро,41.3095903,69.3030036,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4432291791,2026-12-11
+node/4432304591,Крошка картошка,41.2955025,69.2880125,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4432304591,2026-12-11
+node/4432355389,Миллий таомлар,41.309217,69.3026977,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4432355389,2026-12-11
+node/4443546991,Bon!,41.3235719,69.3033702,,cafe,True,mapped_node,https://www.openstreetmap.org/node/4443546991,2026-12-11
+node/4454753990,Наргиз,41.3446551,69.3831845,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4454753990,2026-12-11
+node/4458589595,rePUBlic,41.2432034,69.3272218,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4458589595,2026-12-11
+node/4464586189,TIBONE,41.3013158,69.2885767,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4464586189,2026-12-11
+node/4469632400,Тандырная самса,41.2840222,69.3487806,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4469632400,2026-12-11
+node/4478973892,Araks,41.3136345,69.3194773,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4478973892,2026-12-11
+node/4478978091,Виктория,41.3101768,69.3191688,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4478978091,2026-12-11
+node/4492730990,WOK,41.312015,69.2912105,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4492730990,2026-12-11
+node/4494437394,Davr milliy taomlari,41.2843533,69.3491019,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4494437394,2026-12-11
+node/4508486494,Good zone,41.2693828,69.3003516,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4508486494,2026-12-11
+node/4530106491,Даро,41.315096,69.3292964,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4530106491,2026-12-11
+node/4530177990,Madina Milliy taomlari,41.2833968,69.3411122,Yashnobod,cafe,True,mapped_node,https://www.openstreetmap.org/node/4530177990,2026-12-11
+node/4530178689,Санора,41.3112212,69.3269684,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4530178689,2026-12-11
+node/4532561747,Black Bear Kofi,41.3076706,69.2827093,,cafe,True,mapped_node,https://www.openstreetmap.org/node/4532561747,2026-12-11
+node/4535244291,Мороженое на Дубовой,41.2962176,69.3335115,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4535244291,2026-12-11
+node/4538013589,Shabada,41.2530113,69.3233043,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4538013589,2026-12-11
+node/4544256490,,41.3328719,69.3665307,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4544256490,2026-12-11
+node/4568831689,"Ош Макон (бывший ресторан ""Украина"")",41.3049149,69.2748282,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4568831689,2026-12-11
+node/4571188293,Canteen,41.3061594,69.284314,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4571188293,2026-12-11
+node/4585832689,Bon!,41.3097309,69.2916794,,cafe,True,mapped_node,https://www.openstreetmap.org/node/4585832689,2026-12-11
+node/4589086695,ЧайКоф,41.2960082,69.2806319,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4589086695,2026-12-11
+node/4600979351,Армянский дворик,41.3098313,69.3226928,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4600979351,2026-12-11
+node/4600979354,Izumrudniy,41.3107767,69.3209797,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4600979354,2026-12-11
+node/4600979357,у Лили,41.3116469,69.3175082,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4600979357,2026-12-11
+node/4600979365,Диана,41.3128798,69.3148448,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4600979365,2026-12-11
+node/4605278991,Friends,41.3096935,69.2895505,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4605278991,2026-12-11
+node/4608163532,Bodom,41.2823828,69.3498089,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4608163532,2026-12-11
+node/4609934791,Беш Бола Бургер,41.2841825,69.336307,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4609934791,2026-12-11
+node/4613617991,Dot donuts,41.3076128,69.2825959,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4613617991,2026-12-11
+node/4624902689,Тошпулат ота ошхонаси,41.3011741,69.2841375,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4624902689,2026-12-11
+node/4643855193,Тош,41.2738641,69.3109797,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4643855193,2026-12-11
+node/4683610690,,41.2450534,69.3411274,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4683610690,2026-12-11
+node/4692258191,Чуст оши,41.3164565,69.3285352,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4692258191,2026-12-11
+node/4699484878,Мельница,41.2900931,69.3497003,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4699484878,2026-12-11
+node/4701315989,Mehr gullari,41.254777,69.3431116,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4701315989,2026-12-11
+node/4713381691,Татарская,41.2674639,69.3173602,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4713381691,2026-12-11
+node/4714730144,Турон,41.3352865,69.369139,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4714730144,2026-12-11
+node/4726041057,Dunyo taomlari,41.3351239,69.3707716,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4726041057,2026-12-11
+node/4754729630,Слоеная самса,41.2922857,69.2852835,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4754729630,2026-12-11
+node/4761240721,Дворик Шашлыкофф,41.2928973,69.3013246,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4761240721,2026-12-11
+node/4772092323,Миллий таомлар,41.263481,69.363284,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4772092323,2026-12-11
+node/4773537951,ДУРДОНА,41.3204575,69.3620444,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4773537951,2026-12-11
+node/4776611625,Sabira,41.3227345,69.3591875,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4776611625,2026-12-11
+node/4786975924,Шашлык,41.3186705,69.2869736,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4786975924,2026-12-11
+node/4790032826,Венская Пекарня,41.3130113,69.291722,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4790032826,2026-12-11
+node/4800493623,Эль Торо,41.311932,69.3176948,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4800493623,2026-12-11
+node/4804658421,Ёлки-Палки,41.3144481,69.2863945,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4804658421,2026-12-11
+node/4806984221,Akmal Oltin Baliq,41.3028444,69.3772405,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4806984221,2026-12-11
+node/4807146422,Rohat,41.2626784,69.363005,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4807146422,2026-12-11
+node/4828182950,,41.2545697,69.3437063,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4828182950,2026-12-11
+node/4850462448,Анзор,41.2863937,69.3030341,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4850462448,2026-12-11
+node/4881614523,Black Bear Kofi,41.2969025,69.2807079,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4881614523,2026-12-11
+node/4884992223,Tursun Tolqin Taom Bisness,41.2364819,69.3285711,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4884992223,2026-12-11
+node/4897214622,Миллий Таомлар,41.2764085,69.3425163,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4897214622,2026-12-11
+node/4901407521,Кафе Бистро домашняя кухня,41.2872473,69.3457328,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4901407521,2026-12-11
+node/4947426325,"Shinam (""Эмка"", ""Дно"")",41.3102727,69.2766508,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4947426325,2026-12-11
+node/4950324422,Sam Osh,41.3149408,69.3218521,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/4950324422,2026-12-11
+node/4976454921,Yello bakery & cafe,41.3248476,69.3027852,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4976454921,2026-12-11
+node/5004373023,Broccoli,41.2974928,69.2788908,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5004373023,2026-12-11
+node/5010017621,Адрас,41.3194411,69.3184032,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5010017621,2026-12-11
+node/5030700425,ВЕРТОЛЁТ,41.334225,69.368046,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5030700425,2026-12-11
+node/5070545321,Рафе Дустлар,41.3003616,69.2760768,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5070545321,2026-12-11
+node/5072686829,Туркистон Файз,41.2509959,69.3228707,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5072686829,2026-12-11
+node/5102800522,Yoshlik,41.3143296,69.2776429,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5102800522,2026-12-11
+node/5106699223,Turon,41.3348577,69.3687247,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5106699223,2026-12-11
+node/5107708435,Смокин Терраса,41.3043763,69.280657,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5107708435,2026-12-11
+node/5107757232,Смокин,41.3003085,69.2760207,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5107757232,2026-12-11
+node/5124897314,Лаваш на карасу,41.3352102,69.3691973,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5124897314,2026-12-11
+node/5134609622,Придорожная чайхана,41.2406087,69.3177863,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5134609622,2026-12-11
+node/5142569037,Сеул,41.2865989,69.3411458,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/5142569037,2026-12-11
+node/5158247832,DUR,41.2817864,69.3055926,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5158247832,2026-12-11
+node/5168897823,Oila Cafe,41.3225739,69.30308,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5168897823,2026-12-11
+node/5170565822,Фавола,41.3189744,69.2957014,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5170565822,2026-12-11
+node/5196854122,Сундук,41.3054381,69.2905481,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/5196854122,2026-12-11
+node/5199251621,Ара,41.2940642,69.3588838,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/5199251621,2026-12-11
+node/5257015721,Айнур,41.2898908,69.359369,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/5257015721,2026-12-11
+node/5290447023,Street 77,41.3150604,69.2907151,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5290447023,2026-12-11
+node/5300318324,АБДУРАШИД ОТА,41.3156764,69.3549434,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/5300318324,2026-12-11
+node/5330982822,G‘ulom ota choyxonasi,41.2555318,69.339326,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/5330982822,2026-12-11
+node/5343040726,Чойхона,41.2501974,69.3293296,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/5343040726,2026-12-11
+node/5377055222,Mig Bistro,41.3238979,69.3242887,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5377055222,2026-12-11
+node/5397967392,Lagman house,41.3154589,69.3357246,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5397967392,2026-12-11
+node/5419586323,Чайкоф,41.2887586,69.3602913,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/5419586323,2026-12-11
+node/5447707803,Самса,41.2319542,69.3330764,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5447707803,2026-12-11
+node/5447707805,Миллий таомлар,41.2313483,69.3320124,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5447707805,2026-12-11
+node/5511417686,Миллий Таомлар,41.3144859,69.3350453,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5511417686,2026-12-11
+node/5552839021,Bolo Hovuz,41.3215965,69.3156297,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5552839021,2026-12-11
+node/5561585314,Емеля,41.3065323,69.3068927,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/5561585314,2026-12-11
+node/5611789122,Усмон ота чойхона,41.2765847,69.3559947,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/5611789122,2026-12-11
+node/5621357121,Мисо,41.2362331,69.3417682,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5621357121,2026-12-11
+node/5628834121,MIDORI,41.2929125,69.2985342,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/5628834121,2026-12-11
+node/5631635423,Омад,41.247954,69.3245078,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5631635423,2026-12-11
+node/5639745765,Olmos Chinoz Baliq,41.2844863,69.3044239,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5639745765,2026-12-11
+node/5659621426,,41.2390376,69.3517233,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5659621426,2026-12-11
+node/5691179421,ВАВИЛОН КАЛЬЯН,41.3158534,69.3181813,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/5691179421,2026-12-11
+node/5775718753,MILLY,41.2985666,69.2788232,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5775718753,2026-12-11
+node/5793743655,Барака,41.2948542,69.360268,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/5793743655,2026-12-11
+node/5794294254,Milliy taomlar,41.2406561,69.3282152,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5794294254,2026-12-11
+node/5819558756,Сосисосчная Роза,41.2844452,69.3481238,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/5819558756,2026-12-11
+node/5856469386,Rodena,41.2846584,69.347948,Yashnobod,cafe,True,mapped_node,https://www.openstreetmap.org/node/5856469386,2026-12-11
+node/5914451585,Stuzzico пицерия,41.3135094,69.2914608,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5914451585,2026-12-11
+node/5917823185,чайхана,41.3146324,69.3083352,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5917823185,2026-12-11
+node/5924167286,Анталия кафе,41.3236876,69.3231594,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5924167286,2026-12-11
+node/5924720967,Multimafe,41.3108096,69.2732802,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5924720967,2026-12-11
+node/5956288687,Тандырная самса,41.2820324,69.3504864,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/5956288687,2026-12-11
+node/5956299085,Кафе,41.2865177,69.3466547,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/5956299085,2026-12-11
+node/6002733991,Multimafe,41.3108016,69.2732731,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6002733991,2026-12-11
+node/6012589486,Paj,41.3181494,69.286621,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6012589486,2026-12-11
+node/6280537185,Grand Nur,41.2848386,69.3020674,,cafe,True,mapped_node,https://www.openstreetmap.org/node/6280537185,2026-12-11
+node/6315584885,Master Sushi,41.319192,69.3182134,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6315584885,2026-12-11
+node/6366648507,Феруза,41.3107529,69.2700085,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6366648507,2026-12-11
+node/6466583291,Дом #39,41.3115892,69.2902858,,cafe,True,mapped_node,https://www.openstreetmap.org/node/6466583291,2026-12-11
+node/6499859987,Socials,41.2973656,69.2801475,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6499859987,2026-12-11
+node/6505271785,Fayz Makon,41.2710874,69.3637173,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/6505271785,2026-12-11
+node/6551091687,Taksim Cafe&Bar,41.3184373,69.2808042,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6551091687,2026-12-11
+node/6590381586,Масисо,41.2786474,69.3041437,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6590381586,2026-12-11
+node/6657328185,Авайхон,41.3115763,69.3459773,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6657328185,2026-12-11
+node/6690162785,Малыш самса,41.2945249,69.343651,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/6690162785,2026-12-11
+node/6896365185,Алмаз плюс,41.2406299,69.3483752,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6896365185,2026-12-11
+node/7063135685,Нори,41.3161216,69.3285509,,cafe,False,mapped_node,https://www.openstreetmap.org/node/7063135685,2026-12-11
+node/7194608987,ANGUS Мясной ресторан Стейк Хаус,41.2929451,69.2985017,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/7194608987,2026-12-11
+node/7262659386,Джизакская блюда,41.3032163,69.29137,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/7262659386,2026-12-11
+node/7760294969,Exclusive,41.2867531,69.3498448,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/7760294969,2026-12-11
+node/7760326349,Шашлык и пиво,41.2863101,69.3501335,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/7760326349,2026-12-11
+node/7773150085,Лагманная,41.2889001,69.347993,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/7773150085,2026-12-11
+node/7773150124,"Плов, Самса, Шашлык",41.2874018,69.3487526,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/7773150124,2026-12-11
+node/7783396361,"BIG-MAX. Кафе Фастфуд, Лаваш.",41.2870205,69.3476535,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/7783396361,2026-12-11
+node/7783396386,Домашная кухня,41.287444,69.3486215,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/7783396386,2026-12-11
+node/7810600539,CAFEBAR,41.286872,69.3584146,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/7810600539,2026-12-11
+node/7997581291,Banh Bao,41.2771853,69.3027196,,cafe,False,mapped_node,https://www.openstreetmap.org/node/7997581291,2026-12-11
+node/8043628985,Балик,41.334147,69.436844,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/8043628985,2026-12-11
+node/8505354617,Tim’s,41.2963184,69.2811206,,cafe,False,mapped_node,https://www.openstreetmap.org/node/8505354617,2026-12-11
+node/8933090506,,41.3041284,69.3185164,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/8933090506,2026-12-11
+node/9084636403,Национальная кухня (столовая),41.286461,69.3081472,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/9084636403,2026-12-11
+node/9139457518,Тандыр Самса,41.3443087,69.3878409,,cafe,False,mapped_node,https://www.openstreetmap.org/node/9139457518,2026-12-11
+node/9139472417,Жасмин,41.3442214,69.3879714,,cafe,False,mapped_node,https://www.openstreetmap.org/node/9139472417,2026-12-11
+node/9203832881,,41.2770141,69.3026746,,coffee_retail,False,mapped_node,https://www.openstreetmap.org/node/9203832881,2026-12-11
+node/9371550321,Асл Таомлари,41.3226908,69.3267661,,cafe,False,mapped_node,https://www.openstreetmap.org/node/9371550321,2026-12-11
+node/9500498140,Mayor Tayyor,41.315713,69.3152392,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/9500498140,2026-12-11
+node/9551058117,Aksu,41.3183471,69.2757488,,cafe,False,mapped_node,https://www.openstreetmap.org/node/9551058117,2026-12-11
+node/9551058217,,41.31828,69.2760151,,cafe,False,mapped_node,https://www.openstreetmap.org/node/9551058217,2026-12-11
+node/9706301717,Дилькушо,41.3401392,69.386433,,cafe,False,mapped_node,https://www.openstreetmap.org/node/9706301717,2026-12-11
+node/9715646217,кафе красивое,41.2939722,69.2834835,,cafe,False,mapped_node,https://www.openstreetmap.org/node/9715646217,2026-12-11
+node/9720229019,Красти Краб,41.3127733,69.293403,,cafe,False,mapped_node,https://www.openstreetmap.org/node/9720229019,2026-12-11
+node/9729404917,Китаб,41.3443126,69.3830858,,cafe,False,mapped_node,https://www.openstreetmap.org/node/9729404917,2026-12-11
+node/9759558817,Coffee Moose,41.3023076,69.2887571,Yashnobod,cafe,True,mapped_node,https://www.openstreetmap.org/node/9759558817,2026-12-11
+node/9776602617,Афгон шурва,41.3350795,69.4046291,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/9776602617,2026-12-11
+node/978458939,Пирожковая,41.3005849,69.3439234,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/978458939,2026-12-11
+node/9838630417,Эко Кафе,41.3181396,69.3170086,,cafe,False,mapped_node,https://www.openstreetmap.org/node/9838630417,2026-12-11
+node/9884277079,,41.3274347,69.4399157,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/9884277079,2026-12-11
+node/9884277080,,41.3272458,69.4399334,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/9884277080,2026-12-11
+node/9884355576,,41.3264484,69.4395425,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/9884355576,2026-12-11
+node/9884355577,,41.3263051,69.4393868,Yashnobod,cafe,False,mapped_node,https://www.openstreetmap.org/node/9884355577,2026-12-11
+way/1086683866,Ortiq Boy Ota milliy taomlari,41.33325535,69.41440455,Yashnobod,cafe,False,bbox_center,https://www.openstreetmap.org/way/1086683866,2026-12-11
+way/1160148708,Зиё Нур,41.279663,69.32626635,Yashnobod,cafe,False,bbox_center,https://www.openstreetmap.org/way/1160148708,2026-12-11
+way/1472857162,Экокафе,41.311558500000004,69.29566685,,cafe,False,bbox_center,https://www.openstreetmap.org/way/1472857162,2026-12-11
+way/226025575,Фауна,41.319121800000005,69.35694125,,cafe,False,bbox_center,https://www.openstreetmap.org/way/226025575,2026-12-11
+way/299405867,Элефант,41.24461745,69.326351,,cafe,False,bbox_center,https://www.openstreetmap.org/way/299405867,2026-12-11
+way/468298892,У Влада,41.314155150000005,69.3165211,Yashnobod,cafe,False,bbox_center,https://www.openstreetmap.org/way/468298892,2026-12-11
+way/481033709,,41.3062874,69.27463705,,cafe,False,bbox_center,https://www.openstreetmap.org/way/481033709,2026-12-11
+way/483194232,3000,41.3129096,69.2748514,,cafe,False,bbox_center,https://www.openstreetmap.org/way/483194232,2026-12-11
+way/483194233,6000,41.31362135,69.2751958,,cafe,False,bbox_center,https://www.openstreetmap.org/way/483194233,2026-12-11
+way/484509868,,41.3199061,69.30143205,,coffee_retail,False,bbox_center,https://www.openstreetmap.org/way/484509868,2026-12-11
+way/628550467,Istanbul Iskender,41.31876715,69.2822721,,cafe,False,bbox_center,https://www.openstreetmap.org/way/628550467,2026-12-11
+way/628637055,Bruno,41.3175521,69.2897243,,cafe,False,bbox_center,https://www.openstreetmap.org/way/628637055,2026-12-11
+way/695282299,Book Cafe,41.290576200000004,69.31990175,Yashnobod,cafe,False,bbox_center,https://www.openstreetmap.org/way/695282299,2026-12-11
+way/842216513,,41.28148825,69.35046385,Yashnobod,cafe,False,bbox_center,https://www.openstreetmap.org/way/842216513,2026-12-11

@@ -62,6 +62,7 @@ class Place:
     categories: tuple[str, ...]
     coffee_shop: bool = False
     approximate_position: bool = False
+    qualified_restaurant: bool = False
 
 
 def walking_tags(tags):
@@ -76,13 +77,21 @@ def walking_tags(tags):
 
 
 def read_layer(directory, name):
+    directory = Path(directory)
     path = directory / f"{name}.geojson"
     if not path.is_file():
-        return []
-    layer = read_json(path)
-    if layer.get("type") != "FeatureCollection" or not isinstance(layer.get("features"), list):
-        raise ValueError(f"{path.name} must contain a GeoJSON FeatureCollection")
-    return layer["features"]
+        path = path.with_suffix(".geojson.gz")
+    features = []
+    if path.is_file():
+        layer = read_json(path)
+        if layer.get("type") != "FeatureCollection" or not isinstance(layer.get("features"), list):
+            raise ValueError(f"{path.name} must contain a GeoJSON FeatureCollection")
+        features = layer["features"]
+    if name == "pois":
+        from .qualified_cafes import merge_qualified_cafes
+
+        return merge_qualified_cafes(directory, features)
+    return features
 
 
 def load_places(features):
@@ -97,6 +106,7 @@ def load_places(features):
         places.append(Place(
             props["osm_id"], props.get("name"), x, y, tuple(props["categories"]),
             any(value.strip() == "coffee_shop" for value in cuisine), props.get("position_method") == "bbox_center",
+            props.get("qualification", {}).get("qualified_category") == "coffee_serving_restaurant",
         ))
     return places
 
@@ -186,7 +196,8 @@ def competition_features(point, cafes, aliases, radius):
         "nearby_unnamed_cafes": sum(not place.name for _, place in nearby) if cafes else None,
         "nearby_cafe_name_distance_json": [
             {"cafe_id": place.osm_id, "name": place.name, "distance_m": round(distance, 2),
-             "alias_cafe_ids": aliases.get(place.osm_id, [])}
+             "alias_cafe_ids": aliases.get(place.osm_id, []),
+             **({"venue_type": "Restaurant serving coffee"} if place.qualified_restaurant else {})}
             for distance, place in nearby
         ],
     }
@@ -245,7 +256,9 @@ def build_candidate_features(
     path_tree = STRtree(pedestrian)
     grid, counts = generate_grid(metric_polygon, STRtree(walkable), STRtree(exclusions), grid_spacing_m, max_walk_distance_m)
 
-    all_places = load_places(read_layer(snapshot, "pois"))
+    poi_features = read_layer(snapshot, "pois")
+    qualifications = [feature for feature in poi_features if feature["properties"].get("qualification")]
+    all_places = load_places(poi_features)
     source_cafes = [place for place in all_places if "cafe" in place.categories]
     cafes, cafe_aliases = deduplicate_named_places(source_cafes)
     metros = [place for place in all_places if "metro_station" in place.categories]
@@ -302,13 +315,20 @@ def build_candidate_features(
         "layers": {
             "all_road_ways": len(streets), "walkable_ways": len(walkable), "pedestrian_ways": len(pedestrian),
             "excluded_area_polygons": len(exclusions), "exclusions_layer_available": exclusion_path.is_file(),
-            "all_poi_objects": len(all_places), "cafe_tagged_objects": len(source_cafes),
+            "all_poi_objects": len(all_places), "cafe_tagged_objects": len(source_cafes) - len(qualifications),
             "cafe_groups": len(cafes), "coffee_retail_objects": sum("coffee_retail" in place.categories for place in all_places),
             "bus_mapped_objects": bus_before, "bus_access_groups": len(by_field["nearby_transport_stops"]),
             "metro_stations": len(metros), **{field: len(places) for field, places in by_field.items()},
         },
         "exclusion_provenance": exclusion_provenance,
     }
+    if qualifications:
+        metadata["layers"]["qualified_coffee_venue_objects"] = len(qualifications)
+        metadata["layers"]["coffee_competitor_objects"] = len(source_cafes)
+        metadata["qualified_coffee_venues"] = [
+            {"osm_id": feature["properties"]["osm_id"], **feature["properties"]["qualification"]}
+            for feature in qualifications
+        ]
     return rows, metadata
 
 

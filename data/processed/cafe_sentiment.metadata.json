@@ -1,0 +1,13 @@
+{
+  "aggregate_sha256": "d4c2fbe0c828f71836bbaf05a8385d58483e0b4719714ff471be203713a0963f",
+  "source_release_url": "https://doi.org/10.5281/zenodo.24057870",
+  "source_review_period": {
+    "start": "2025-03-07",
+    "end": "2025-06-20",
+    "meaning": "Publisher-described review posting window; individual review dates were removed.",
+    "evidence_url": "https://zenodo.org/records/24057870/files/01_README.md?download=1",
+    "evidence_sha256": "7fe8702ae081a0e42ec19b1130782d0e903df8b4ca895421d2b379fee644913d"
+  },
+  "linkage_manifest_sha256": "38045d77eeb61c93fef37ce418750e1cb085c9942f9bb80b35059edefb9dbc94",
+  "model_sha256": "2e82001d7c9554f7d9d4b53d84ef171271d9d416c627ab668174e86abcc313b2"
+}

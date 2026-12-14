@@ -1,0 +1,278 @@
+cafe_id,name,latitude,longitude,district,category,coffee_shop_tag,position_method,source,retrieval_date
+node/10088664417,,41.3454448,69.3281098,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/10088664417,2026-12-11
+node/10235110117,,41.3275481,69.3375048,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/10235110117,2026-12-11
+node/10268022627,Pomod`oro,41.3109184,69.3333406,,cafe,False,mapped_node,https://www.openstreetmap.org/node/10268022627,2026-12-11
+node/10268039886,Ильмира,41.308006,69.3274388,,cafe,False,mapped_node,https://www.openstreetmap.org/node/10268039886,2026-12-11
+node/10282936510,Gloria Jean's Coffees,41.3174342,69.2798317,,cafe,False,mapped_node,https://www.openstreetmap.org/node/10282936510,2026-12-11
+node/1062515497,Darhan cafe,41.3200603,69.3014081,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/1062515497,2026-12-11
+node/10635376005,TaSushi,41.3108613,69.2890985,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/10635376005,2026-12-11
+node/10723151173,Choco Locma,41.3185639,69.3187171,Mirzo Ulugbek,coffee_retail,False,mapped_node,https://www.openstreetmap.org/node/10723151173,2026-12-11
+node/10856275378,Breadly Ecopark,41.3137541,69.2936654,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/10856275378,2026-12-11
+node/10860446216,Yaponamama,41.3112387,69.3134452,,cafe,False,mapped_node,https://www.openstreetmap.org/node/10860446216,2026-12-11
+node/10984448505,Bodomzor Somsa Osh Markazi,41.3300438,69.328702,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/10984448505,2026-12-11
+node/11001552683,Testo,41.3062721,69.2904202,,cafe,False,mapped_node,https://www.openstreetmap.org/node/11001552683,2026-12-11
+node/11036911868,Bon!,41.3537025,69.3527947,Mirzo Ulugbek,cafe,True,mapped_node,https://www.openstreetmap.org/node/11036911868,2026-12-11
+node/11036911872,Bon!,41.3268026,69.338842,Mirzo Ulugbek,cafe,True,mapped_node,https://www.openstreetmap.org/node/11036911872,2026-12-11
+node/11036911873,Bon!,41.3054747,69.2850315,,cafe,True,mapped_node,https://www.openstreetmap.org/node/11036911873,2026-12-11
+node/11104021405,Bon!,41.3420968,69.3336035,Mirzo Ulugbek,cafe,True,mapped_node,https://www.openstreetmap.org/node/11104021405,2026-12-11
+node/11778035342,Bon!,41.3302514,69.3243295,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/11778035342,2026-12-11
+node/11779915200,b'you by Anisa,41.3253886,69.2906086,,cafe,True,mapped_node,https://www.openstreetmap.org/node/11779915200,2026-12-11
+node/11809387378,Кофе с собой,41.3239367,69.303675,Mirzo Ulugbek,cafe,True,mapped_node,https://www.openstreetmap.org/node/11809387378,2026-12-11
+node/11816816269,Maliki,41.305273,69.2903819,,cafe,False,mapped_node,https://www.openstreetmap.org/node/11816816269,2026-12-11
+node/11828398803,Costa Coffee,41.3075015,69.2839775,,cafe,True,mapped_node,https://www.openstreetmap.org/node/11828398803,2026-12-11
+node/11828398804,Costa Coffee,41.3140091,69.2939177,Mirzo Ulugbek,cafe,True,mapped_node,https://www.openstreetmap.org/node/11828398804,2026-12-11
+node/11883353169,Twice Spice,41.3268753,69.3050587,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/11883353169,2026-12-11
+node/11919761695,B&B,41.3049749,69.2864156,,cafe,True,mapped_node,https://www.openstreetmap.org/node/11919761695,2026-12-11
+node/11919761696,B&B,41.327436,69.340561,Mirzo Ulugbek,cafe,True,mapped_node,https://www.openstreetmap.org/node/11919761696,2026-12-11
+node/12232047299,Caffetruck Coffee,41.3082337,69.2923886,Mirzo Ulugbek,cafe,True,mapped_node,https://www.openstreetmap.org/node/12232047299,2026-12-11
+node/1228954880,Studio,41.3051032,69.2892792,,cafe,False,mapped_node,https://www.openstreetmap.org/node/1228954880,2026-12-11
+node/12326858694,Рассвет,41.3054309,69.2727944,,coffee_retail,False,mapped_node,https://www.openstreetmap.org/node/12326858694,2026-12-11
+node/12463122077,Plov City,41.3155486,69.3151618,,cafe,False,mapped_node,https://www.openstreetmap.org/node/12463122077,2026-12-11
+node/1249959134,петак,41.3014238,69.2896318,,cafe,False,mapped_node,https://www.openstreetmap.org/node/1249959134,2026-12-11
+node/12531488401,Ankara Picnic,41.3159277,69.3286614,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/12531488401,2026-12-11
+node/12885436494,Сомса,41.3411423,69.300518,,cafe,False,mapped_node,https://www.openstreetmap.org/node/12885436494,2026-12-11
+node/12896759484,,41.3198773,69.2844827,,cafe,True,mapped_node,https://www.openstreetmap.org/node/12896759484,2026-12-11
+node/13343163748,Старый Ташкент,41.3173777,69.3380161,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/13343163748,2026-12-11
+node/13463271901,Тепло,41.3077666,69.2827763,,cafe,False,mapped_node,https://www.openstreetmap.org/node/13463271901,2026-12-11
+node/1359325069,Норин Бор,41.3239084,69.2983884,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/1359325069,2026-12-11
+node/13602904902,,41.3055123,69.2905921,,cafe,False,mapped_node,https://www.openstreetmap.org/node/13602904902,2026-12-11
+node/13626459062,Dolcetta,41.311935,69.2758287,,cafe,False,mapped_node,https://www.openstreetmap.org/node/13626459062,2026-12-11
+node/13627129481,Coffee Way,41.3139604,69.2929806,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/13627129481,2026-12-11
+node/13629368285,LEGEND,41.3143172,69.2928408,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/13629368285,2026-12-11
+node/13688380166,7° Milk Tea,41.3268248,69.2827141,,cafe,False,mapped_node,https://www.openstreetmap.org/node/13688380166,2026-12-11
+node/13805498311,Soul Backery,41.3118868,69.3334315,Mirzo Ulugbek,cafe,True,mapped_node,https://www.openstreetmap.org/node/13805498311,2026-12-11
+node/13942338629,Tarelka Bistro Orient,41.3204525,69.2834705,,cafe,False,mapped_node,https://www.openstreetmap.org/node/13942338629,2026-12-11
+node/13945480909,Tarelka Bistro Hockey Planet,41.338034,69.4032875,,cafe,False,mapped_node,https://www.openstreetmap.org/node/13945480909,2026-12-11
+node/13945585571,Tarelka Bistro IT,41.3410617,69.3355563,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/13945585571,2026-12-11
+node/14112837822,,41.3195514,69.2905164,,coffee_retail,False,mapped_node,https://www.openstreetmap.org/node/14112837822,2026-12-11
+node/14188692901,Moloko,41.3241583,69.2981491,Mirzo Ulugbek,cafe,True,mapped_node,https://www.openstreetmap.org/node/14188692901,2026-12-11
+node/14245307601,Shavi Coffee Roasters,41.3105382,69.2698968,,cafe,False,mapped_node,https://www.openstreetmap.org/node/14245307601,2026-12-11
+node/14381906098,Safia,41.3164229,69.2901869,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/14381906098,2026-12-11
+node/1605330830,Umbrella,41.3272714,69.2907391,,cafe,False,mapped_node,https://www.openstreetmap.org/node/1605330830,2026-12-11
+node/1772589986,,41.3200095,69.2812234,,cafe,False,mapped_node,https://www.openstreetmap.org/node/1772589986,2026-12-11
+node/1773701970,,41.3114134,69.2986316,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/1773701970,2026-12-11
+node/1810298149,The Temple Pab,41.3232332,69.2858089,,cafe,False,mapped_node,https://www.openstreetmap.org/node/1810298149,2026-12-11
+node/2011216335,Бухара,41.320811,69.273969,,cafe,False,mapped_node,https://www.openstreetmap.org/node/2011216335,2026-12-11
+node/2516170260,Ботанический Сад,41.349132,69.3182548,,cafe,False,mapped_node,https://www.openstreetmap.org/node/2516170260,2026-12-11
+node/2592670531,Le Maurice (бывшее На Невской),41.3134804,69.3148639,,cafe,False,mapped_node,https://www.openstreetmap.org/node/2592670531,2026-12-11
+node/2617266998,metro,41.327428,69.2837582,,cafe,False,mapped_node,https://www.openstreetmap.org/node/2617266998,2026-12-11
+node/2664870801,Bon!,41.3053363,69.2732036,,cafe,True,mapped_node,https://www.openstreetmap.org/node/2664870801,2026-12-11
+node/2776778987,,41.3520169,69.3421057,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/2776778987,2026-12-11
+node/2956999558,Book Cafe,41.3080237,69.2823471,,cafe,True,mapped_node,https://www.openstreetmap.org/node/2956999558,2026-12-11
+node/3318125063,Cavern club,41.3111778,69.2875322,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/3318125063,2026-12-11
+node/3325223822,CoffeeMilk,41.3034688,69.2870315,,cafe,False,mapped_node,https://www.openstreetmap.org/node/3325223822,2026-12-11
+node/3511637380,,41.3113814,69.3271158,,cafe,False,mapped_node,https://www.openstreetmap.org/node/3511637380,2026-12-11
+node/359470289,Bibigon,41.3116241,69.2898272,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/359470289,2026-12-11
+node/3674411962,У Сейрана,41.33353,69.3245823,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/3674411962,2026-12-11
+node/3843481479,Maffin,41.3149926,69.2875085,Mirzo Ulugbek,cafe,True,mapped_node,https://www.openstreetmap.org/node/3843481479,2026-12-11
+node/3874257852,Апельсин,41.3068679,69.3103446,,cafe,False,mapped_node,https://www.openstreetmap.org/node/3874257852,2026-12-11
+node/3878726958,Олтин сарой,41.3190219,69.2940095,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/3878726958,2026-12-11
+node/3906140367,The Lagman,41.3334664,69.3008351,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/3906140367,2026-12-11
+node/3926545151,Пенная,41.3094586,69.3238888,,cafe,False,mapped_node,https://www.openstreetmap.org/node/3926545151,2026-12-11
+node/4112384190,Bonte,41.3118541,69.2880608,Mirzo Ulugbek,cafe,True,mapped_node,https://www.openstreetmap.org/node/4112384190,2026-12-11
+node/4126852602,Ecorn,41.3097001,69.2924438,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4126852602,2026-12-11
+node/4126853901,Joints,41.3046032,69.2807458,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4126853901,2026-12-11
+node/4126853999,Timekeeper,41.3049246,69.2811949,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4126853999,2026-12-11
+node/4138012890,Дустлар,41.3077746,69.2706883,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4138012890,2026-12-11
+node/4151558618,"Кафе-Бар ""Изба""",41.346729,69.3452662,Mirzo Ulugbek,cafe,True,mapped_node,https://www.openstreetmap.org/node/4151558618,2026-12-11
+node/4151745092,Florya,41.3098281,69.27286,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4151745092,2026-12-11
+node/4192286494,Dolce Italia,41.3136562,69.2913917,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4192286494,2026-12-11
+node/4200044695,Дастурхан,41.318594,69.3133486,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4200044695,2026-12-11
+node/4221230829,Гиждуван,41.3330382,69.2985582,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4221230829,2026-12-11
+node/4226772798,Миллениум,41.3340126,69.3762483,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4226772798,2026-12-11
+node/4253915689,Barlos,41.3346963,69.3692959,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4253915689,2026-12-11
+node/4271221991,PIE REPUBLIC,41.3108042,69.2874675,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4271221991,2026-12-11
+node/4271235589,У Влада,41.3141193,69.3166348,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4271235589,2026-12-11
+node/4271235690,plov-somsa.uz,41.3078106,69.2822902,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4271235690,2026-12-11
+node/4274713092,Ошхона,41.3584512,69.3861244,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4274713092,2026-12-11
+node/4274713990,Диадора,41.3585678,69.3860721,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4274713990,2026-12-11
+node/4277794892,Asiana,41.3183816,69.2807717,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4277794892,2026-12-11
+node/4302073090,Do'stlar - sevgi va sadoqat bilan,41.3073135,69.2708167,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4302073090,2026-12-11
+node/4303678389,интернет кафе,41.3589556,69.3379597,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4303678389,2026-12-11
+node/4333585892,Cake Lab,41.3242849,69.3236075,Mirzo Ulugbek,cafe,True,mapped_node,https://www.openstreetmap.org/node/4333585892,2026-12-11
+node/4369688690,,41.3148905,69.2891649,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4369688690,2026-12-11
+node/4379886590,Шашлычный двор,41.3148015,69.3146118,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4379886590,2026-12-11
+node/4380779789,Кафе Шарк,41.3392419,69.3836266,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4380779789,2026-12-11
+node/4383817400,У Аркадия,41.3125504,69.3157061,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4383817400,2026-12-11
+node/4388903990,,41.3409412,69.3898805,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4388903990,2026-12-11
+node/4411314992,SAGDIANA,41.3543805,69.365859,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4411314992,2026-12-11
+node/4411491709,Black Bear Kofi,41.3299677,69.3060112,Mirzo Ulugbek,cafe,True,mapped_node,https://www.openstreetmap.org/node/4411491709,2026-12-11
+node/4418544090,Антракт,41.3277435,69.3432117,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4418544090,2026-12-11
+node/4421701789,Киш Миш,41.3333495,69.3023393,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4421701789,2026-12-11
+node/4432291791,Диет бистро,41.3095903,69.3030036,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4432291791,2026-12-11
+node/4432355389,Миллий таомлар,41.309217,69.3026977,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4432355389,2026-12-11
+node/4443546991,Bon!,41.3235719,69.3033702,Mirzo Ulugbek,cafe,True,mapped_node,https://www.openstreetmap.org/node/4443546991,2026-12-11
+node/4443575390,DAVR,41.3277587,69.2851864,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4443575390,2026-12-11
+node/4454753990,Наргиз,41.3446551,69.3831845,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4454753990,2026-12-11
+node/4464586189,TIBONE,41.3013158,69.2885767,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4464586189,2026-12-11
+node/4478973892,Araks,41.3136345,69.3194773,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4478973892,2026-12-11
+node/4478978091,Виктория,41.3101768,69.3191688,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4478978091,2026-12-11
+node/4479094394,Тонг,41.3314194,69.2915623,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4479094394,2026-12-11
+node/4479094596,Уйгур таомлари,41.3359835,69.2924462,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4479094596,2026-12-11
+node/4479131891,Маржон,41.3377032,69.2927886,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4479131891,2026-12-11
+node/4492730990,WOK,41.312015,69.2912105,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4492730990,2026-12-11
+node/4505463090,Чор минор,41.3273245,69.3339379,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4505463090,2026-12-11
+node/4519446190,Green,41.3249313,69.3015347,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4519446190,2026-12-11
+node/4530106491,Даро,41.315096,69.3292964,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4530106491,2026-12-11
+node/4530178689,Санора,41.3112212,69.3269684,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4530178689,2026-12-11
+node/4532561747,Black Bear Kofi,41.3076706,69.2827093,,cafe,True,mapped_node,https://www.openstreetmap.org/node/4532561747,2026-12-11
+node/4544256490,,41.3328719,69.3665307,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4544256490,2026-12-11
+node/4568831689,"Ош Макон (бывший ресторан ""Украина"")",41.3049149,69.2748282,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4568831689,2026-12-11
+node/4571188293,Canteen,41.3061594,69.284314,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4571188293,2026-12-11
+node/4585832689,Bon!,41.3097309,69.2916794,Mirzo Ulugbek,cafe,True,mapped_node,https://www.openstreetmap.org/node/4585832689,2026-12-11
+node/4595655389,Курица Гриль,41.3588244,69.3853895,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4595655389,2026-12-11
+node/4600979351,Армянский дворик,41.3098313,69.3226928,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4600979351,2026-12-11
+node/4600979354,Izumrudniy,41.3107767,69.3209797,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4600979354,2026-12-11
+node/4600979357,у Лили,41.3116469,69.3175082,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4600979357,2026-12-11
+node/4600979365,Диана,41.3128798,69.3148448,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4600979365,2026-12-11
+node/4605278991,Friends,41.3096935,69.2895505,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4605278991,2026-12-11
+node/4613617991,Dot donuts,41.3076128,69.2825959,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4613617991,2026-12-11
+node/4620046489,Бывший центр плова,41.3323037,69.2917115,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4620046489,2026-12-11
+node/4624902689,Тошпулат ота ошхонаси,41.3011741,69.2841375,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4624902689,2026-12-11
+node/4663714996,Миллениум,41.3484576,69.3506299,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4663714996,2026-12-11
+node/4692258191,Чуст оши,41.3164565,69.3285352,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4692258191,2026-12-11
+node/4714730144,Турон,41.3352865,69.369139,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4714730144,2026-12-11
+node/4717073184,Кофейня Coffelito,41.3274705,69.340053,Mirzo Ulugbek,cafe,True,mapped_node,https://www.openstreetmap.org/node/4717073184,2026-12-11
+node/4726041057,Dunyo taomlari,41.3351239,69.3707716,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4726041057,2026-12-11
+node/4735502023,Milliy taomlar,41.3196971,69.2860578,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4735502023,2026-12-11
+node/4744841225,Самар,41.3259569,69.332689,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4744841225,2026-12-11
+node/4773537951,ДУРДОНА,41.3204575,69.3620444,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4773537951,2026-12-11
+node/4776611625,Sabira,41.3227345,69.3591875,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4776611625,2026-12-11
+node/4786975924,Шашлык,41.3186705,69.2869736,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4786975924,2026-12-11
+node/4790032826,Венская Пекарня,41.3130113,69.291722,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4790032826,2026-12-11
+node/4800493623,Эль Торо,41.311932,69.3176948,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4800493623,2026-12-11
+node/4804658421,Ёлки-Палки,41.3144481,69.2863945,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4804658421,2026-12-11
+node/4837566723,Jeffrey,41.322286,69.2974672,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4837566723,2026-12-11
+node/4853741922,Пиццерия Chopar,41.3272579,69.3394845,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4853741922,2026-12-11
+node/4871793723,Гиждувон таомлари,41.3258672,69.3323415,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4871793723,2026-12-11
+node/4933582822,Самовар,41.3355435,69.3120143,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4933582822,2026-12-11
+node/4933922121,Миллий таомлар,41.3953436,69.4523623,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4933922121,2026-12-11
+node/4947426325,"Shinam (""Эмка"", ""Дно"")",41.3102727,69.2766508,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4947426325,2026-12-11
+node/4950324422,Sam Osh,41.3149408,69.3218521,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4950324422,2026-12-11
+node/4971691225,ТАВЕРНА,41.3596512,69.3875705,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4971691225,2026-12-11
+node/4976454921,Yello bakery & cafe,41.3248476,69.3027852,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/4976454921,2026-12-11
+node/4989260724,Универ-Food,41.3540765,69.333723,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4989260724,2026-12-11
+node/4989260725,,41.3534405,69.3329793,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4989260725,2026-12-11
+node/4989260823,,41.352561,69.3315958,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4989260823,2026-12-11
+node/4989276322,,41.3578418,69.3401721,,cafe,False,mapped_node,https://www.openstreetmap.org/node/4989276322,2026-12-11
+node/5010017621,Адрас,41.3194411,69.3184032,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5010017621,2026-12-11
+node/5012465527,M&G Mangal,41.3272066,69.2902933,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5012465527,2026-12-11
+node/5012465528,Кальянный магазин,41.3272352,69.2901008,,coffee_retail,False,mapped_node,https://www.openstreetmap.org/node/5012465528,2026-12-11
+node/5015178821,Eat&SHoot,41.3206348,69.289999,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5015178821,2026-12-11
+node/5030700425,ВЕРТОЛЁТ,41.334225,69.368046,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5030700425,2026-12-11
+node/5055247121,B&B,41.3242699,69.2981904,Mirzo Ulugbek,cafe,True,mapped_node,https://www.openstreetmap.org/node/5055247121,2026-12-11
+node/5098134722,ВкусноFF Cafe,41.3267476,69.3305116,Mirzo Ulugbek,cafe,True,mapped_node,https://www.openstreetmap.org/node/5098134722,2026-12-11
+node/5102800522,Yoshlik,41.3143296,69.2776429,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5102800522,2026-12-11
+node/5106699223,Turon,41.3348577,69.3687247,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5106699223,2026-12-11
+node/5107708435,Смокин Терраса,41.3043763,69.280657,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5107708435,2026-12-11
+node/5124897314,Лаваш на карасу,41.3352102,69.3691973,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5124897314,2026-12-11
+node/5168897823,Oila Cafe,41.3225739,69.30308,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5168897823,2026-12-11
+node/5170565822,Фавола,41.3189744,69.2957014,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5170565822,2026-12-11
+node/5178390021,чайкофф,41.3240587,69.2981025,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5178390021,2026-12-11
+node/5188576022,Ульфатлар,41.3504713,69.3335038,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5188576022,2026-12-11
+node/5196854122,Сундук,41.3054381,69.2905481,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5196854122,2026-12-11
+node/5268208525,,41.3477057,69.3446428,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5268208525,2026-12-11
+node/5273950124,Тонг,41.322944,69.2906957,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5273950124,2026-12-11
+node/5290447023,Street 77,41.3150604,69.2907151,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5290447023,2026-12-11
+node/5300318324,АБДУРАШИД ОТА,41.3156764,69.3549434,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5300318324,2026-12-11
+node/5300318522,БАГДАД,41.3371875,69.3563656,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5300318522,2026-12-11
+node/5300318535,САЛАР,41.3316643,69.3121141,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5300318535,2026-12-11
+node/5300318537,ПОДУШЕЧНАЯ,41.3252497,69.3021973,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5300318537,2026-12-11
+node/5333508221,"Кофешоп ""Слон""",41.3244692,69.323766,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5333508221,2026-12-11
+node/5345016024,ЖАРЕНЫЕ ЦЫПЛЯТА,41.3387522,69.3568946,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5345016024,2026-12-11
+node/5350235425,Breadly,41.3284837,69.304725,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5350235425,2026-12-11
+node/5377055222,Mig Bistro,41.3238979,69.3242887,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5377055222,2026-12-11
+node/5377055223,Аброр,41.3243527,69.3256372,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5377055223,2026-12-11
+node/5395839021,"Cozy ""Since 2017""",41.3220042,69.2850275,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5395839021,2026-12-11
+node/5397967392,Lagman house,41.3154589,69.3357246,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5397967392,2026-12-11
+node/5403991121,ШОРТЕПА,41.3456986,69.3640629,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5403991121,2026-12-11
+node/5418342821,CUP,41.3252227,69.2822515,,cafe,True,mapped_node,https://www.openstreetmap.org/node/5418342821,2026-12-11
+node/5496564721,Ульяна,41.3573016,69.3792339,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5496564721,2026-12-11
+node/5503081324,20 видов шашлыка,41.3579115,69.3671413,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5503081324,2026-12-11
+node/5503499521,ХОН,41.3278648,69.3254475,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5503499521,2026-12-11
+node/5508815926,Тасанно,41.3596674,69.3858012,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5508815926,2026-12-11
+node/5511417686,Миллий Таомлар,41.3144859,69.3350453,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5511417686,2026-12-11
+node/5535452522,Бро Бургер,41.3308566,69.3487146,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5535452522,2026-12-11
+node/5549265927,Султон сайид чайхана,41.3580498,69.3409963,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5549265927,2026-12-11
+node/5552839021,Bolo Hovuz,41.3215965,69.3156297,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5552839021,2026-12-11
+node/5560711621,Кафе,41.3260609,69.2862896,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5560711621,2026-12-11
+node/5561585314,Емеля,41.3065323,69.3068927,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5561585314,2026-12-11
+node/5598389821,"Чайхона ""Богишамол""",41.3434809,69.3074331,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5598389821,2026-12-11
+node/5610035222,ЧОЙХОНА И МИНИ МАРКЕТ,41.3679575,69.3873908,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5610035222,2026-12-11
+node/5677482321,Les ailes,41.3275659,69.3376324,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5677482321,2026-12-11
+node/5689524752,Корица,41.3553045,69.3607121,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5689524752,2026-12-11
+node/5691179421,ВАВИЛОН КАЛЬЯН,41.3158534,69.3181813,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5691179421,2026-12-11
+node/5709035621,kafe  Kuksi 👍🏻,41.3587952,69.3821179,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5709035621,2026-12-11
+node/5766178453,Лидер,41.346515,69.3458418,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5766178453,2026-12-11
+node/5831670087,Home cook,41.3224231,69.2932373,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5831670087,2026-12-11
+node/5874653786,Бистров,41.3275031,69.2906919,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5874653786,2026-12-11
+node/5914451585,Stuzzico пицерия,41.3135094,69.2914608,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5914451585,2026-12-11
+node/5917823185,чайхана,41.3146324,69.3083352,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5917823185,2026-12-11
+node/5924167286,Анталия кафе,41.3236876,69.3231594,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5924167286,2026-12-11
+node/5924720967,Multimafe,41.3108096,69.2732802,,cafe,False,mapped_node,https://www.openstreetmap.org/node/5924720967,2026-12-11
+node/5985169785,Кора Кош,41.3271003,69.3491613,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/5985169785,2026-12-11
+node/6002733991,Multimafe,41.3108016,69.2732731,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6002733991,2026-12-11
+node/6012589486,Paj,41.3181494,69.286621,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6012589486,2026-12-11
+node/6022259987,Плюшка,41.3271865,69.2906081,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6022259987,2026-12-11
+node/6315584885,Master Sushi,41.319192,69.3182134,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/6315584885,2026-12-11
+node/6326886291,Ягона,41.3514328,69.3880042,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/6326886291,2026-12-11
+node/6366648507,Феруза,41.3107529,69.2700085,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6366648507,2026-12-11
+node/6403427205,,41.3234725,69.3472451,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/6403427205,2026-12-11
+node/6466583291,Дом #39,41.3115892,69.2902858,Mirzo Ulugbek,cafe,True,mapped_node,https://www.openstreetmap.org/node/6466583291,2026-12-11
+node/6551091687,Taksim Cafe&Bar,41.3184373,69.2808042,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6551091687,2026-12-11
+node/6589232283,Dolce Frendo,41.3581076,69.3847849,Mirzo Ulugbek,coffee_retail,False,mapped_node,https://www.openstreetmap.org/node/6589232283,2026-12-11
+node/6590381585,Ин Хаус,41.3272684,69.2898407,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6590381585,2026-12-11
+node/6595696006,Самарканд Плов,41.3253166,69.2832774,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6595696006,2026-12-11
+node/6649202186,Азия,41.3513965,69.387186,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/6649202186,2026-12-11
+node/6657328185,Авайхон,41.3115763,69.3459773,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/6657328185,2026-12-11
+node/6681729329,Berry,41.3329611,69.2924224,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6681729329,2026-12-11
+node/6796433086,ОШ маркази,41.332256,69.2918291,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6796433086,2026-12-11
+node/6830429185,Фастфуд,41.328492,69.3362941,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/6830429185,2026-12-11
+node/6912469169,,41.3302222,69.3296711,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/6912469169,2026-12-11
+node/6953496690,Сазанчик чайхана,41.3565442,69.3431542,,cafe,False,mapped_node,https://www.openstreetmap.org/node/6953496690,2026-12-11
+node/7008401186,Кафе Гарден,41.3248043,69.3015664,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/7008401186,2026-12-11
+node/7024222185,BOUNTY COFFEE BAR,41.3323934,69.2927036,,cafe,False,mapped_node,https://www.openstreetmap.org/node/7024222185,2026-12-11
+node/7063135685,Нори,41.3161216,69.3285509,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/7063135685,2026-12-11
+node/7212472456,Столовая общежития филиала РГУНГ им. Губкина,41.3401105,69.3401456,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/7212472456,2026-12-11
+node/7262659386,Джизакская блюда,41.3032163,69.29137,,cafe,False,mapped_node,https://www.openstreetmap.org/node/7262659386,2026-12-11
+node/7926222198,Шеф burger,41.3288349,69.2839292,,coffee_retail,False,mapped_node,https://www.openstreetmap.org/node/7926222198,2026-12-11
+node/8090812221,Шукрона чайхана,41.3550575,69.3501383,,cafe,False,mapped_node,https://www.openstreetmap.org/node/8090812221,2026-12-11
+node/8090812222,Шукрона кафе,41.355082,69.3500685,,cafe,False,mapped_node,https://www.openstreetmap.org/node/8090812222,2026-12-11
+node/8386229219,Шашлычная,41.3516787,69.3298483,,cafe,False,mapped_node,https://www.openstreetmap.org/node/8386229219,2026-12-11
+node/9081721517,Алатская самса,41.3491546,69.3678857,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/9081721517,2026-12-11
+node/9139457518,Тандыр Самса,41.3443087,69.3878409,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/9139457518,2026-12-11
+node/9139472417,Жасмин,41.3442214,69.3879714,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/9139472417,2026-12-11
+node/9160251864,Всё шашлыки по 6000 сум,41.3434683,69.3073514,,cafe,False,mapped_node,https://www.openstreetmap.org/node/9160251864,2026-12-11
+node/9160251865,,41.3434487,69.3072682,,cafe,False,mapped_node,https://www.openstreetmap.org/node/9160251865,2026-12-11
+node/9371550321,Асл Таомлари,41.3226908,69.3267661,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/9371550321,2026-12-11
+node/9500498140,Mayor Tayyor,41.315713,69.3152392,,cafe,False,mapped_node,https://www.openstreetmap.org/node/9500498140,2026-12-11
+node/9551058117,Aksu,41.3183471,69.2757488,,cafe,False,mapped_node,https://www.openstreetmap.org/node/9551058117,2026-12-11
+node/9551058217,,41.31828,69.2760151,,cafe,False,mapped_node,https://www.openstreetmap.org/node/9551058217,2026-12-11
+node/9608044417,Самса бренд,41.3515509,69.387935,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/9608044417,2026-12-11
+node/9706301717,Дилькушо,41.3401392,69.386433,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/9706301717,2026-12-11
+node/9720229019,Красти Краб,41.3127733,69.293403,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/9720229019,2026-12-11
+node/9729404917,Китаб,41.3443126,69.3830858,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/9729404917,2026-12-11
+node/9734236517,Бобо ош,41.362488,69.3783731,,cafe,False,mapped_node,https://www.openstreetmap.org/node/9734236517,2026-12-11
+node/9759558817,Coffee Moose,41.3023076,69.2887571,,cafe,True,mapped_node,https://www.openstreetmap.org/node/9759558817,2026-12-11
+node/9776602617,Афгон шурва,41.3350795,69.4046291,,cafe,False,mapped_node,https://www.openstreetmap.org/node/9776602617,2026-12-11
+node/978458939,Пирожковая,41.3005849,69.3439234,,cafe,False,mapped_node,https://www.openstreetmap.org/node/978458939,2026-12-11
+node/9787512417,Сарбон,41.3619793,69.3670517,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/9787512417,2026-12-11
+node/9838630417,Эко Кафе,41.3181396,69.3170086,Mirzo Ulugbek,cafe,False,mapped_node,https://www.openstreetmap.org/node/9838630417,2026-12-11
+way/102675616,Musaffo,41.336267649999996,69.2931625,,cafe,False,bbox_center,https://www.openstreetmap.org/way/102675616,2026-12-11
+way/1027680112,,41.32514525,69.29810625,Mirzo Ulugbek,cafe,False,bbox_center,https://www.openstreetmap.org/way/1027680112,2026-12-11
+way/1472857162,Экокафе,41.311558500000004,69.29566685,Mirzo Ulugbek,cafe,False,bbox_center,https://www.openstreetmap.org/way/1472857162,2026-12-11
+way/1510891292,,41.33629875,69.31837494999999,Mirzo Ulugbek,cafe,False,bbox_center,https://www.openstreetmap.org/way/1510891292,2026-12-11
+way/181725505,Super Bistro,41.329581149999996,69.28422585,,cafe,False,bbox_center,https://www.openstreetmap.org/way/181725505,2026-12-11
+way/190482336,Кафе Бухара,41.32066465,69.2739355,,cafe,False,bbox_center,https://www.openstreetmap.org/way/190482336,2026-12-11
+way/198135697,Кафе ХАВАС,41.36919655,69.40612655000001,,cafe,False,bbox_center,https://www.openstreetmap.org/way/198135697,2026-12-11
+way/226025575,Фауна,41.319121800000005,69.35694125,Mirzo Ulugbek,cafe,False,bbox_center,https://www.openstreetmap.org/way/226025575,2026-12-11
+way/355396500,,41.3526054,69.34555355,Mirzo Ulugbek,cafe,False,bbox_center,https://www.openstreetmap.org/way/355396500,2026-12-11
+way/355396501,,41.3531315,69.34515865,Mirzo Ulugbek,cafe,False,bbox_center,https://www.openstreetmap.org/way/355396501,2026-12-11
+way/468298892,У Влада,41.314155150000005,69.3165211,,cafe,False,bbox_center,https://www.openstreetmap.org/way/468298892,2026-12-11
+way/481033709,,41.3062874,69.27463705,,cafe,False,bbox_center,https://www.openstreetmap.org/way/481033709,2026-12-11
+way/483194232,3000,41.3129096,69.2748514,,cafe,False,bbox_center,https://www.openstreetmap.org/way/483194232,2026-12-11
+way/483194233,6000,41.31362135,69.2751958,,cafe,False,bbox_center,https://www.openstreetmap.org/way/483194233,2026-12-11
+way/484509868,,41.3199061,69.30143205,Mirzo Ulugbek,coffee_retail,False,bbox_center,https://www.openstreetmap.org/way/484509868,2026-12-11
+way/628550467,Istanbul Iskender,41.31876715,69.2822721,,cafe,False,bbox_center,https://www.openstreetmap.org/way/628550467,2026-12-11
+way/628637055,Bruno,41.3175521,69.2897243,Mirzo Ulugbek,cafe,False,bbox_center,https://www.openstreetmap.org/way/628637055,2026-12-11
+way/956580919,b'you by Anisa,41.3258105,69.28995265,,cafe,True,bbox_center,https://www.openstreetmap.org/way/956580919,2026-12-11

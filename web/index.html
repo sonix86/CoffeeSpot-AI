@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173f30">
+  <title>CoffeeSpot AI — Café location explorer for Tashkent</title>
+  <meta name="description" content="Explore café location opportunities across Tashkent's 12 districts. Compare mapped competition, transport and nearby activity, then save a shortlist for a site visit.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://coffeespot-tashkent.curioushotel64.chatgpt.site/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CoffeeSpot AI — Find your café location">
+  <meta property="og:description" content="Compare areas across Tashkent's 12 districts with interactive maps and clear location scores.">
+  <meta property="og:url" content="https://coffeespot-tashkent.curioushotel64.chatgpt.site/">
+  <link rel="stylesheet" href="styles.css?v=20261213-reviews">
+  <script defer src="vendor/plotly.min.js"></script>
+  <script type="module" src="app.js?v=20261213-reviews"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="wordmark" href="#locations" aria-label="CoffeeSpot AI home">CoffeeSpot<span> AI</span></a>
+      <nav class="page-nav" aria-label="Main navigation">
+        <button type="button" data-page="locations" aria-controls="page-locations" aria-current="page">Locations</button>
+        <button type="button" data-page="methodology" aria-controls="page-methodology">How it works</button>
+        <button type="button" data-page="models" aria-controls="page-models">Model results</button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="page-locations" class="page-section" aria-labelledby="locations-title">
+        <div class="intro">
+          <h1 id="locations-title">Find your café location.</h1>
+          <p>Choose a district and compare areas worth a closer look.</p>
+        </div>
+
+        <section class="panel search-panel" aria-label="Location search settings">
+          <div class="search-grid">
+            <label class="field" for="district"><span>District</span>
+              <select id="district"><option value="yakkasaroy">Yakkasaray</option></select>
+            </label>
+            <label class="field" for="radius"><span>Café search radius</span>
+              <select id="radius" aria-describedby="radius-help">
+                <option value="300">300 m</option><option value="500" selected>500 m</option><option value="1000">1 km</option>
+              </select>
+            </label>
+            <label class="field range-field" for="count"><span>Areas to show <output id="count-value" for="count">8</output></span>
+              <input id="count" type="range" min="5" max="10" value="8" step="1">
+            </label>
+          </div>
+          <p id="radius-help" class="sr-only">The radius counts competing cafés around each candidate. Nearby activity is measured within 500 metres.</p>
+          <details class="priorities">
+            <summary>Adjust scoring priorities</summary>
+            <p class="secondary">Priorities are relative. Set customer reviews to zero for a map-only comparison.</p>
+            <div class="weight-grid">
+              <label class="field">Walking paths<input type="number" min="0" max="100" step="0.25" value="30" data-weight="pedestrian"></label>
+              <label class="field">Less competition<input type="number" min="0" max="100" step="0.25" value="25" data-weight="competition"></label>
+              <label class="field">Customer reviews<input type="number" min="0" max="100" step="0.25" value="20" data-weight="market_gap"></label>
+              <label class="field">Public transport<input type="number" min="0" max="100" step="0.25" value="15" data-weight="accessibility"></label>
+              <label class="field">Nearby activity<input type="number" min="0" max="100" step="0.25" value="10" data-weight="facilities"></label>
+            </div>
+          </details>
+        </section>
+
+        <div id="status" class="status" role="status" aria-live="polite">Loading the location explorer…</div>
+        <section class="run-overview" aria-label="Current analysis">
+          <div class="small-stat"><span>Areas checked</span><strong id="areas-checked">—</strong></div>
+          <div class="small-stat"><span>Recommended areas</span><strong id="recommended-count">—</strong></div>
+          <div class="analysis-context">
+            <div><strong id="district-context">Yakkasaray</strong><span id="radius-context">500 m café search radius</span></div>
+            <div class="review-context" aria-live="polite">
+              <p id="review-context"></p>
+              <p id="review-summary" hidden></p>
+              <p id="review-period" hidden></p>
+            </div>
+          </div>
+        </section>
+
+        <div class="explorer-grid">
+          <section class="panel map-panel" aria-labelledby="map-title">
+            <div class="panel-heading"><h2 id="map-title">Explore the map</h2>
+              <details class="layer-menu"><summary>Map layers</summary><fieldset><legend class="sr-only">Show on map</legend>
+                <label><input type="checkbox" data-layer="Cafés" checked>Cafés</label>
+                <label><input type="checkbox" data-layer="Area scores" checked>Area scores</label>
+                <label><input type="checkbox" data-layer="Offices">Offices</label>
+                <label><input type="checkbox" data-layer="Universities">Universities</label>
+                <label><input type="checkbox" data-layer="Public transport">Public transport</label>
+              </fieldset></details>
+            </div>
+            <p class="secondary map-help">Choose a numbered area. Its score and nearby places appear below the map.</p>
+            <div id="map" aria-label="Interactive district map"></div>
+          </section>
+          <section class="panel shortlist-panel" aria-labelledby="shortlist-title">
+            <h2 id="shortlist-title">Areas to consider</h2>
+            <p class="secondary">Choose an area to compare its surroundings. Higher scores rank first.</p>
+            <div id="area-list" class="area-list" role="radiogroup" aria-label="Choose an area"></div>
+            <button id="download" class="button secondary-button" type="button" disabled>Save this shortlist</button>
+          </section>
+        </div>
+        <p class="secondary map-note">Each point is a search area for a site visit.</p>
+
+        <section class="panel selected-area" aria-labelledby="area-title">
+          <div class="selected-heading"><div><h2 id="area-title">Area details</h2><p id="area-landmark">Select a recommended area on the map or in the list.</p></div><div class="area-score"><span>Area score</span><strong id="area-score">—</strong></div></div>
+          <dl class="area-metrics"><div><dt>Nearest café</dt><dd id="nearest-cafe">—</dd></div><div><dt>Metro station</dt><dd id="nearest-metro">—</dd></div><div><dt>Offices nearby</dt><dd id="offices-nearby">—</dd></div></dl>
+          <a id="area-map-link" class="button secondary-button" target="_blank" rel="noopener noreferrer" href="https://www.openstreetmap.org/">View on OpenStreetMap</a>
+        </section>
+        <div class="detail-grid">
+          <section class="panel" aria-labelledby="factors-title">
+            <h2 id="factors-title">Why this area</h2>
+            <p class="secondary">Higher values help the score. Nearby activity includes offices, housing, shops and universities.</p>
+            <div id="factor-bars"></div>
+            <div id="review-comparison" class="review-comparison" hidden>
+              <dl>
+                <div><dt>Map-only score</dt><dd id="map-only-score">—</dd></div>
+                <div><dt>Direct review contribution</dt><dd id="review-score-points">—</dd></div>
+              </dl>
+              <details><summary>How reviews affect this score</summary><p class="secondary">Review-supported scoring reserves some weight for customer evidence across all areas in the analysis. The map-only score divides by the total weight of mapped factors. The review-supported score divides by the combined weight of mapped factors and customer reviews. Missing or limited review evidence contributes zero points.</p></details>
+            </div>
+            <details class="text-details"><summary>Full scoring explanation</summary><p id="area-explanation"></p></details>
+          </section>
+          <section class="panel" aria-labelledby="cafes-title">
+            <h2 id="cafes-title">Nearby cafés</h2>
+            <div id="nearby-cafes"></div>
+            <details class="text-details"><summary>Data details</summary><p id="area-review-coverage"></p><p id="data-details"></p></details>
+          </section>
+        </div>
+      </section>
+
+      <section id="page-methodology" class="page-section" aria-labelledby="method-title" hidden>
+        <div class="intro"><h1 id="method-title">How recommendations work</h1><p>Use the score to compare areas and decide which ones to visit.</p></div>
+        <div class="three-grid method-overview"><section class="panel"><h2>Read the score</h2><p>Higher scores reflect more favorable mapped conditions and any eligible customer review evidence.</p></section><section class="panel"><h2>Compare the surroundings</h2><p>Look at nearby cafés, public transport and places that may attract customers.</p></section><section class="panel"><h2>Check the area in person</h2><p>Confirm pedestrian activity, suitable premises, rent and permits.</p></section></div>
+        <section class="panel content-panel"><h2>What the map considers</h2><div class="table-scroll"><table><thead><tr><th>Factor</th><th>What is measured</th></tr></thead><tbody><tr><td>Competition</td><td>Nearby café groups, with a larger effect for closer cafés.</td></tr><tr><td>Public transport</td><td>Bus access points and distance to the nearest mapped metro station.</td></tr><tr><td>Nearby activity</td><td>Offices, universities, housing and commercial objects within 500 m.</td></tr><tr><td>Walking environment</td><td>Mapped pedestrian path density.</td></tr></tbody></table></div><p class="secondary">Pedestrian activity is estimated from map features. Measured footfall and walking routes are still unavailable.</p></section>
+        <section class="panel content-panel"><h2>How an area reaches the shortlist</h2><p>The district is sampled with a 200 m grid. Candidate points lie inside the district boundary, outside mapped water or restricted areas, and within 60 m of a qualifying street or path. Shortlisted areas are at least 450 m apart.</p><p>Each factor is scaled to 0–100. A weighted score combines the walking environment, nearby activity, transport access and lower café competition. When estimated demand falls below 55, the score is reduced in proportion to that demand estimate.</p><details class="text-details"><summary>Map sources and measurements</summary><p>Distances are measured in UTM zone 42N. Metro distances are straight lines. Each saved district extract includes 1 km outside its boundary, allowing nearby places across the border to contribute. The original Yakkasaray snapshot is from 6 December 2026. The other eleven districts use the 10 December 2026 OpenStreetMap extract.</p><p>Map data © OpenStreetMap contributors under the ODbL. <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">Source and license</a></p></details></section>
+        <section class="panel content-panel">
+          <h2>When customer feedback affects a score</h2>
+          <p>A venue needs at least five independent review groups to qualify for scoring. When the review priority is above zero and any candidate has qualifying reviews nearby, every area in that district and radius uses the same total weight, including the review priority. An area can earn review points when its estimated share of negative sentiment exceeds 50%. The number of venues with enough evidence also affects how many points it can earn.</p>
+          <p>The pilot links 17 independent review groups to four venues. Two venues meet the five-group threshold. The publisher reports a historical posting window of 7 March to 20 June 2025. Individual visit dates are unavailable.</p>
+          <p>At 500 m, four districts use review-supported scoring with the default priorities. Reviews contribute zero direct points, and every district keeps the same ranking and shortlist. The scores that changed did so because the combined weight included the review priority.</p>
+          <p class="secondary">The review model uses multilingual E5 embeddings and logistic regression. These historical estimates use Sanatbek Matlatipov’s <cite>An Annotated Corpus of Uzbek Business Reviews for Aspect-Based Sentiment Analysis</cite>, version 4.0, sourced from Sharh (Commeta) for noncommercial academic use. <a href="https://doi.org/10.5281/zenodo.24057870" target="_blank" rel="noopener noreferrer">Sharh release</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0</a></p>
+        </section>
+      </section>
+
+      <section id="page-models" class="page-section" aria-labelledby="models-title" hidden>
+        <div class="intro"><h1 id="models-title">Review model quality</h1><p>See how well the model recognizes positive feedback and complaints.</p></div>
+        <section class="panel content-panel"><h2>English restaurant benchmark</h2><p class="secondary">A separate test of 150 manually labeled English restaurant sentences.</p><div id="model-summary" class="three-grid metric-grid"><div class="small-stat"><span>Reviews classified correctly</span><strong>94%</strong></div><div class="small-stat"><span>Reviews in the test</span><strong>150</strong></div><div class="small-stat"><span>Balanced F1 score</span><strong>0.940</strong></div></div><div class="table-scroll"><table><thead><tr><th>Model</th><th>Test macro F1</th></tr></thead><tbody><tr><td>Majority class</td><td>0.333</td></tr><tr><td>TF-IDF + logistic regression</td><td>0.827</td></tr><tr><td>Multilingual E5 + logistic regression</td><td>0.940</td></tr></tbody></table></div><p>Validation selected E5 before the final test. All models used the same duplicate-group-aware splits, with 700 training, 150 validation and 150 test sentences.</p><p class="secondary">These scores describe an external English benchmark. Local café performance needs its own review sample. <a href="https://doi.org/10.24432/C57604" target="_blank" rel="noopener noreferrer">UCI dataset and license</a></p></section>
+        <section class="panel content-panel"><h2>Uzbek review check</h2><p>Tested on 24 original reviews from 13 food-service businesses excluded from training.</p><div class="three-grid metric-grid"><div class="small-stat"><span>Complaints recognized</span><strong>11 / 12</strong></div><div class="small-stat"><span>Positive reviews recognized</span><strong>7 / 12</strong></div><div class="small-stat"><span>Balanced F1 score</span><strong>0.743</strong></div></div><p>Both model versions achieved the same results on this test. On the original complaint sample, detection improved from 4 to 7 complaints out of 8.</p><p class="secondary">This small, selected sample includes restaurants and other food-service businesses. More café reviews are needed to estimate performance across Tashkent.</p><details class="text-details"><summary>Review labels and training</summary><p>Reviewers assigned overall sentiment from complete texts before inference. Seven mixed reviews in the original sample were excluded from binary scoring. The adapted classifier used agreement between ratings and aspect annotations as weak training labels. Evaluation businesses and normalized duplicate texts were excluded from training.</p><p><a href="https://doi.org/10.5281/zenodo.24057870" target="_blank" rel="noopener noreferrer">Sharh academic corpus and license</a></p></details></section>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <span>CoffeeSpot AI · Tashkent location explorer</span>
+      <span><a href="https://doi.org/10.5281/zenodo.24057870" target="_blank" rel="noopener noreferrer">Sharh v4 · Sanatbek Matlatipov</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0</a></span>
+      <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">Map data © OpenStreetMap contributors</a>
+    </footer>
+  </div>
+  <noscript><p class="noscript">Enable JavaScript to use the interactive map and compare districts.</p></noscript>
+</body>
+</html>

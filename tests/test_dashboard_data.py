@@ -9,6 +9,9 @@ from src.dashboard_data import (
     FEATURE_BUNDLE,
     SUPPORTED_RADII,
     analyze_for_dashboard,
+    available_districts,
+    district_snapshot,
+    feature_bundle_path,
     load_feature_metadata,
     load_features,
 )
@@ -93,3 +96,28 @@ def test_bundle_rejects_invalid_candidate_coordinates(tmp_path):
         json.dump(payload, stream)
     with pytest.raises(ValueError, match="invalid coordinates"):
         load_features(data_dir=tmp_path)
+
+
+def test_district_selection_requires_its_snapshot_and_keeps_bundles_separate(tmp_path):
+    raw = tmp_path / "raw"
+    processed = tmp_path / "processed"
+    processed.mkdir()
+    for district, name in (("bektemir", "Bektemir"), ("sergeli", "Sergeli")):
+        snapshot = district_snapshot(district, raw_dir=raw)
+        snapshot.mkdir(parents=True)
+        for file in ("district.geojson", "pois.geojson.gz", "streets.geojson.gz", "metadata.json"):
+            (snapshot / file).touch()
+        if district == "bektemir":
+            (snapshot / "exclusions.geojson").touch()
+        with gzip.open(feature_bundle_path(district, data_dir=processed), "wt", encoding="utf-8") as stream:
+            json.dump({"schema_version": 1, "district": name, "scenarios": {"500": {
+                "metadata": {"district": name},
+                "features": [{"candidate_id": district, "latitude": 41.28, "longitude": 69.26,
+                              "district": name, "competition_radius_m": 500}],
+            }}}, stream)
+
+    assert available_districts(raw_dir=raw, data_dir=processed) == {"bektemir": "Bektemir"}
+    assert load_features(district="bektemir", data_dir=processed)[0]["candidate_id"] == "bektemir"
+    assert load_features(district="sergeli", data_dir=processed)[0]["candidate_id"] == "sergeli"
+    with pytest.raises(ValueError, match="Unsupported Tashkent district"):
+        load_features(district="../elsewhere", data_dir=processed)
