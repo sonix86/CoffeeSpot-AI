@@ -93,7 +93,7 @@ The public geographic explorer has access for anyone holding its URL. Browser ra
 
 ## GitHub submission | 14 December 2026
 
-The private repository contains the Streamlit app, standalone web frontend, district snapshots, café aggregates, technical reports and tests. Access for reviewers can be managed through GitHub. [CoffeeSpot AI repository](https://github.com/sonix86/CoffeeSpot-AI)
+The public repository contains the Streamlit app, standalone web frontend, district snapshots, café aggregates, technical reports and tests. Reviewers can browse or clone it without signing in. [CoffeeSpot AI repository](https://github.com/sonix86/CoffeeSpot-AI)
 
 ## Remaining acceptance work
 
