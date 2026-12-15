@@ -4,13 +4,13 @@
 
 ## Abstract
 
-CoffeeSpot AI helps an entrepreneur shortlist areas for a coffee shop in Tashkent. The application ranks 7,449 candidate areas across 12 districts at the default 500 m competition radius. It combines geographic indicators with café-level sentiment estimates where review coverage permits. Multilingual E5 embeddings with logistic regression achieved 0.940 macro F1 on an external English benchmark and 0.743 on a small Uzbek food-service holdout. Historical reviews supported scoring coverage around two mapped venues. At the default settings, their direct contribution was zero and the location order stayed the same.
+My goal for CoffeeSpot AI was to give someone opening a café in Tashkent a shortlist of areas to visit. The application ranks 7,449 candidate areas across 12 districts at the default 500 m competition radius. It combines geographic indicators with café-level sentiment estimates where review coverage permits. Multilingual E5 embeddings with logistic regression achieved 0.940 macro F1 on an external English benchmark and 0.743 on a small Uzbek food-service holdout. Historical reviews supported scoring coverage around two mapped venues. At the default settings, their direct contribution was zero and the location order stayed the same.
 
 ## Data and scope
 
 District boundaries, streets, transit and mapped places come from OpenStreetMap snapshots with a 1 km context buffer for features near district borders. The English benchmark uses the UCI Sentiment Labelled Sentences deposit under CC BY 4.0. The Uzbek pilot uses Sharh v4, released under CC BY-NC 4.0 with documented permission for noncommercial academic research. The repository carries attribution, source metadata and derived results. Individual reviews and fitted artifacts remain private. [District sources](tashkent_district_coverage.md) · [UCI provenance](../docs/sentiment_benchmark_data.md) · [Sharh provenance](../docs/review_source_update.md)
 
-The public survey covers seven verified pilot branches and accepts original feedback in Russian, Uzbek and English with consent for academic use. On 15 December, the hosted survey export had **one active response and zero expired responses**. The separate local survey had zero active responses. The hosted response was awaiting screening and manual labeling and was excluded from every result below. Participants can withdraw their submissions using the private code issued by the form. [Public survey](https://coffeespot-survey.curioushotel64.chatgpt.site) · [Intake snapshot](metrics/survey_intake_20261215.json)
+For the pilot, I wanted customers to be able to submit a review from their phones. The public survey covers seven verified branches and accepts original feedback in Russian, Uzbek and English with consent for academic use. The 15 December export contained **one active response and zero expired responses**. The local form had zero active responses. The new response awaited screening and manual labeling. The evaluation below uses the previously defined benchmark datasets. Participants can withdraw a response with their private code. [Public survey](https://coffeespot-survey.curioushotel64.chatgpt.site) · [Intake snapshot](metrics/survey_intake_20261215.json)
 
 The stable `cafe_id` joins eligible reviews to mapped branches. `review_text` is the classifier input, `sentiment_label` records a human label when available, and `duplicate_group_id` keeps repeated text together during evaluation. At ranking time `independent_review_count` describes café evidence and `final_location_score` gives the area's suitability score out of 100. [Café data fields](../docs/cafe_sentiment.md) · [Review schema](../docs/review_collection.md)
 
@@ -37,7 +37,7 @@ The Uzbek-adapted classifier was fitted on embeddings of 239 Sharh reviews from 
 | New holdout positives recognized | 7 / 12 | 7 / 12 |
 | New holdout macro F1 | 0.743 | 0.743 |
 
-The adapted model recognized three more complaints in the original sample. Both versions reached the same macro F1 on the new holdout and each misclassified five positive reviews. The size and domain of these samples limit generalization to Uzbek and Russian feedback from Tashkent cafés.
+The adapted model recognized three more complaints in the original sample. Both versions reached the same macro F1 on the new holdout and each misclassified five positive reviews. I treat these figures as pilot evidence because the size and domain of the samples limit what I can conclude about Uzbek and Russian feedback from Tashkent cafés.
 
 ![English benchmark metrics, split counts and confusion matrices for the three models.](figures/model_evaluation.png)
 
@@ -55,8 +55,10 @@ The full suite passed 178 tests. An independent check compared 5,436 candidate-r
 
 The browser demo starts with a district and competition radius. Select a mapped area to inspect its score and nearby features, compare with geography-only scoring, and export the shortlist. The repository includes packaged geography, aggregate review data, evaluation reports and local reproduction instructions. [Location explorer](https://coffeespot-tashkent.curioushotel64.chatgpt.site) · [GitHub repository](https://github.com/sonix86/CoffeeSpot-AI)
 
-The next evaluation requires more consented or rights-cleared branch-linked reviews, independent manual labels covering both classes, and a common branch-aware test split for all three models. OpenStreetMap features approximate demand and accessibility. Foot traffic, rent, available premises and site feasibility require separate field checks before making an investment decision.
+For the next evaluation, I need more consented or rights-cleared reviews linked to specific branches, independent manual labels for both classes, and a common branch-aware test split for all three models. I use OpenStreetMap features as proxies for demand and accessibility and treat the scores as a shortlist for site visits. Foot traffic, rent, available premises and site feasibility require separate field checks before making an investment decision.
 
-## AI assistance
+## My contribution and AI assistance
 
-ChatGPT and Codex assisted with planning, implementation, debugging, source and data inspection, evaluation runs, documentation and deployment. The report's numerical claims cite project evidence. Independent review of the local labels, reproduction of the classifier training and the live demonstration remain part of the student's assessment.
+I set the project priorities, reviewed the map interface and checked whether I could open the survey from my phone. I manually reviewed the initial set of 16 Tashkent café reviews. I marked 11 as positive and three as probably positive, and left two unresolved. That first review helped me see why the evaluation needed more genuine complaints. [Initial annotation results](../docs/review_source_update.md#initial-annotations-and-class-coverage)
+
+I used Codex to help build CoffeeSpot AI and train its sentiment classifiers. That support covered review-source checks and data processing, evaluation runs, deployment and drafting this report.
