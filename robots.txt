@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sonix86.github.io/CoffeeSpot-AI/sitemap.xml

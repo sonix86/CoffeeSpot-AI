@@ -1,0 +1,4 @@
+Noncommercial academic demonstration. Area-level review evidence is derived by café linkage, sentiment inference and aggregation. Raw reviews are kept outside the public site.
+Source: Sanatbek Matlatipov, An Annotated Corpus of Uzbek Business Reviews for Aspect-Based Sentiment Analysis, version 4.0. Reviews from Sharh, with Commeta's documented academic permission.
+https://doi.org/10.5281/zenodo.24057870
+CC BY-NC 4.0: https://creativecommons.org/licenses/by-nc/4.0/
