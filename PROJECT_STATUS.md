@@ -101,6 +101,10 @@ The public repository contains the Streamlit app, standalone web frontend, distr
 - Exported the one active hosted response to private storage. It awaits screening and manual annotation. The local form had zero active responses. [Aggregate intake snapshot](reports/metrics/survey_intake_20261215.json)
 - Compiled and verified an academic report on the model, geographic scoring and deployment. [Project report](reports/final_project_report.md)
 
+## GitHub Pages release | 15 December 2026
+
+Published the standalone location explorer from the `gh-pages` branch. The public site includes the district maps, configurable ranking, shortlist export and model results. [CoffeeSpot AI on GitHub Pages](https://sonix86.github.io/CoffeeSpot-AI/)
+
 ## Remaining acceptance work
 
 | Phase | Acceptance evidence |

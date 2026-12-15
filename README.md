@@ -10,7 +10,7 @@ The app uses mapped competition, demand and accessibility data. It shows an inte
 
 ## Run the dashboard
 
-The public web version covers all twelve districts and includes interactive map controls, adjustable scoring priorities, CSV export, and historical café review coverage. Its browser ranking matched Python across 108 district, radius and weight combinations, including the switch to map-only scoring. The public build uses derived area-level review estimates and aggregate model evaluation results. [CoffeeSpot AI](https://coffeespot-tashkent.curioushotel64.chatgpt.site)
+The public web version covers all twelve districts and includes interactive map controls, adjustable scoring priorities, CSV export, and historical café review coverage. Its browser ranking matched Python across 108 district, radius and weight combinations, including the switch to map-only scoring. The public build uses derived area-level review estimates and aggregate model evaluation results. [CoffeeSpot AI on GitHub Pages](https://sonix86.github.io/CoffeeSpot-AI/)
 
 Use Python 3.11 from the repository root. The app reads a saved geographic snapshot and starts with the verified 500 m ranking. The first screen includes an interactive map, adjustable ranking settings, and a downloadable shortlist. The other pages show the evaluation and methodology.
 
@@ -40,6 +40,8 @@ With the dashboard dependencies installed, build and serve the frontend locally.
 ```
 
 Open [localhost:8000](http://127.0.0.1:8000). The browser assets are in [`web`](web). The build writes map data and attribution notices to `output/public-dashboard/data`.
+
+GitHub Pages publishes the generated files from the root of the `gh-pages` branch. To update the site, build the dashboard and commit the generated files, including `.nojekyll`, to that branch.
 
 ## Collect local café reviews
 
