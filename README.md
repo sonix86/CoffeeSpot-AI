@@ -2,6 +2,8 @@
 
 **AI-Powered Coffee Shop Location Recommendation System for Tashkent**
 
+[Academic project report](reports/final_project_report.md) · [Report PDF](output/pdf/coffeespot_final_report.pdf)
+
 CoffeeSpot AI is a CSAI-3210 university project by Sofiya Raxmankulova at Webster University in Tashkent. It helps an entrepreneur shortlist areas to visit when looking for a site for a new coffee shop in Tashkent.
 
 The app uses mapped competition, demand and accessibility data. It shows an interactive map, five to ten ranked areas, the evidence behind each score and the available-data indicator. Local sentiment can inform the score when eligible café review evidence is available. Each result is a search area that needs on-site and property checks.
@@ -41,7 +43,9 @@ Open [localhost:8000](http://127.0.0.1:8000). The browser assets are in [`web`](
 
 ## Collect local café reviews
 
-The separate participant form accepts original feedback for the verified Yakkasaray branches. Respondents can choose Russian, Uzbek or English for the form and get a private withdrawal code after submission. Run the survey on the same computer used for collection.
+The public participant form accepts original feedback for seven verified branches. Respondents can choose Russian, Uzbek or English and get a private withdrawal code after submission. [Open the public survey](https://coffeespot-survey.curioushotel64.chatgpt.site)
+
+To run the separate local form, use the following command on the operator's computer.
 
 ```powershell
 .venv/Scripts/python.exe -m streamlit run review_survey.py --server.address 127.0.0.1 --server.port 8502

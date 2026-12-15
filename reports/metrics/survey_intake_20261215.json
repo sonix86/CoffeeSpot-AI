@@ -1,0 +1,10 @@
+{
+  "snapshot_date": "2026-12-15",
+  "hosted_active_responses": 1,
+  "local_active_responses": 0,
+  "eligible_labeled_responses": 0,
+  "used_in_model_evaluation": 0,
+  "expired_rows_excluded": 0,
+  "qc_status": "Screening and independent manual annotation are pending",
+  "snapshot_type": "Active consented responses at export time"
+}

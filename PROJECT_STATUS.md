@@ -95,6 +95,12 @@ The public geographic explorer has access for anyone holding its URL. Browser ra
 
 The public repository contains the Streamlit app, standalone web frontend, district snapshots, café aggregates, technical reports and tests. Reviewers can browse or clone it without signing in. [CoffeeSpot AI repository](https://github.com/sonix86/CoffeeSpot-AI)
 
+## Public survey and academic report | 15 December 2026
+
+- The public survey accepts original feedback for seven branches in Russian, Uzbek and English. An anonymous submission and withdrawal check passed. [Public survey](https://coffeespot-survey.curioushotel64.chatgpt.site)
+- Exported the one active hosted response to private storage. It awaits screening and manual annotation. The local form had zero active responses. [Aggregate intake snapshot](reports/metrics/survey_intake_20261215.json)
+- Compiled and verified an academic report on the model, geographic scoring and deployment. [Project report](reports/final_project_report.md)
+
 ## Remaining acceptance work
 
 | Phase | Acceptance evidence |

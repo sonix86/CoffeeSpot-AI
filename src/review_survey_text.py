@@ -15,7 +15,7 @@ COPY = {
         "title": "Tashkent coffee shop survey",
         "lead": "Tell CoffeeSpot AI about a coffee shop visit in Yakkasaray.",
         "purpose": (
-            "Sofiya Raxmankulova, a Computer Science student at Webster University in Tashkent, is collecting feedback for a course project. "
+            "This survey is part of an academic project. "
             "Your response will help train and evaluate a model that recognizes positive and negative feedback. The project shares summary results."
         ),
         "privacy": (
@@ -50,7 +50,7 @@ COPY = {
         "title": "Опрос о кофейнях Ташкента",
         "lead": "Расскажите CoffeeSpot AI о посещении кофейни в Яккасарайском районе.",
         "purpose": (
-            "София Рахманкулова, студентка Webster University in Tashkent, собирает отзывы для учебного проекта. "
+            "Этот опрос проводится в рамках учебного проекта. "
             "Ваш ответ поможет обучить и проверить модель, которая определяет тональность отзыва. В отчёте будут опубликованы обобщённые результаты."
         ),
         "privacy": (
@@ -85,7 +85,7 @@ COPY = {
         "title": "Toshkent qahvaxonalari haqida so‘rovnoma",
         "lead": "Yakkasaroy tumanidagi qahvaxonaga tashrifingiz haqida CoffeeSpot AI loyihasiga fikr bildiring.",
         "purpose": (
-            "Toshkentdagi Webster universiteti talabasi Sofiya Raxmankulova o‘quv loyihasi uchun fikr to‘plamoqda. "
+            "Bu so‘rovnoma o‘quv loyihasi doirasida o‘tkazilmoqda. "
             "Javobingiz ijobiy va salbiy fikrlarni aniqlaydigan modelni o‘qitish va baholashga yordam beradi. Hisobotlarda umumlashtirilgan natijalar e’lon qilinadi."
         ),
         "privacy": (
