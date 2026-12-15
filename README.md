@@ -122,12 +122,12 @@ py -3.11 -m venv .venv
 .venv/Scripts/python.exe -m pip install -r requirements-data.txt
 .venv/Scripts/python.exe -m src.inspect_geography
 .venv/Scripts/python.exe scripts/inspect_legacy_reviews.py --json reports/metrics/legacy_reviews.json --figure reports/figures/legacy_review_inspection.png
-.venv/Scripts/python.exe reports/build_proposal.py
+.venv/Scripts/python.exe reports/build_proposal.py --repository https://github.com/sonix86/CoffeeSpot-AI
 ```
 
 The pinned CSV contains 1,172 product reviews, 930 positive labels, 242 negative labels, and 168 exact duplicate occurrences beyond the first. Stars reconstruct the labels. Raw reviews from this source require separate rights verification for training or redistribution. [Original product-review repository](https://github.com/sssplash6/uzbek-sentiment-analysis)
 
-The original proposal draft is saved in [`output/pdf`](output/pdf/proposal_raxmankulova.pdf). To regenerate the draft with the project link, pass `--repository https://github.com/sonix86/CoffeeSpot-AI` to the proposal script.
+The three-page proposal includes the current project repository link. [Proposal PDF](output/pdf/proposal_raxmankulova.pdf)
 
 ## Data and interpretation
 
@@ -137,4 +137,4 @@ The [review collection plan](docs/review_collection.md) describes the evidence s
 
 ## AI use
 
-ChatGPT and Codex supported planning, source research, data inspection and drafting. Codex implemented the initial sentiment pipeline, ran the external benchmark and generated the evaluation artifacts. The student will verify the code and results, conduct the local café training and evaluation, and present the work.
+I used Codex to help put CoffeeSpot AI together and train its sentiment classifiers.

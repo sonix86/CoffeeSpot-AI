@@ -237,7 +237,7 @@ def build(output, legacy, geography, repository):
     else:
         old_root = "https://github.com/sonix86/ReviewGuard"
         paragraph(f"CoffeeSpot AI currently has a local Git repository. Its GitHub root is pending confirmation. {link(old_root, old_root)} is the verified root of the previous project.")
-    paragraph("ChatGPT and Codex supported planning, source research, data inspection scripts, documentation and proposal drafting. I will verify the code and results, train and assess the models, and explain the work during the demonstration. AI-assisted code and analysis will be disclosed in the repository.")
+    paragraph("I used Codex to help put CoffeeSpot AI together and train its sentiment classifiers.")
 
     output.parent.mkdir(parents=True, exist_ok=True)
     document = SimpleDocTemplate(

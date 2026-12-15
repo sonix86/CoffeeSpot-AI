@@ -109,7 +109,7 @@ Published the standalone location explorer from the `gh-pages` branch. The publi
 
 | Phase | Acceptance evidence |
 | --- | --- |
-| 2. Proposal submission | Rebuild the proposal PDF with the verified repository link. |
+| 2. Proposal submission | Submit the three-page proposal with the verified repository link. |
 | 3. Local sentiment validation | Collect rights-cleared, manually labeled Tashkent café reviews, then repeat the shared-split comparison and assess language and venue generalization where supported. |
 | 5. Ranking validation | Verify site access in the field and gather independent feedback on selected areas when feasible. |
 | 7. Verification and deployment | Passed tests, reproducible results, README with real screenshots, authorized and verified deployment, and a live demo. |

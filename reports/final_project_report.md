@@ -61,4 +61,4 @@ For the next evaluation, I need more consented or rights-cleared reviews linked 
 
 I set the project priorities, reviewed the map interface and checked whether I could open the survey from my phone. I manually reviewed the initial set of 16 Tashkent café reviews. I marked 11 as positive and three as probably positive, and left two unresolved. That first review helped me see why the evaluation needed more genuine complaints. [Initial annotation results](../docs/review_source_update.md#initial-annotations-and-class-coverage)
 
-I used Codex to help build CoffeeSpot AI and train its sentiment classifiers. That support covered review-source checks and data processing, evaluation runs, deployment and drafting this report.
+I used Codex to help put CoffeeSpot AI together and train its sentiment classifiers.
