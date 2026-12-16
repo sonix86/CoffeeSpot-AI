@@ -4,7 +4,7 @@
 
 [Academic project report](reports/final_project_report.md) · [Report PDF](output/pdf/coffeespot_final_report.pdf)
 
-CoffeeSpot AI is a CSAI-3210 university project by Sofiya Raxmankulova at Webster University in Tashkent. It helps an entrepreneur shortlist areas to visit when looking for a site for a new coffee shop in Tashkent.
+CoffeeSpot AI helps an entrepreneur shortlist areas to visit when looking for a site for a new coffee shop in Tashkent.
 
 The app uses mapped competition, demand and accessibility data. It shows an interactive map, five to ten ranked areas, the evidence behind each score and the available-data indicator. Local sentiment can inform the score when eligible café review evidence is available. Each result is a search area that needs on-site and property checks.
 
